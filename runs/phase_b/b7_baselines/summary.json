@@ -1,0 +1,774 @@
+{
+  "drends_5way": {
+    "per_organ": {
+      "Seq01_Colon_Med": {
+        "common5_rays": 603,
+        "labeled_rays": 603,
+        "patches": [
+          {
+            "frame": 3,
+            "labeled": 210,
+            "common5": 210,
+            "mae5": {
+              "static": 19.360742568969727,
+              "phase_a": 17.6901912689209,
+              "phase_b": 17.658817291259766,
+              "endo4": 16.84413719177246,
+              "endogaussian": 14.271135330200195,
+              "endogaussian_mono": 14.894784927368164,
+              "endogaussian_native": 13.268548011779785
+            }
+          },
+          {
+            "frame": 11,
+            "labeled": 295,
+            "common5": 295,
+            "mae5": {
+              "static": 20.666210174560547,
+              "phase_a": 18.716150283813477,
+              "phase_b": 18.910430908203125,
+              "endo4": 19.128334045410156,
+              "endogaussian": 6.303588390350342,
+              "endogaussian_mono": 6.358206272125244,
+              "endogaussian_native": 16.330368041992188
+            }
+          },
+          {
+            "frame": 19,
+            "labeled": 98,
+            "common5": 98,
+            "mae5": {
+              "static": 23.41571617126465,
+              "phase_a": 21.028085708618164,
+              "phase_b": 21.124975204467773,
+              "endo4": 21.615705490112305,
+              "endogaussian": 18.19455337524414,
+              "endogaussian_mono": 20.181459426879883,
+              "endogaussian_native": 18.03311538696289
+            }
+          }
+        ],
+        "arms": {
+          "static": {
+            "mae5_mm": 20.658421758395523,
+            "signed_bias5_mm": 17.585689715485074,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 20.658421758395523,
+            "signed_bias_own_mm": 17.585689715485074,
+            "coverage_pct": 100.0,
+            "correct2_pct": 6.135986733001658,
+            "tri_chord_errs": [
+              6.160469594292902,
+              0.7449732540533134,
+              0.5788865381096429
+            ]
+          },
+          "phase_a": {
+            "mae5_mm": 18.734588369998963,
+            "signed_bias5_mm": 15.561524854568304,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 18.734588369998963,
+            "signed_bias_own_mm": 15.561524854568304,
+            "coverage_pct": 100.0,
+            "correct2_pct": 6.135986733001658,
+            "tri_chord_errs": [
+              6.786265687441361,
+              1.2563707773708224,
+              0.6146325504947434
+            ]
+          },
+          "phase_b": {
+            "mae5_mm": 18.83445524655369,
+            "signed_bias5_mm": 15.66214885047419,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 18.83445524655369,
+            "signed_bias_own_mm": 15.66214885047419,
+            "coverage_pct": 100.0,
+            "correct2_pct": 5.638474295190713,
+            "tri_chord_errs": [
+              6.715208241370728,
+              0.9068876079919441,
+              0.755752192236983
+            ]
+          },
+          "endo4": {
+            "mae5_mm": 18.737091722377695,
+            "signed_bias5_mm": 15.0262922853182,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 18.737091722377695,
+            "signed_bias_own_mm": 15.0262922853182,
+            "coverage_pct": 100.0,
+            "correct2_pct": 5.306799336650083,
+            "tri_chord_errs": [
+              6.12916518732505,
+              0.29173048496536325,
+              0.9065249591893689
+            ]
+          },
+          "endogaussian": {
+            "mae5_mm": 11.01088450164542,
+            "signed_bias5_mm": 5.088755137884795,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 11.01088450164542,
+            "signed_bias_own_mm": 5.088755137884795,
+            "coverage_pct": 100.0,
+            "correct2_pct": 10.779436152570481,
+            "tri_chord_errs": [
+              3.4717277220394855,
+              3.954168855981507,
+              0.495955899722091
+            ]
+          },
+          "endogaussian_mono": {
+            "mae5_mm": 11.577709191671849,
+            "signed_bias5_mm": 6.485365125868055,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 11.577709191671849,
+            "signed_bias_own_mm": 6.485365125868055,
+            "coverage_pct": 100.0,
+            "correct2_pct": 10.779436152570481,
+            "tri_chord_errs": [
+              4.524397516304106,
+              3.1646519785356517,
+              0.014632481294043487
+            ]
+          },
+          "endogaussian_native": {
+            "mae5_mm": 15.54079395502954,
+            "signed_bias5_mm": 10.952061793895108,
+            "common5_valid_rays": 603,
+            "mae_own_mm": 15.54079395502954,
+            "signed_bias_own_mm": 10.952061793895108,
+            "coverage_pct": 100.0,
+            "correct2_pct": 4.643449419568823,
+            "tri_chord_errs": [
+              5.2207853162588655,
+              0.192106675263787,
+              1.3996802384432172
+            ]
+          }
+        }
+      },
+      "Seq04_Intestine_Med": {
+        "common5_rays": 795,
+        "labeled_rays": 795,
+        "patches": [
+          {
+            "frame": 3,
+            "labeled": 305,
+            "common5": 305,
+            "mae5": {
+              "static": 5.577184200286865,
+              "phase_a": 8.527833938598633,
+              "phase_b": 7.28594970703125,
+              "endo4": 6.518524169921875,
+              "endogaussian": 9.18284797668457,
+              "endogaussian_mono": 10.53160285949707,
+              "endogaussian_native": 8.085953712463379
+            }
+          },
+          {
+            "frame": 11,
+            "labeled": 345,
+            "common5": 345,
+            "mae5": {
+              "static": 4.473176002502441,
+              "phase_a": 6.4422101974487305,
+              "phase_b": 5.305042743682861,
+              "endo4": 4.968945503234863,
+              "endogaussian": 8.862218856811523,
+              "endogaussian_mono": 10.960530281066895,
+              "endogaussian_native": 9.007076263427734
+            }
+          },
+          {
+            "frame": 19,
+            "labeled": 145,
+            "common5": 145,
+            "mae5": {
+              "static": 18.775285720825195,
+              "phase_a": 20.537792205810547,
+              "phase_b": 19.478595733642578,
+              "endo4": 20.785341262817383,
+              "endogaussian": 25.478893280029297,
+              "endogaussian_mono": 24.62671661376953,
+              "endogaussian_native": 25.414730072021484
+            }
+          }
+        ],
+        "arms": {
+          "static": {
+            "mae5_mm": 7.505287256780661,
+            "signed_bias5_mm": -5.9050446516312896,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 7.505287256780661,
+            "signed_bias_own_mm": -5.9050446516312896,
+            "coverage_pct": 100.0,
+            "correct2_pct": 15.723270440251572,
+            "tri_chord_errs": [
+              0.26678549080737923,
+              0.32066400729875966
+            ]
+          },
+          "phase_a": {
+            "mae5_mm": 9.813247469536163,
+            "signed_bias5_mm": -9.175042225579796,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 9.813247469536163,
+            "signed_bias_own_mm": -9.175042225579796,
+            "coverage_pct": 100.0,
+            "correct2_pct": 7.79874213836478,
+            "tri_chord_errs": [
+              1.6097781929804,
+              1.2380084258439545
+            ]
+          },
+          "phase_b": {
+            "mae5_mm": 8.65012683028695,
+            "signed_bias5_mm": -7.834120111045597,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 8.65012683028695,
+            "signed_bias_own_mm": -7.834120111045597,
+            "coverage_pct": 100.0,
+            "correct2_pct": 11.320754716981131,
+            "tri_chord_errs": [
+              1.508140453081385,
+              1.2496735404582608
+            ]
+          },
+          "endo4": {
+            "mae5_mm": 8.448189367138365,
+            "signed_bias5_mm": -7.434278879225629,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 8.448189367138365,
+            "signed_bias_own_mm": -7.434278879225629,
+            "coverage_pct": 100.0,
+            "correct2_pct": 13.836477987421384,
+            "tri_chord_errs": [
+              0.6182229650940769,
+              0.44937046424806937
+            ]
+          },
+          "endogaussian": {
+            "mae5_mm": 12.015941615074686,
+            "signed_bias5_mm": -11.944748980444182,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 12.015941615074686,
+            "signed_bias_own_mm": -11.944748980444182,
+            "coverage_pct": 100.0,
+            "correct2_pct": 1.3836477987421383,
+            "tri_chord_errs": [
+              2.145544657001288,
+              2.3732203271374814
+            ]
+          },
+          "endogaussian_mono": {
+            "mae5_mm": 13.288548422759433,
+            "signed_bias5_mm": -13.220962927476416,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 13.288548422759433,
+            "signed_bias_own_mm": -13.220962927476416,
+            "coverage_pct": 100.0,
+            "correct2_pct": 0.5031446540880503,
+            "tri_chord_errs": [
+              2.2247252712026047,
+              2.931708506214452
+            ]
+          },
+          "endogaussian_native": {
+            "mae5_mm": 11.646280463836478,
+            "signed_bias5_mm": -11.49182604903695,
+            "common5_valid_rays": 795,
+            "mae_own_mm": 11.646280463836478,
+            "signed_bias_own_mm": -11.49182604903695,
+            "coverage_pct": 100.0,
+            "correct2_pct": 4.528301886792453,
+            "tri_chord_errs": [
+              0.48178417183191513,
+              1.2710459689062503
+            ]
+          }
+        }
+      },
+      "Seq07_Stomach_Med": {
+        "common5_rays": 1685,
+        "labeled_rays": 1685,
+        "patches": [
+          {
+            "frame": 3,
+            "labeled": 928,
+            "common5": 928,
+            "mae5": {
+              "static": 21.802371978759766,
+              "phase_a": 22.70517921447754,
+              "phase_b": 22.951433181762695,
+              "endo4": 22.794797897338867,
+              "endogaussian": 23.327552795410156,
+              "endogaussian_mono": 25.227460861206055,
+              "endogaussian_native": 21.424531936645508
+            }
+          },
+          {
+            "frame": 11,
+            "labeled": 366,
+            "common5": 366,
+            "mae5": {
+              "static": 11.873113632202148,
+              "phase_a": 11.217040061950684,
+              "phase_b": 10.811100959777832,
+              "endo4": 11.214632034301758,
+              "endogaussian": 10.342456817626953,
+              "endogaussian_mono": 9.638276100158691,
+              "endogaussian_native": 11.689017295837402
+            }
+          },
+          {
+            "frame": 19,
+            "labeled": 391,
+            "common5": 391,
+            "mae5": {
+              "static": 7.823058605194092,
+              "phase_a": 7.3888702392578125,
+              "phase_b": 7.106539726257324,
+              "endo4": 6.564160346984863,
+              "endogaussian": 4.478777885437012,
+              "endogaussian_mono": 2.848853826522827,
+              "endogaussian_native": 7.632934093475342
+            }
+          }
+        ],
+        "arms": {
+          "static": {
+            "mae5_mm": 16.401766795715876,
+            "signed_bias5_mm": -9.697261640509087,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.401766795715876,
+            "signed_bias_own_mm": -9.697261640509087,
+            "coverage_pct": 100.0,
+            "correct2_pct": 9.020771513353116,
+            "tri_chord_errs": [
+              1.3516552725121187,
+              6.573822825779786,
+              2.0344630207163164
+            ]
+          },
+          "phase_a": {
+            "mae5_mm": 16.655721728950297,
+            "signed_bias5_mm": -10.301273008623888,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.655721728950297,
+            "signed_bias_own_mm": -10.301273008623888,
+            "coverage_pct": 100.0,
+            "correct2_pct": 8.664688427299703,
+            "tri_chord_errs": [
+              4.190392492562481,
+              5.193604845704485,
+              1.7478536634581303
+            ]
+          },
+          "phase_b": {
+            "mae5_mm": 16.637655612481453,
+            "signed_bias5_mm": -10.569705843147256,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.637655612481453,
+            "signed_bias_own_mm": -10.569705843147256,
+            "coverage_pct": 100.0,
+            "correct2_pct": 8.664688427299703,
+            "tri_chord_errs": [
+              3.593515862316849,
+              4.601016701177709,
+              1.3719564878837502
+            ]
+          },
+          "endo4": {
+            "mae5_mm": 16.513183448859422,
+            "signed_bias5_mm": -10.961188957599221,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.513183448859422,
+            "signed_bias_own_mm": -10.961188957599221,
+            "coverage_pct": 100.0,
+            "correct2_pct": 9.970326409495549,
+            "tri_chord_errs": [
+              1.8981023457018011,
+              5.565689405027825,
+              1.4673189469741175
+            ]
+          },
+          "endogaussian": {
+            "mae5_mm": 16.13324036187871,
+            "signed_bias5_mm": -12.46819688021606,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.13324036187871,
+            "signed_bias_own_mm": -12.46819688021606,
+            "coverage_pct": 100.0,
+            "correct2_pct": 12.522255192878339,
+            "tri_chord_errs": [
+              2.89520008194679,
+              2.398724558036868,
+              0.531116901436441
+            ]
+          },
+          "endogaussian_mono": {
+            "mae5_mm": 16.648424314957346,
+            "signed_bias5_mm": -14.863023073100194,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.648424314957346,
+            "signed_bias_own_mm": -14.863023073100194,
+            "coverage_pct": 100.0,
+            "correct2_pct": 14.065281899109792,
+            "tri_chord_errs": [
+              5.736944520628903,
+              0.7209480451930368,
+              0.30286115407474057
+            ]
+          },
+          "endogaussian_native": {
+            "mae5_mm": 16.10956813914132,
+            "signed_bias5_mm": -9.370306994158012,
+            "common5_valid_rays": 1685,
+            "mae_own_mm": 16.10956813914132,
+            "signed_bias_own_mm": -9.370306994158012,
+            "coverage_pct": 100.0,
+            "correct2_pct": 9.198813056379821,
+            "tri_chord_errs": [
+              1.8800452795558513,
+              5.854150295682455,
+              2.1336797616161007
+            ]
+          }
+        }
+      },
+      "Seq10_Pancreas_Med": {
+        "common5_rays": 315,
+        "labeled_rays": 431,
+        "patches": [
+          {
+            "frame": 3,
+            "labeled": 48,
+            "common5": 48,
+            "mae5": {
+              "static": 14.119732856750488,
+              "phase_a": 12.803935050964355,
+              "phase_b": 12.814579963684082,
+              "endo4": 13.639106750488281,
+              "endogaussian": 12.07715892791748,
+              "endogaussian_mono": 11.940162658691406,
+              "endogaussian_native": 13.850369453430176
+            }
+          },
+          {
+            "frame": 11,
+            "labeled": 104,
+            "common5": 69,
+            "mae5": {
+              "static": 16.896533966064453,
+              "phase_a": 17.046674728393555,
+              "phase_b": 17.02659034729004,
+              "endo4": 17.258121490478516,
+              "endogaussian": 17.51264190673828,
+              "endogaussian_mono": 14.853584289550781,
+              "endogaussian_native": 21.346817016601562
+            }
+          },
+          {
+            "frame": 19,
+            "labeled": 279,
+            "common5": 198,
+            "mae5": {
+              "static": 5.010024547576904,
+              "phase_a": 5.042988300323486,
+              "phase_b": 5.020679950714111,
+              "endo4": 4.276090145111084,
+              "endogaussian": 2.684835433959961,
+              "endogaussian_mono": 3.586223602294922,
+              "endogaussian_native": 7.092521667480469
+            }
+          }
+        ],
+        "arms": {
+          "static": {
+            "mae5_mm": 9.001882207961309,
+            "signed_bias5_mm": 5.743830895802331,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 9.527345732580482,
+            "signed_bias_own_mm": 2.4237479012969474,
+            "coverage_pct": 100.0,
+            "correct2_pct": 11.136890951276103,
+            "tri_chord_errs": [
+              5.001232721111329,
+              4.268013394118327
+            ]
+          },
+          "phase_a": {
+            "mae5_mm": 8.85498783172123,
+            "signed_bias5_mm": 6.360002015128968,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 9.396687729779412,
+            "signed_bias_own_mm": 2.9942694450827205,
+            "coverage_pct": 98.60788863109049,
+            "correct2_pct": 8.816705336426914,
+            "tri_chord_errs": [
+              6.320494500228424,
+              3.8102272425016537
+            ]
+          },
+          "phase_b": {
+            "mae5_mm": 8.838187856522817,
+            "signed_bias5_mm": 6.337491765097966,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 9.372815946691176,
+            "signed_bias_own_mm": 3.051981272977941,
+            "coverage_pct": 98.60788863109049,
+            "correct2_pct": 9.048723897911833,
+            "tri_chord_errs": [
+              6.2374630231302675,
+              3.8318348851799513
+            ]
+          },
+          "endo4": {
+            "mae5_mm": 8.546518864707341,
+            "signed_bias5_mm": 5.472692144484747,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 8.53671766836432,
+            "signed_bias_own_mm": 5.438128845601142,
+            "coverage_pct": 73.31786542923435,
+            "correct2_pct": 12.993039443155453,
+            "tri_chord_errs": []
+          },
+          "endogaussian": {
+            "mae5_mm": 7.364042348710317,
+            "signed_bias5_mm": 4.450594051300533,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 7.66549590568808,
+            "signed_bias_own_mm": 2.795849227020193,
+            "coverage_pct": 100.0,
+            "correct2_pct": 24.129930394431554,
+            "tri_chord_errs": [
+              3.2764195212305616,
+              2.319777128353337
+            ]
+          },
+          "endogaussian_mono": {
+            "mae5_mm": 7.327293371775793,
+            "signed_bias5_mm": 1.599345979236421,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 7.933927673198231,
+            "signed_bias_own_mm": 0.07914923293961174,
+            "coverage_pct": 100.0,
+            "correct2_pct": 13.921113689095128,
+            "tri_chord_errs": [
+              2.081760767379677,
+              4.402892173367441
+            ]
+          },
+          "endogaussian_native": {
+            "mae5_mm": 11.244658745659722,
+            "signed_bias5_mm": 9.975824459015376,
+            "common5_valid_rays": 315,
+            "mae_own_mm": 10.05898205254858,
+            "signed_bias_own_mm": 8.414754562200914,
+            "coverage_pct": 100.0,
+            "correct2_pct": 19.48955916473318,
+            "tri_chord_errs": [
+              4.053366633305227,
+              0.4885342201216787
+            ]
+          }
+        }
+      }
+    },
+    "pooled": {
+      "static": {
+        "mean_mae5_mm": 13.391839504713342,
+        "mean_signed_bias5_mm": 1.9318035797867572,
+        "mean_mae_own_mm": 13.523205385868135,
+        "mean_coverage_pct": 100.0,
+        "mean_correct2_pct": 10.504229909470611,
+        "tri_chord_mae_mm": 2.730096611879987,
+        "tri_chords": 10
+      },
+      "phase_a": {
+        "mean_mae5_mm": 13.514636350051664,
+        "mean_signed_bias5_mm": 0.6113029088733972,
+        "mean_mae_own_mm": 13.65006132456621,
+        "mean_coverage_pct": 99.65197215777262,
+        "mean_correct2_pct": 7.854030658773263,
+        "tri_chord_mae_mm": 3.2767628378586453,
+        "tri_chords": 10
+      },
+      "phase_b": {
+        "mean_mae5_mm": 13.240106386461227,
+        "mean_signed_bias5_mm": 0.898953665344826,
+        "mean_mae_own_mm": 13.373763409003317,
+        "mean_coverage_pct": 99.65197215777262,
+        "mean_correct2_pct": 8.668160334345846,
+        "tri_chord_mae_mm": 3.077144899482783,
+        "tri_chords": 10
+      },
+      "endo4": {
+        "mean_mae5_mm": 13.061245850770707,
+        "mean_signed_bias5_mm": 0.5258791482445244,
+        "mean_mae_own_mm": 13.05879555168495,
+        "mean_coverage_pct": 93.32946635730859,
+        "mean_correct2_pct": 10.526660794180618,
+        "tri_chord_mae_mm": 2.165765594815709,
+        "tri_chords": 8
+      },
+      "endogaussian": {
+        "mean_mae5_mm": 11.631027206827284,
+        "mean_signed_bias5_mm": -3.7183991678687285,
+        "mean_mae_own_mm": 11.706390596071724,
+        "mean_coverage_pct": 100.0,
+        "mean_correct2_pct": 12.203817384655629,
+        "tri_chord_mae_mm": 2.386185565288585,
+        "tri_chords": 10
+      },
+      "endogaussian_mono": {
+        "mean_mae5_mm": 12.210493825291106,
+        "mean_signed_bias5_mm": -4.999818723868033,
+        "mean_mae_own_mm": 12.362152400646716,
+        "mean_coverage_pct": 100.0,
+        "mean_correct2_pct": 9.817244098715863,
+        "tri_chord_mae_mm": 2.6105522414194655,
+        "tri_chords": 10
+      },
+      "endogaussian_native": {
+        "mean_mae5_mm": 13.635325325916764,
+        "mean_signed_bias5_mm": 0.016438302428880558,
+        "mean_mae_own_mm": 13.338906152638978,
+        "mean_coverage_pct": 100.0,
+        "mean_correct2_pct": 9.46503088186857,
+        "tri_chord_mae_mm": 2.2975178560985348,
+        "tri_chords": 10
+      }
+    },
+    "runtimes": {
+      "phase_b_s": [
+        3.4521550209999994,
+        0.8709552689999995,
+        0.9999165290000036,
+        1.0386286459999994
+      ],
+      "endogaussian_s": [
+        9.094165084999998,
+        5.388758320000004,
+        5.080670535000003,
+        4.724114694000001
+      ],
+      "phase_b_vram_mb": [
+        73.9287109375,
+        73.453125,
+        73.4072265625,
+        73.4443359375
+      ],
+      "endogaussian_vram_mb": [
+        1733.2197265625,
+        1742.87548828125,
+        1742.86767578125,
+        1742.85205078125
+      ],
+      "endogaussian_mono_s": [
+        7.146201171000001,
+        5.370547704999979,
+        5.878887421999991,
+        6.302617591000001
+      ],
+      "endogaussian_mono_vram_mb": [
+        1733.8447265625,
+        1737.6572265625,
+        1735.57275390625,
+        1736.18505859375
+      ],
+      "endogaussian_native_s": [
+        126.26027220799999,
+        126.01328061099997,
+        153.90401226200004,
+        168.70614674200004
+      ],
+      "endogaussian_native_vram_mb": [
+        1743.42236328125,
+        1743.05419921875,
+        1745.6767578125,
+        1749.3017578125
+      ],
+      "endogaussian_native_gaussians": [
+        20186,
+        19863,
+        22484,
+        23398
+      ]
+    }
+  },
+  "dev6_endogaussian": {
+    "clips": {
+      "seq_00900141": {
+        "endogaussian_mae_mm": 19.05010414123535,
+        "phase_a_mae_mm": 8.065704345703125,
+        "phase_b_mae_mm": 8.065704345703125,
+        "phase_b_gain_vs_eg_mm": 10.984399795532227,
+        "cov_pct": 100.0,
+        "correct2_pct": 8.24852119506564,
+        "runtime_s": 4.903656875000003,
+        "vram_mb": 1739.83154296875
+      },
+      "seq_00900179": {
+        "endogaussian_mae_mm": 14.298117637634277,
+        "phase_a_mae_mm": 14.645668029785156,
+        "phase_b_mae_mm": 14.441458702087402,
+        "phase_b_gain_vs_eg_mm": -0.143341064453125,
+        "cov_pct": 100.0,
+        "correct2_pct": 9.908105772865552,
+        "runtime_s": 4.905950418000003,
+        "vram_mb": 1739.96533203125
+      },
+      "seq_00900187": {
+        "endogaussian_mae_mm": 2.377418041229248,
+        "phase_a_mae_mm": 1.7200738191604614,
+        "phase_b_mae_mm": 1.6063672304153442,
+        "phase_b_gain_vs_eg_mm": 0.7710508108139038,
+        "cov_pct": 100.0,
+        "correct2_pct": 45.145263671875,
+        "runtime_s": 4.832220890000002,
+        "vram_mb": 1739.8251953125
+      },
+      "seq_00900346": {
+        "endogaussian_mae_mm": 7.962841510772705,
+        "phase_a_mae_mm": 5.39218807220459,
+        "phase_b_mae_mm": 5.317177772521973,
+        "phase_b_gain_vs_eg_mm": 2.6456637382507324,
+        "cov_pct": 100.0,
+        "correct2_pct": 38.81547011455144,
+        "runtime_s": 5.168887524999988,
+        "vram_mb": 1739.94091796875
+      },
+      "seq_00900528": {
+        "endogaussian_mae_mm": 18.8621768951416,
+        "phase_a_mae_mm": 12.881802558898926,
+        "phase_b_mae_mm": 12.510282516479492,
+        "phase_b_gain_vs_eg_mm": 6.351894378662109,
+        "cov_pct": 100.0,
+        "correct2_pct": 11.631215131915273,
+        "runtime_s": 4.760077925999994,
+        "vram_mb": 1739.89990234375
+      },
+      "seq_00900669": {
+        "endogaussian_mae_mm": 15.130980491638184,
+        "phase_a_mae_mm": 15.555854797363281,
+        "phase_b_mae_mm": 15.037612915039062,
+        "phase_b_gain_vs_eg_mm": 0.0933675765991211,
+        "cov_pct": 100.0,
+        "correct2_pct": 9.598893149251905,
+        "runtime_s": 5.070592996000002,
+        "vram_mb": 1739.96240234375
+      }
+    },
+    "pooled": {
+      "mean_endogaussian_mm": 12.946939786275228,
+      "mean_phase_a_mm": 9.710215270519257,
+      "mean_phase_b_mm": 9.496433913707733,
+      "median_phase_b_vs_eg_mm": 1.7083572745323181,
+      "mean_phase_b_vs_eg_mm": 3.450505872567495,
+      "phase_b_wins": 5
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "source": "/mnt/e/World_Agent_Enoscopy/datasets/SCARED/dataset_3/keyframe_1",
+  "train": [
+    2,
+    13,
+    23,
+    34,
+    45,
+    56,
+    66,
+    77,
+    88,
+    99,
+    109,
+    120
+  ],
+  "test": [
+    0
+  ],
+  "reference": "original left structured-light keyframe XYZ; train-camera-only similarity",
+  "keyframe_valid_pixels": 47058,
+  "label_pixel_registration_median_px": 0.409764664834644,
+  "alignment_scale_mm_per_unit": 27.412409545580203,
+  "training_kinematics_alignment_ate_mm": 3.3891591398468,
+  "ba": {
+    "tracks": 1600,
+    "rgb_pnp_edges": 11,
+    "selected_ba_seed": "vggt",
+    "bundle_adjustment": {
+      "vggt": {
+        "initial_median_error_px": 2.36978752933204,
+        "final_median_error_px": 0.13295770095865556,
+        "clipped_mean_error_px": 0.18892620031136717,
+        "observations": 11512,
+        "nfev": 63
+      },
+      "rgb-pnp": {
+        "initial_median_error_px": 0.2111590187588327,
+        "final_median_error_px": 0.13298983271676001,
+        "clipped_mean_error_px": 0.18893801897466558,
+        "observations": 11512,
+        "nfev": 17
+      }
+    },
+    "relative_depth_scale": 0.6384310552017961,
+    "frame_depth_support": [
+      {
+        "tracks": 181,
+        "influenced_pixels": 59970
+      },
+      {
+        "tracks": 345,
+        "influenced_pixels": 61249
+      },
+      {
+        "tracks": 517,
+        "influenced_pixels": 61400
+      },
+      {
+        "tracks": 676,
+        "influenced_pixels": 61678
+      },
+      {
+        "tracks": 799,
+        "influenced_pixels": 61695
+      },
+      {
+        "tracks": 929,
+        "influenced_pixels": 61767
+      },
+      {
+        "tracks": 1072,
+        "influenced_pixels": 61723
+      },
+      {
+        "tracks": 1174,
+        "influenced_pixels": 61733
+      },
+      {
+        "tracks": 1162,
+        "influenced_pixels": 61599
+      },
+      {
+        "tracks": 1092,
+        "influenced_pixels": 61705
+      },
+      {
+        "tracks": 1124,
+        "influenced_pixels": 61713
+      },
+      {
+        "tracks": 1259,
+        "influenced_pixels": 61629
+      }
+    ]
+  },
+  "verifier": {
+    "verification_ids": [
+      7,
+      28,
+      39,
+      50,
+      71,
+      82,
+      93,
+      114
+    ],
+    "localized": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pnp_inliers": [
+      2527,
+      2526,
+      2519,
+      2598,
+      2603,
+      2590,
+      2592,
+      2581
+    ],
+    "pnp_median_error_px": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "verification_pairs": 12,
+    "verification_tracks": 4955
+  },
+  "methods": {
+    "baseline": {
+      "coverage": 0.695630923541162,
+      "pixels": 32735,
+      "mae_mm": 70.79930877685547,
+      "rmse_mm": 74.09233093261719,
+      "absrel": 0.7868545651435852
+    },
+    "render_only": {
+      "coverage": 0.7018572825024438,
+      "pixels": 33028,
+      "mae_mm": 70.81491088867188,
+      "rmse_mm": 74.10657501220703,
+      "absrel": 0.7868493795394897
+    },
+    "virtual_unchecked": {
+      "coverage": 0.7368991457350503,
+      "pixels": 34677,
+      "mae_mm": 71.0171127319336,
+      "rmse_mm": 74.32210540771484,
+      "absrel": 0.7872802019119263
+    },
+    "virtual_checked": {
+      "coverage": 0.729355263717115,
+      "pixels": 34322,
+      "mae_mm": 71.04907989501953,
+      "rmse_mm": 74.35987854003906,
+      "absrel": 0.7872064113616943
+    },
+    "virtual_verified": {
+      "coverage": 0.7052785923753666,
+      "pixels": 33189,
+      "mae_mm": 70.923095703125,
+      "rmse_mm": 74.23980712890625,
+      "absrel": 0.7870234847068787
+    },
+    "real_mvs_same_frame_budget": {
+      "coverage": 0.7490968591950359,
+      "pixels": 35251,
+      "mae_mm": 71.09461212158203,
+      "rmse_mm": 74.48045349121094,
+      "absrel": 0.7879310250282288
+    }
+  },
+  "paired": {
+    "baseline": {
+      "common_pixels": 32670,
+      "common_coverage": 0.6942496493688639,
+      "before_mae_mm": 70.79950714111328,
+      "after_mae_mm": 70.7984848022461,
+      "gain_mm": 0.0010223388671875,
+      "new_pixel_fraction": 0.011028943006502614,
+      "new_pixel_mae_mm": 78.7664566040039,
+      "lost_pixel_fraction": 0.0013812741722980153,
+      "lost_pixel_mae_mm": 70.69945526123047
+    },
+    "render_only": {
+      "common_pixels": 33013,
+      "common_coverage": 0.7015385269242211,
+      "before_mae_mm": 70.80609893798828,
+      "after_mae_mm": 70.80514526367188,
+      "gain_mm": 0.00095367431640625,
+      "new_pixel_fraction": 0.0037400654511453952,
+      "new_pixel_mae_mm": 93.04578399658203,
+      "lost_pixel_fraction": 0.0003187555782226189,
+      "lost_pixel_mae_mm": 90.22814178466797
+    },
+    "virtual_unchecked": {
+      "common_pixels": 32956,
+      "common_coverage": 0.7003272557269752,
+      "before_mae_mm": 70.9080810546875,
+      "after_mae_mm": 70.9227066040039,
+      "gain_mm": -0.01462554931640625,
+      "new_pixel_fraction": 0.0049513366483913464,
+      "new_pixel_mae_mm": 70.97732543945312,
+      "lost_pixel_fraction": 0.03657189000807514,
+      "lost_pixel_mae_mm": 73.10515594482422
+    },
+    "virtual_checked": {
+      "common_pixels": 33002,
+      "common_coverage": 0.7013047728335245,
+      "before_mae_mm": 70.86577606201172,
+      "after_mae_mm": 70.8792724609375,
+      "gain_mm": -0.01349639892578125,
+      "new_pixel_fraction": 0.003973819541841982,
+      "new_pixel_mae_mm": 78.65611267089844,
+      "lost_pixel_fraction": 0.028050490883590462,
+      "lost_pixel_mae_mm": 75.63184356689453
+    },
+    "real_mvs_same_frame_budget": {
+      "common_pixels": 32855,
+      "common_coverage": 0.698180968166943,
+      "before_mae_mm": 70.91522216796875,
+      "after_mae_mm": 70.93492889404297,
+      "gain_mm": -0.01970672607421875,
+      "new_pixel_fraction": 0.0070976242084236476,
+      "new_pixel_mae_mm": 69.75846099853516,
+      "lost_pixel_fraction": 0.05091589102809299,
+      "lost_pixel_mae_mm": 73.55457305908203
+    }
+  }
+}

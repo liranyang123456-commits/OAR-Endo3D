@@ -1,0 +1,37 @@
+{
+  "sequence": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_t1_a/cecum_t1_a",
+  "train_ids": [
+    0,
+    17,
+    52,
+    69,
+    103,
+    120,
+    155,
+    172,
+    206,
+    223,
+    258,
+    275
+  ],
+  "test_ids": [
+    34,
+    86,
+    138,
+    189,
+    241
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt",
+  "initial_state": "vggt.npz",
+  "initialization_diagnostics": {}
+}

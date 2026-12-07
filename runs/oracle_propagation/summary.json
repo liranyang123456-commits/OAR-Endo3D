@@ -1,0 +1,235 @@
+{
+  "protocol": {
+    "rule": {
+      "radius_px": 14,
+      "extras_per_seed": 16,
+      "annulus_px": 2,
+      "emergency_k": 20,
+      "delta_threshold_mm": 0.01,
+      "steps": 36,
+      "seed": 15,
+      "partition": {
+        "depth_jump": 0.07,
+        "motion_jump": 0.012,
+        "guard_radius": 1,
+        "max_edge": 21,
+        "depth_span": 0.1,
+        "motion_span": 0.02,
+        "harmful_mm": 0.5
+      }
+    },
+    "source_sha256": "f9966aa233e3fc8a5095e87ebaf3dfbb1785b1a5ad291a91b46062380161c512"
+  },
+  "cohorts": {
+    "all_native": {
+      "clips": [
+        "seq_00900141",
+        "seq_00900179",
+        "seq_00900187",
+        "seq_00900346",
+        "seq_00900528",
+        "seq_00900669"
+      ],
+      "paired_gain_mm": [
+        0.0,
+        0.0,
+        0.008043720205997407,
+        0.00732802161941193,
+        0.0,
+        0.01131088476237514
+      ],
+      "median_mm": 0.003664010809705965,
+      "improved": 3
+    },
+    "all_extra_on_abstention": {
+      "clips": [
+        "seq_00900141",
+        "seq_00900179",
+        "seq_00900187",
+        "seq_00900346",
+        "seq_00900528",
+        "seq_00900669"
+      ],
+      "paired_gain_mm": [
+        0.010394216445016565,
+        0.034213468424316905,
+        0.008043720205997407,
+        0.00732802161941193,
+        0.0,
+        0.01131088476237514
+      ],
+      "median_mm": 0.009218968325506987,
+      "improved": 5
+    },
+    "frozen_five_native": {
+      "clips": [
+        "seq_00900141",
+        "seq_00900179",
+        "seq_00900187",
+        "seq_00900528",
+        "seq_00900669"
+      ],
+      "paired_gain_mm": [
+        0.0,
+        0.0,
+        0.008043720205997407,
+        0.0,
+        0.01131088476237514
+      ],
+      "median_mm": 0.0,
+      "improved": 2
+    },
+    "frozen_five_extra_on_abstention": {
+      "clips": [
+        "seq_00900141",
+        "seq_00900179",
+        "seq_00900187",
+        "seq_00900528",
+        "seq_00900669"
+      ],
+      "paired_gain_mm": [
+        0.010394216445016565,
+        0.034213468424316905,
+        0.008043720205997407,
+        0.0,
+        0.01131088476237514
+      ],
+      "median_mm": 0.010394216445016565,
+      "improved": 4
+    }
+  },
+  "sequences": [
+    {
+      "sequence": "seq_00900141",
+      "requested_k": 20,
+      "native_k": 0,
+      "k": 20,
+      "proposed": 244,
+      "eligible": 43,
+      "centers": {
+        "control": 0,
+        "single": 20,
+        "region": 340,
+        "cross": 340
+      },
+      "crossing": {
+        "other_component": 0,
+        "guard": 5
+      },
+      "valid": 73201,
+      "common": 72532,
+      "original_fraction": 0.00708623423175019,
+      "replay": 0.0
+    },
+    {
+      "sequence": "seq_00900179",
+      "requested_k": 20,
+      "native_k": 0,
+      "k": 20,
+      "proposed": 1068,
+      "eligible": 313,
+      "centers": {
+        "control": 0,
+        "single": 20,
+        "region": 340,
+        "cross": 340
+      },
+      "crossing": {
+        "other_component": 0,
+        "guard": 0
+      },
+      "valid": 222212,
+      "common": 213148,
+      "original_fraction": 0.004517987501642052,
+      "replay": 0.0
+    },
+    {
+      "sequence": "seq_00900187",
+      "requested_k": 34,
+      "native_k": 34,
+      "k": 34,
+      "proposed": 402,
+      "eligible": 139,
+      "centers": {
+        "control": 0,
+        "single": 34,
+        "region": 569,
+        "cross": 569
+      },
+      "crossing": {
+        "other_component": 0,
+        "guard": 0
+      },
+      "valid": 245760,
+      "common": 169396,
+      "original_fraction": 0.0067652128739757724,
+      "replay": 0.0
+    },
+    {
+      "sequence": "seq_00900346",
+      "requested_k": 20,
+      "native_k": 20,
+      "k": 20,
+      "proposed": 497,
+      "eligible": 121,
+      "centers": {
+        "control": 0,
+        "single": 20,
+        "region": 243,
+        "cross": 243
+      },
+      "crossing": {
+        "other_component": 4,
+        "guard": 21
+      },
+      "valid": 220425,
+      "common": 215684,
+      "original_fraction": 0.004135296517449838,
+      "replay": 0.0
+    },
+    {
+      "sequence": "seq_00900528",
+      "requested_k": 20,
+      "native_k": 0,
+      "k": 0,
+      "proposed": 0,
+      "eligible": 0,
+      "centers": {
+        "control": 0,
+        "single": 0,
+        "region": 0,
+        "cross": 0
+      },
+      "crossing": {
+        "other_component": 0,
+        "guard": 0
+      },
+      "valid": 224955,
+      "common": 158030,
+      "original_fraction": 0.0,
+      "replay": 0.0
+    },
+    {
+      "sequence": "seq_00900669",
+      "requested_k": 2,
+      "native_k": 2,
+      "k": 2,
+      "proposed": 1246,
+      "eligible": 332,
+      "centers": {
+        "control": 0,
+        "single": 2,
+        "region": 34,
+        "cross": 34
+      },
+      "crossing": {
+        "other_component": 0,
+        "guard": 0
+      },
+      "valid": 237069,
+      "common": 237052,
+      "original_fraction": 0.0004935625938612625,
+      "replay": 0.0
+    }
+  ]
+}

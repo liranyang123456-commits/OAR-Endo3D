@@ -1,0 +1,228 @@
+{
+  "diagnostics": {
+    "verification_ids": [
+      9,
+      22,
+      35,
+      48,
+      60,
+      73,
+      86,
+      99
+    ],
+    "localized": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pnp_inliers": [
+      1543,
+      2082,
+      1926,
+      1317,
+      1527,
+      1531,
+      1862,
+      2343
+    ],
+    "pnp_median_error_px": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "verification_pairs": 11,
+    "verification_tracks": 3218,
+    "same_frame_budget_real": {
+      "real_pairs": 37,
+      "real_depth_pixels": [
+        21321,
+        24921,
+        34295,
+        20827,
+        24937,
+        26410,
+        32202,
+        34405,
+        23243,
+        14843,
+        13199,
+        15889,
+        27265,
+        16752,
+        31463,
+        31659,
+        36105,
+        20433,
+        0,
+        0
+      ]
+    },
+    "acceptance_threshold": 0.08
+  },
+  "verified": {
+    "coverage": 0.8068752847643637,
+    "pixels": 244388,
+    "mae_mm": 5.004090785980225,
+    "rmse_mm": 7.370768070220947,
+    "absrel": 0.14863534271717072
+  },
+  "mesh": {
+    "accuracy_mean_mm": 2.0818748474121094,
+    "completeness_mean_mm": 4.764923572540283,
+    "precision_at_2mm": 0.5917403777193402,
+    "recall_at_2mm": 0.48133021207188587,
+    "predicted_samples_in_scope": 66928,
+    "reference_samples_in_scope": 302869
+  },
+  "same_frame_budget_real": {
+    "coverage": 0.8349390191559749,
+    "pixels": 252888,
+    "mae_mm": 4.724340915679932,
+    "rmse_mm": 7.121410846710205,
+    "absrel": 0.13487516343593597
+  },
+  "same_frame_budget_real_mesh": {
+    "accuracy_mean_mm": 1.9924308061599731,
+    "completeness_mean_mm": 4.372349739074707,
+    "precision_at_2mm": 0.6190723530898167,
+    "recall_at_2mm": 0.538410996173263,
+    "predicted_samples_in_scope": 71234,
+    "reference_samples_in_scope": 302869
+  },
+  "paired": {
+    "baseline": {
+      "common_pixels": 227595,
+      "common_coverage": 0.7514312504539722,
+      "before_mae_mm": 5.074397563934326,
+      "after_mae_mm": 5.055361270904541,
+      "gain_mm": 0.019036293029785156,
+      "new_pixel_fraction": 0.05544403431039151,
+      "new_pixel_mae_mm": 4.309226036071777,
+      "lost_pixel_fraction": 0.006890472197093257,
+      "lost_pixel_mae_mm": 4.9866623878479
+    },
+    "real_mvs_fused": {
+      "common_pixels": 232176,
+      "common_coverage": 0.7665559524831452,
+      "before_mae_mm": 4.853487014770508,
+      "after_mae_mm": 5.019453048706055,
+      "gain_mm": -0.16596603393554688,
+      "new_pixel_fraction": 0.04031933228121843,
+      "new_pixel_mae_mm": 4.712030410766602,
+      "lost_pixel_fraction": 0.06355280274166177,
+      "lost_pixel_mae_mm": 4.164726257324219
+    },
+    "virtual_unchecked": {
+      "common_pixels": 240306,
+      "common_coverage": 0.7933980890247687,
+      "before_mae_mm": 4.902852535247803,
+      "after_mae_mm": 4.990813255310059,
+      "gain_mm": -0.08796072006225586,
+      "new_pixel_fraction": 0.013477195739594957,
+      "new_pixel_mae_mm": 5.785735607147217,
+      "lost_pixel_fraction": 0.07694085485436572,
+      "lost_pixel_mae_mm": 4.697332382202148
+    },
+    "virtual_checked": {
+      "common_pixels": 239411,
+      "common_coverage": 0.7904431428741227,
+      "before_mae_mm": 4.969148635864258,
+      "after_mae_mm": 5.015433311462402,
+      "gain_mm": -0.04628467559814453,
+      "new_pixel_fraction": 0.016432141890241083,
+      "new_pixel_mae_mm": 4.458520889282227,
+      "lost_pixel_fraction": 0.046404210220481905,
+      "lost_pixel_mae_mm": 5.320688724517822
+    },
+    "real_mvs_same_frame_budget": {
+      "common_pixels": 231865,
+      "common_coverage": 0.7655291499659933,
+      "before_mae_mm": 4.834080219268799,
+      "after_mae_mm": 5.01456880569458,
+      "gain_mm": -0.18048858642578125,
+      "new_pixel_fraction": 0.04134613479837032,
+      "new_pixel_mae_mm": 4.810103893280029,
+      "lost_pixel_fraction": 0.06940986918998157,
+      "lost_pixel_mae_mm": 3.514019250869751
+    }
+  },
+  "common_coverage": 0.7288217853817658,
+  "all_shared_mae_mm": {
+    "baseline": 5.092032432556152,
+    "real_mvs_fused": 4.914034843444824,
+    "virtual_unchecked": 4.9916205406188965,
+    "virtual_checked": 5.02887487411499,
+    "real_mvs_same_frame_budget": 4.902444362640381,
+    "virtual_verified": 5.074032306671143
+  },
+  "candidate_audit": {
+    "labeled_candidates": 330892,
+    "harmful": 69600,
+    "helpful": 94174,
+    "scored_labeled": 117290,
+    "verified": {
+      "accepted_labeled": 29687,
+      "accepted_harmful": 9031,
+      "accepted_helpful": 8745,
+      "rejected_harmful": 60569,
+      "rejected_helpful": 85429
+    },
+    "legacy": {
+      "accepted_labeled": 216059,
+      "accepted_harmful": 38312,
+      "accepted_helpful": 56720,
+      "rejected_harmful": 31288,
+      "rejected_helpful": 37454
+    },
+    "unchecked": {
+      "accepted_labeled": 330892,
+      "accepted_harmful": 69600,
+      "accepted_helpful": 94174,
+      "rejected_harmful": 0,
+      "rejected_helpful": 0
+    },
+    "same_budget_expected": {
+      "legacy": {
+        "accepted_harmful": 5264.1562906428335,
+        "accepted_helpful": 7793.457527804905
+      },
+      "unchecked": {
+        "accepted_harmful": 6244.379434981806,
+        "accepted_helpful": 8449.1119096261
+      }
+    },
+    "scored_region": {
+      "verified": {
+        "accepted_labeled": 29687,
+        "accepted_harmful": 9031,
+        "accepted_helpful": 8745,
+        "rejected_harmful": 14813,
+        "rejected_helpful": 22218
+      },
+      "legacy": {
+        "accepted_labeled": 83055,
+        "accepted_harmful": 14185,
+        "accepted_helpful": 20802,
+        "rejected_harmful": 9659,
+        "rejected_helpful": 10161
+      },
+      "unchecked": {
+        "accepted_labeled": 117290,
+        "accepted_harmful": 23844,
+        "accepted_helpful": 30963,
+        "rejected_harmful": 0,
+        "rejected_helpful": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "sequence": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_t1_a/cecum_t1_a",
+  "train_ids": [
+    0,
+    17,
+    52,
+    69,
+    103,
+    120,
+    155,
+    172,
+    206,
+    223,
+    258,
+    275
+  ],
+  "test_ids": [
+    34,
+    86,
+    138,
+    189,
+    241
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-ba",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "rgb_pnp_edges": 11,
+    "selected_ba_seed": "rgb-pnp",
+    "bundle_adjustment": {
+      "vggt": {
+        "initial_median_error_px": 12.795391092962246,
+        "final_median_error_px": 0.6007775987792062,
+        "clipped_mean_error_px": 0.8867091772630152,
+        "observations": 7929,
+        "nfev": 85
+      },
+      "rgb-pnp": {
+        "initial_median_error_px": 0.8137901930667111,
+        "final_median_error_px": 0.23997540628143893,
+        "clipped_mean_error_px": 0.3223774481598385,
+        "observations": 7929,
+        "nfev": 58
+      }
+    },
+    "relative_depth_scale": 0.7549802854709919,
+    "frame_depth_support": [
+      {
+        "tracks": 114,
+        "influenced_pixels": 52482
+      },
+      {
+        "tracks": 192,
+        "influenced_pixels": 58290
+      },
+      {
+        "tracks": 330,
+        "influenced_pixels": 61520
+      },
+      {
+        "tracks": 467,
+        "influenced_pixels": 62031
+      },
+      {
+        "tracks": 546,
+        "influenced_pixels": 60866
+      },
+      {
+        "tracks": 648,
+        "influenced_pixels": 60822
+      },
+      {
+        "tracks": 685,
+        "influenced_pixels": 61028
+      },
+      {
+        "tracks": 803,
+        "influenced_pixels": 61639
+      },
+      {
+        "tracks": 883,
+        "influenced_pixels": 62052
+      },
+      {
+        "tracks": 1000,
+        "influenced_pixels": 62486
+      },
+      {
+        "tracks": 895,
+        "influenced_pixels": 60799
+      },
+      {
+        "tracks": 882,
+        "influenced_pixels": 60870
+      }
+    ]
+  }
+}

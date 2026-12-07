@@ -1,0 +1,137 @@
+{
+  "sequence": "segment_02_47s_52s",
+  "fit": [
+    20,
+    26,
+    32,
+    35,
+    38,
+    44,
+    50,
+    53
+  ],
+  "verification": [
+    21,
+    25,
+    29,
+    33,
+    37,
+    41,
+    45,
+    49
+  ],
+  "verification_by_round": [
+    [
+      21,
+      29,
+      37,
+      45
+    ],
+    [
+      25,
+      33,
+      41,
+      49
+    ]
+  ],
+  "test": [
+    23,
+    31,
+    39,
+    47
+  ],
+  "reference": null,
+  "checkpoint": "/mnt/d/ego_motiion_Camera/results/egolite/r_v2/best.pth",
+  "protocol": {
+    "steps_per_stage": 36,
+    "rounds": 2,
+    "matcher": "dlnr"
+  },
+  "nodes": 1043,
+  "anchor_nodes": 366,
+  "records": {
+    "rigid": {
+      "loss": 0.12550526070925924
+    },
+    "deformation": {
+      "loss": 0.11305641382932663
+    },
+    "unchecked": {
+      "loss": 0.09043190255761147,
+      "target_surfels": 465
+    },
+    "acquired_1": {
+      "loss": 0.08899770863354206
+    },
+    "verified_1": {
+      "proposed": 498,
+      "checkable": 170,
+      "accepted": 0,
+      "max_parallax_deg": 6.916625399699293,
+      "median_score": -0.0019283299819854763,
+      "target_surfels": 0,
+      "loss": 0.08899830923312241
+    },
+    "acquired_2": {
+      "loss": 0.08283722338577111
+    },
+    "verified_2": {
+      "proposed": 486,
+      "checkable": 151,
+      "accepted": 6,
+      "max_parallax_deg": 7.978149479029816,
+      "median_score": -0.0022098667691811315,
+      "target_surfels": 5,
+      "loss": 0.08395164956649144
+    }
+  },
+  "view_time_rgb_change": [
+    0.21286320686340332,
+    0.06958957761526108
+  ],
+  "shared_rgb_pixels": 281212,
+  "image_metrics": {
+    "rigid": {
+      "rgb_coverage": 0.9620452470876472,
+      "trajectory_ate_sim3_mm": 4.331961104294297,
+      "heldout_trajectory_rmse_mm": 3.6395653860964114,
+      "heldout_rgb_mae": 0.12345023453235626
+    },
+    "deformation": {
+      "rgb_coverage": 0.9664226839456654,
+      "trajectory_ate_sim3_mm": 4.331961104294297,
+      "heldout_trajectory_rmse_mm": 3.6395653860964114,
+      "heldout_rgb_mae": 0.1180967167019844
+    },
+    "unchecked": {
+      "rgb_coverage": 0.9726121760611891,
+      "trajectory_ate_sim3_mm": 4.3169383957713405,
+      "heldout_trajectory_rmse_mm": 3.605384006365221,
+      "heldout_rgb_mae": 0.11726664006710052
+    },
+    "acquired_1": {
+      "rgb_coverage": 0.972819171137421,
+      "trajectory_ate_sim3_mm": 4.3169383957713405,
+      "heldout_trajectory_rmse_mm": 3.605384006365221,
+      "heldout_rgb_mae": 0.1173248142004013
+    },
+    "verified_1": {
+      "rgb_coverage": 0.9728157777755155,
+      "trajectory_ate_sim3_mm": 4.3169383957713405,
+      "heldout_trajectory_rmse_mm": 3.605384006365221,
+      "heldout_rgb_mae": 0.11733488738536835
+    },
+    "acquired_2": {
+      "rgb_coverage": 0.9761107321856983,
+      "trajectory_ate_sim3_mm": 4.289191808586527,
+      "heldout_trajectory_rmse_mm": 3.549680677193965,
+      "heldout_rgb_mae": 0.11769348382949829
+    },
+    "verified_2": {
+      "rgb_coverage": 0.9761378790809419,
+      "trajectory_ate_sim3_mm": 4.2892202625404545,
+      "heldout_trajectory_rmse_mm": 3.549740384441208,
+      "heldout_rgb_mae": 0.11764857172966003
+    }
+  }
+}

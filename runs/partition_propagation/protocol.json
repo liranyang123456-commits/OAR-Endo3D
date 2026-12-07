@@ -1,0 +1,12 @@
+{
+  "parameters": {
+    "depth_jump": 0.07,
+    "motion_jump": 0.012,
+    "guard_radius": 1,
+    "max_edge": 21,
+    "depth_span": 0.1,
+    "motion_span": 0.02,
+    "harmful_mm": 0.5
+  },
+  "sha256": "4507cd07dfcba740fa93007b39354c20450a43baa36884438c6e56cce7e80e0b"
+}

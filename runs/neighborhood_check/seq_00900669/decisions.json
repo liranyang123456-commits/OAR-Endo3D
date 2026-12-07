@@ -1,0 +1,60 @@
+[
+  {
+    "node": 896,
+    "centers": 17,
+    "interior_counts": [
+      63,
+      63,
+      40
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      -0.0012761254061999542,
+      0.005925091714762323,
+      0.006724396045189429
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": true,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": false,
+    "accepted": false
+  },
+  {
+    "node": 1455,
+    "centers": 17,
+    "interior_counts": [
+      112,
+      112,
+      28
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      -0.001632979397421179,
+      -0.009612576117635266,
+      0.01311907505951463
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": false,
+    "boundary_pass": true,
+    "accepted": false
+  }
+]

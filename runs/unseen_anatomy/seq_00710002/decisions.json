@@ -1,0 +1,31 @@
+[
+  {
+    "node": 333,
+    "centers": 17,
+    "interior_counts": [
+      88,
+      88,
+      0
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.00024222729055211484,
+      0.001425818327792234,
+      null
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  }
+]

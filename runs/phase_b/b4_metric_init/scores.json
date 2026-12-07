@@ -1,0 +1,228 @@
+{
+  "usable": 10,
+  "eligible": 12,
+  "mae_mm": {
+    "mono": 7.106968239099414,
+    "shaft": 10.292345536109922,
+    "stereo_scale": 4.724125950476385,
+    "stereo_shape": 7.499401700049229,
+    "b4_consistent_planar": 5.115704946287254
+  },
+  "by_organ": {
+    "Seq07_Stomach_Med": {
+      "n": 6,
+      "mae_mm": {
+        "mono": 8.756677661097013,
+        "shaft": 10.383915935304485,
+        "stereo_scale": 5.829258579194438,
+        "stereo_shape": 5.3686781757651305,
+        "b4_consistent_planar": 6.630158401922739
+      }
+    },
+    "Seq10_Pancreas_Med": {
+      "n": 4,
+      "mae_mm": {
+        "mono": 4.632404106103016,
+        "shaft": 10.154989937318078,
+        "stereo_scale": 3.0664270073993043,
+        "stereo_shape": 10.695486986475377,
+        "b4_consistent_planar": 2.844024762834022
+      }
+    }
+  },
+  "by_window": {
+    "0": {
+      "n": 5,
+      "mae_mm": {
+        "mono": 7.101191123955094,
+        "shaft": 11.552418416088031,
+        "stereo_scale": 5.709363818353456,
+        "stereo_shape": 4.597742289785145,
+        "b4_consistent_planar": 5.985085785573693
+      }
+    },
+    "24": {
+      "n": 5,
+      "mae_mm": {
+        "mono": 7.112745354243733,
+        "shaft": 9.032272656131813,
+        "stereo_scale": 3.738888082599312,
+        "stereo_shape": 10.401061110313313,
+        "b4_consistent_planar": 4.246324107000812
+      }
+    }
+  },
+  "b4_gain_over_mono": 1.9912632928121603,
+  "b4_gain_over_stereo_scale": -0.3915789958108693,
+  "b4_gain_over_phase_a_shape": 2.383696753761975,
+  "rows": [
+    {
+      "sequence": "Seq07_Stomach_Med",
+      "start": 0,
+      "frame": 3,
+      "measurable": true,
+      "length_mm": {
+        "mono": 32.65351821680739,
+        "shaft": 30.69603780299533,
+        "stereo_scale": 35.43255295917769,
+        "stereo_shape": 35.41398240073317,
+        "b4_consistent_planar": 35.89676676465681,
+        "reference": 48.34657070726837
+      }
+    },
+    {
+      "sequence": "Seq07_Stomach_Med",
+      "start": 0,
+      "frame": 11,
+      "measurable": true,
+      "length_mm": {
+        "mono": 21.56618312551869,
+        "shaft": 20.273355480435686,
+        "stereo_scale": 23.401611607739973,
+        "stereo_shape": 24.01532272675319,
+        "b4_consistent_planar": 21.074408936740017,
+        "reference": 23.96744578017328
+      }
+    },
+    {
+      "sequence": "Seq07_Stomach_Med",
+      "start": 0,
+      "frame": 19,
+      "measurable": true,
+      "length_mm": {
+        "mono": 27.03387087358369,
+        "shaft": 25.413272960986298,
+        "stereo_scale": 29.334637757849592,
+        "stereo_shape": 28.559637603864854,
+        "b4_consistent_planar": 28.19424349482706,
+        "reference": 34.80664620476929
+      }
+    },
+    {
+      "sequence": "Seq07_Stomach_Med",
+      "start": 24,
+      "frame": 27,
+      "measurable": true,
+      "length_mm": {
+        "mono": 20.51303819200328,
+        "shaft": 18.86965646447524,
+        "stereo_scale": 25.355134798013484,
+        "stereo_shape": 35.55979603241894,
+        "b4_consistent_planar": 27.868687441312222,
+        "reference": 32.53567924653458
+      }
+    },
+    {
+      "sequence": "Seq07_Stomach_Med",
+      "start": 24,
+      "frame": 35,
+      "measurable": true,
+      "length_mm": {
+        "mono": 20.96685774316321,
+        "shaft": 19.287120638524527,
+        "stereo_scale": 25.916076315182337,
+        "stereo_shape": 26.487601933356846,
+        "b4_consistent_planar": 30.59798014790628,
+        "reference": 24.032996599724765
+      }
+    },
+    {
+      "sequence": "Seq07_Stomach_Med",
+      "start": 24,
+      "frame": 43,
+      "measurable": true,
+      "length_mm": {
+        "mono": 19.589638143206674,
+        "shaft": 18.020233301621023,
+        "stereo_scale": 24.213766778650456,
+        "stereo_shape": 23.66796064133994,
+        "b4_consistent_planar": 24.580102160249215,
+        "reference": 31.173833722394733
+      }
+    },
+    {
+      "sequence": "Seq10_Pancreas_Med",
+      "start": 0,
+      "frame": 3,
+      "measurable": false,
+      "length_mm": {
+        "mono": null,
+        "shaft": null,
+        "stereo_scale": null,
+        "stereo_shape": null,
+        "b4_consistent_planar": null,
+        "reference": null
+      }
+    },
+    {
+      "sequence": "Seq10_Pancreas_Med",
+      "start": 0,
+      "frame": 11,
+      "measurable": true,
+      "length_mm": {
+        "mono": 29.323120216496154,
+        "shaft": 17.79556990723923,
+        "stereo_scale": 29.394203392122186,
+        "stereo_shape": 23.516350467156123,
+        "b4_consistent_planar": 26.542534477017092,
+        "reference": 22.929059826651372
+      }
+    },
+    {
+      "sequence": "Seq10_Pancreas_Med",
+      "start": 0,
+      "frame": 19,
+      "measurable": true,
+      "length_mm": {
+        "mono": 47.43012046033777,
+        "shaft": 28.784319500732902,
+        "stereo_scale": 47.54511005511451,
+        "stereo_shape": 47.50097825956587,
+        "b4_consistent_planar": 46.318214432451605,
+        "reference": 50.6749252139673
+      }
+    },
+    {
+      "sequence": "Seq10_Pancreas_Med",
+      "start": 24,
+      "frame": 27,
+      "measurable": false,
+      "length_mm": {
+        "mono": null,
+        "shaft": null,
+        "stereo_scale": null,
+        "stereo_shape": null,
+        "b4_consistent_planar": null,
+        "reference": null
+      }
+    },
+    {
+      "sequence": "Seq10_Pancreas_Med",
+      "start": 24,
+      "frame": 35,
+      "measurable": true,
+      "length_mm": {
+        "mono": 29.185114638303453,
+        "shaft": 19.355131519223757,
+        "stereo_scale": 25.3009736958937,
+        "stereo_shape": 41.868907946378116,
+        "b4_consistent_planar": 25.129824693638728,
+        "reference": 26.63356363251218
+      }
+    },
+    {
+      "sequence": "Seq10_Pancreas_Med",
+      "start": 24,
+      "frame": 43,
+      "measurable": true,
+      "length_mm": {
+        "mono": 37.577422850098046,
+        "shaft": 24.920790571614212,
+        "stereo_scale": 32.576381943606705,
+        "stereo_shape": 55.02358861208096,
+        "b4_consistent_planar": 33.14039725553279,
+        "reference": 31.238222574951568
+      }
+    }
+  ]
+}

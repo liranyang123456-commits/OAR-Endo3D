@@ -1,0 +1,32 @@
+{
+  "trial_steps": 7,
+  "final_steps": 36,
+  "seed": 15,
+  "whole_score": "diagnostic only",
+  "source_sha256": "67c2904f5e0acf48d7f3eb5bcdeeff66f8751ba3c55b4b0edade398a88b2fa8c",
+  "direct_protocol": {
+    "parameters": {
+      "radius": 14,
+      "min_pixels": 3,
+      "min_views": 2,
+      "parallax_deg": 0.8,
+      "z_tolerance": 0.09,
+      "relative_depth_change": 0.0001,
+      "random_seeds": [
+        14,
+        27,
+        53
+      ]
+    },
+    "source_sha256": "5faabfcdd61ba74341e7169bc2aaca514a5d2f975aeeeb5d45079a9611454f97",
+    "check_frames": [
+      5,
+      13,
+      21
+    ],
+    "stages": [
+      "direct",
+      "fit"
+    ]
+  }
+}

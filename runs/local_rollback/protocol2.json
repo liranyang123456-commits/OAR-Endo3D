@@ -1,0 +1,93 @@
+{
+  "cohort": [
+    "seq_00900244",
+    "seq_00900317",
+    "seq_00900572",
+    "seq_00900151",
+    "seq_00900387",
+    "seq_00900389"
+  ],
+  "meshes": [
+    "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_mold/cecum_mold/cecum_mold_core.stl",
+    "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/trans_mold/trans_mold/trans_mold_core.stl"
+  ],
+  "mesh_sha256": [
+    "583e6eb75f74bca2e37715dd4e217f77270b7e06aef8ba4a9713e5d046acfded",
+    "5607fedad048ea00fb90334fb44cf15465874caf28f9d30ba07b4edee90edc8c"
+  ],
+  "rule": {
+    "vote_arms": [
+      "direct",
+      "trial"
+    ],
+    "interior_keep": "inside_pass keeps class-0 and class-2 shifts",
+    "guard_keep": "edge_pass keeps class-1 shifts",
+    "neither": "whole-point veto",
+    "final_steps": 36,
+    "seed": 15,
+    "endpoint": "Clipwise final MAE difference from zero update on common guard-zone rays of the original gate's neighborhoods; whole surface secondary.",
+    "coverage": "Valid and within 2 mm divided by all reference rays in each baseline zone.",
+    "evaluation": "Simulator camera and first-frame tissue scale for evaluation only."
+  },
+  "rule_unchanged_from": {
+    "vote_arms": [
+      "direct",
+      "trial"
+    ],
+    "interior_keep": "inside_pass keeps class-0 and class-2 shifts",
+    "guard_keep": "edge_pass keeps class-1 shifts",
+    "neither": "whole-point veto",
+    "final_steps": 36,
+    "seed": 15,
+    "endpoint": "Clipwise final MAE difference from zero update on common guard-zone rays of the original gate's neighborhoods; whole surface secondary.",
+    "coverage": "Valid and within 2 mm divided by all reference rays in each baseline zone.",
+    "evaluation": "Simulator camera and first-frame tissue scale for evaluation only."
+  },
+  "trajectory_sha256": {
+    "seq_00900106": "3190750a1a3c767f54a33b30e07c2a33ffc4632a313535b514fb6333deccf17f",
+    "seq_00900107": "16b347666970c698cfd4b23c87a621c451900c9bcd220e50113eee44b3ffc083",
+    "seq_00900109": "3cc8f49aea700d41641bc5ddfc191ffaea22b1d88a3ce41f04fe704817ef980f",
+    "seq_00900117": "91a3a9879ea29c3d9a3e13fde698375c29b84c808118c1f4eb9a722bd41e97a0",
+    "seq_00900141": "e0b58e19d3ee0fbd7c93ce8df37a6781d453b941fe317e7ba07b7d87b69fd5c4",
+    "seq_00900147": "2df9c3fcffec97169f4dcd224381f9de2977917973027bbd6313b4df7be09b2f",
+    "seq_00900179": "0becb60daa2ca4e8a4f2d83a8342c2d39260012bebf366d84bb689901537051b",
+    "seq_00900187": "27e39534d8d6f878b9453ef534ea040b01596a729b6f6c8497c20b7e9084a5f6",
+    "seq_00900209": "2bf57e11ace2115c5704baf4a048621fa3e2e9e82afd27f08bfa1df292b3a38b",
+    "seq_00900233": "6fe1bda51d595aa9cedaeb41221958980a8665bb29d4b353786609d783e496e9",
+    "seq_00900248": "7d2f12d1bc790a7299ef09aa4113cdc20e48973a1f5a2123d739b15afb3259cd",
+    "seq_00900346": "b52bac180e87d5321b3e2f5b37fa01fa58696c34c607f7a547a3a3795e3b81c3",
+    "seq_00900528": "4c80925e4e8dd9363c981e03f3a104bb3aa3e0d11e29d515fb92e6c85d464934",
+    "seq_00900669": "31dc35897fba1f551cf2e2802c4a985def24b29f0d729dd2865cea3d2ea24c5a",
+    "seq_00900226": "5309774c4fc3abf64df251b983e2dc86e245bd18ab5d1d4175b6ecfe19510dfa",
+    "seq_00900268": "8fc7c5ee014291db5215f80f8060d60cdc94e469144bd1d24dfc05b3e42f22d0",
+    "seq_00900382": "a54df82171ca4fafa875a9abdc1c63ccf714715bca49abe063060e25666e76c6",
+    "seq_00900510": "1417574b14bccc924bd7cb3cfc44e940f61b09a41c7f0c06900d45ffe7126ad4",
+    "seq_00900593": "9ecd955a7c3aeca04abc81c04333c3eee9242dc02c9c09b84646f28b61a23162",
+    "seq_00900119": "43a6ac59e3051b588412513189f6e0e0f4e7556361a7dcf8bcde22c2fcd78e75",
+    "seq_00900247": "fdeec202be9d7285cd0674dde25cedb8d9486e047bca8efde0e6ef750273b36c",
+    "seq_00900283": "4f199249865935e30b3ea109682157dc3688a479f8f58cc74c61340aeb61e55a",
+    "seq_00900288": "8479f0f50a5d550445bdcc5943e79dc5eec2ff31ec5fb8a3353f910d53dfcc84",
+    "seq_00900402": "7293d0274e34619a563c6d22f70d16d16e16cab03bb296247be2f2a730069c8a",
+    "seq_00900407": "354d86f36cdbdb0f1b5ffc87832aa3dd6b15d3d63c3c8757aead64409b7acde1",
+    "seq_00900244": "720d0cb96717ac734691056e35cf6b993ddfdd1469665683e61e90273c0784e3",
+    "seq_00900317": "2d1dbc4f87b32fdd08ff92b8caee5c4cc5c921f42fb75e64b11de7a59694136d",
+    "seq_00900572": "9e3f49a6c9dca070824e7b61ba4f405195f49e373f4aee42d304d2e53dd63a4a",
+    "seq_00900151": "d09d635022557b56303826a43741efef6546f8926a425ddf12243b2ddc77ff4d",
+    "seq_00900387": "a93af756de22f53efab52723b422bbd6e6bb56d90ca79c3a0cc167a801de60fa",
+    "seq_00900389": "e72895ab61e07f652844150553703e6fdaf8c68f2d5237c92463bee411cba856"
+  },
+  "registration": "Frozen after cohort one reported; no clip of this cohort had been scored.",
+  "arms": "zero, original gate, direct veto, trial veto, zone-gated rollback on both vote sets; 36-step final fits",
+  "source_sha256": {
+    "local_rollback_study.py": "7ff6f407dd7634fbd008203bb594c75d685c016f08ed3e503ade2b99f9ff6eac",
+    "local_rollback_transfer2.py": "1cc23bc1a2d1fe2674067938179280938414c4e00fbd578425207230c45bd4d3",
+    "checked_propagation_study.py": "a32b4d5ff18ef3b70c6b0fd201bb58f9fa1925f5b45ad182ab9e15fd716943bb",
+    "trial_refit_study.py": "67c2904f5e0acf48d7f3eb5bcdeeff66f8751ba3c55b4b0edade398a88b2fa8c",
+    "neighborhood_check.py": "5faabfcdd61ba74341e7169bc2aaca514a5d2f975aeeeb5d45079a9611454f97",
+    "dynamic_scene_study.py": "bc2dbcc9fc78330f6b46c6fe2a2b3f3d9a7802f25aefe70eac4006f4c1de5561",
+    "material_motion.py": "1d2868b1371cca942911941fedcb5038b34f2559e5d9e5b155c77f24b7448055",
+    "material_partition_study.py": "4507cd07dfcba740fa93007b39354c20450a43baa36884438c6e56cce7e80e0b",
+    "oracle_propagation_study.py": "f9966aa233e3fc8a5095e87ebaf3dfbb1785b1a5ad291a91b46062380161c512",
+    "independent_boundary_study.py": "f78019fb71b16819a786e75f722500456a87e1c4284477a5f004859dab4cf399"
+  }
+}

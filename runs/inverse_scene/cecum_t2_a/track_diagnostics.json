@@ -1,0 +1,44 @@
+{
+  "verification_ids": [
+    34,
+    80,
+    126,
+    172,
+    219,
+    265,
+    311,
+    357
+  ],
+  "localized": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "pnp_inliers": [
+    1839,
+    2234,
+    2209,
+    1948,
+    2068,
+    2220,
+    1765,
+    2326
+  ],
+  "pnp_median_error_px": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8
+  ],
+  "verification_pairs": 12,
+  "verification_tracks": 4175
+}

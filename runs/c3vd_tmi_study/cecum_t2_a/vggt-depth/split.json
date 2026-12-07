@@ -1,0 +1,96 @@
+{
+  "sequence": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/c3vd_study/cecum_t2_a",
+  "train_ids": [
+    0,
+    23,
+    69,
+    92,
+    138,
+    161,
+    208,
+    231,
+    277,
+    300,
+    346,
+    369
+  ],
+  "test_ids": [
+    46,
+    115,
+    184,
+    254,
+    323
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-depth",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "fixed_camera_fit": {
+      "observations": 7467,
+      "nfev": 85,
+      "initial_median_error_px": 9.136206170638204,
+      "final_median_error_px": 5.311038602538682
+    },
+    "relative_depth_scale": 0.36386068665268984,
+    "frame_depth_support": [
+      {
+        "tracks": 10,
+        "influenced_pixels": 8355
+      },
+      {
+        "tracks": 22,
+        "influenced_pixels": 17063
+      },
+      {
+        "tracks": 87,
+        "influenced_pixels": 25807
+      },
+      {
+        "tracks": 128,
+        "influenced_pixels": 41847
+      },
+      {
+        "tracks": 196,
+        "influenced_pixels": 52910
+      },
+      {
+        "tracks": 397,
+        "influenced_pixels": 52781
+      },
+      {
+        "tracks": 88,
+        "influenced_pixels": 22972
+      },
+      {
+        "tracks": 143,
+        "influenced_pixels": 32116
+      },
+      {
+        "tracks": 74,
+        "influenced_pixels": 35355
+      },
+      {
+        "tracks": 140,
+        "influenced_pixels": 36276
+      },
+      {
+        "tracks": 44,
+        "influenced_pixels": 20517
+      },
+      {
+        "tracks": 52,
+        "influenced_pixels": 19730
+      }
+    ]
+  }
+}

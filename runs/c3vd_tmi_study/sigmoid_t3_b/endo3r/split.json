@@ -1,0 +1,53 @@
+{
+  "sequence": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/c3vd_study/sigmoid_t3_b",
+  "train_ids": [
+    0,
+    33,
+    100,
+    134,
+    201,
+    234,
+    301,
+    334,
+    401,
+    435,
+    502,
+    535
+  ],
+  "test_ids": [
+    67,
+    167,
+    268,
+    368,
+    468
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "endo3r",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "pnp_inliers": [
+      4119,
+      4520,
+      4973,
+      5633,
+      6071,
+      5514,
+      5041,
+      4958,
+      4059,
+      3752,
+      3724,
+      3796
+    ],
+    "predicted_focal_px": 281.416259765625
+  }
+}

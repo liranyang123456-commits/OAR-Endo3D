@@ -1,0 +1,66 @@
+{
+  "stereo_backend": "dlnr",
+  "virtual_centers": 6,
+  "stereo_iters": 10,
+  "virtual_camera_count": 18,
+  "virtual_stereo_pairs": 12,
+  "voxel_ratio": 0.009,
+  "frames": [
+    {
+      "center": 0,
+      "renderer_depth_pixels": 62720,
+      "consensus_pixels": 57061,
+      "accepted_pixels": 43667
+    },
+    {
+      "center": 1,
+      "renderer_depth_pixels": 62720,
+      "consensus_pixels": 57672,
+      "accepted_pixels": 43830
+    },
+    {
+      "center": 2,
+      "renderer_depth_pixels": 62720,
+      "consensus_pixels": 57189,
+      "accepted_pixels": 44068
+    },
+    {
+      "center": 3,
+      "renderer_depth_pixels": 62642,
+      "consensus_pixels": 56540,
+      "accepted_pixels": 42603
+    },
+    {
+      "center": 4,
+      "renderer_depth_pixels": 62440,
+      "consensus_pixels": 57462,
+      "accepted_pixels": 42679
+    },
+    {
+      "center": 5,
+      "renderer_depth_pixels": 62385,
+      "consensus_pixels": 57316,
+      "accepted_pixels": 42341
+    }
+  ],
+  "proposed_pixels": 343240,
+  "accepted_pixels": 259188,
+  "real_mvs": {
+    "real_pairs": 21,
+    "real_depth_pixels": [
+      14003,
+      21535,
+      3213,
+      0,
+      0,
+      901,
+      2676,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "rejected_pixels": 84052
+}

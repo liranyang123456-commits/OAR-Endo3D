@@ -1,0 +1,234 @@
+[
+  {
+    "node": 774,
+    "centers": 17,
+    "interior_counts": [
+      62,
+      62,
+      51
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.021256745961129003,
+      0.046622826828394616,
+      -0.01860931482362072
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  },
+  {
+    "node": 891,
+    "centers": 17,
+    "interior_counts": [
+      119,
+      119,
+      79
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.011381719590912939,
+      0.0008690687261593311,
+      -0.017729055621800036
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  },
+  {
+    "node": 931,
+    "centers": 17,
+    "interior_counts": [
+      166,
+      166,
+      115
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.01702123810262151,
+      0.024534807687496753,
+      -0.02974842652282506
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  },
+  {
+    "node": 974,
+    "centers": 17,
+    "interior_counts": [
+      208,
+      208,
+      145
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.028140478573658916,
+      0.06402530651637751,
+      -0.027983851899946593
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  },
+  {
+    "node": 975,
+    "centers": 17,
+    "interior_counts": [
+      68,
+      68,
+      64
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.0048913844290936585,
+      0.01283565990498696,
+      -0.005241782119497846
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  },
+  {
+    "node": 1106,
+    "centers": 17,
+    "interior_counts": [
+      42,
+      42,
+      2
+    ],
+    "boundary_counts": [
+      6,
+      6,
+      0
+    ],
+    "interior_votes": [
+      -0.004110578116539183,
+      -0.03502863245187705,
+      null
+    ],
+    "boundary_votes": [
+      -0.0034487932428900353,
+      -0.031886783732549884,
+      null
+    ],
+    "boundary_present": true,
+    "lost_boundary": 0,
+    "interior_pass": false,
+    "boundary_pass": false,
+    "accepted": false
+  },
+  {
+    "node": 1185,
+    "centers": 17,
+    "interior_counts": [
+      106,
+      106,
+      8
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.02194376653079526,
+      0.07061314150329351,
+      -0.03187486848506177
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  },
+  {
+    "node": 1201,
+    "centers": 17,
+    "interior_counts": [
+      23,
+      15,
+      8
+    ],
+    "boundary_counts": [
+      0,
+      0,
+      0
+    ],
+    "interior_votes": [
+      0.0014810205946027635,
+      -0.0617770559490423,
+      0.04069910221194377
+    ],
+    "boundary_votes": [
+      null,
+      null,
+      null
+    ],
+    "boundary_present": false,
+    "lost_boundary": 0,
+    "interior_pass": true,
+    "boundary_pass": true,
+    "accepted": true
+  }
+]

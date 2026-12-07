@@ -1,0 +1,58 @@
+{
+  "sequence": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/c3vd_study/trans_t2_b",
+  "train_ids": [
+    0,
+    6,
+    19,
+    26,
+    38,
+    45,
+    57,
+    64,
+    76,
+    83,
+    96,
+    102
+  ],
+  "test_ids": [
+    13,
+    32,
+    51,
+    70,
+    89
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-pose",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "rgb_pnp_edges": 11,
+    "selected_ba_seed": "vggt",
+    "bundle_adjustment": {
+      "vggt": {
+        "initial_median_error_px": 8.363280826373687,
+        "final_median_error_px": 0.36431608879617644,
+        "clipped_mean_error_px": 0.4616975151839489,
+        "observations": 8693,
+        "nfev": 58
+      },
+      "rgb-pnp": {
+        "initial_median_error_px": 0.4584132079799931,
+        "final_median_error_px": 0.36479706712355153,
+        "clipped_mean_error_px": 0.46196389619463324,
+        "observations": 8693,
+        "nfev": 22
+      }
+    },
+    "ba_to_raw_depth_scale": 0.8026296459600994
+  }
+}

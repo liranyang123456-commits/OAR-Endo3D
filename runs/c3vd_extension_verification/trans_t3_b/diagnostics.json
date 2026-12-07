@@ -1,0 +1,70 @@
+{
+  "verification_ids": [
+    20,
+    46,
+    73,
+    99,
+    126,
+    153,
+    179,
+    206
+  ],
+  "localized": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "pnp_inliers": [
+    1693,
+    1900,
+    1857,
+    1830,
+    1750,
+    1672,
+    1683,
+    1626
+  ],
+  "pnp_median_error_px": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8
+  ],
+  "verification_pairs": 6,
+  "verification_tracks": 806,
+  "same_frame_budget_real": {
+    "real_pairs": 37,
+    "real_depth_pixels": [
+      18241,
+      13804,
+      12663,
+      6285,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      323,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "acceptance_threshold": 0.08
+}

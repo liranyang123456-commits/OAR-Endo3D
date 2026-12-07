@@ -1,0 +1,228 @@
+{
+  "diagnostics": {
+    "verification_ids": [
+      20,
+      46,
+      73,
+      99,
+      126,
+      153,
+      179,
+      206
+    ],
+    "localized": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pnp_inliers": [
+      1693,
+      1900,
+      1857,
+      1830,
+      1750,
+      1672,
+      1683,
+      1626
+    ],
+    "pnp_median_error_px": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "verification_pairs": 6,
+    "verification_tracks": 806,
+    "same_frame_budget_real": {
+      "real_pairs": 37,
+      "real_depth_pixels": [
+        18241,
+        13804,
+        12663,
+        6285,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        323,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "acceptance_threshold": 0.08
+  },
+  "verified": {
+    "coverage": 0.8509048096915317,
+    "pixels": 259463,
+    "mae_mm": 5.249667644500732,
+    "rmse_mm": 6.828929901123047,
+    "absrel": 0.19803865253925323
+  },
+  "mesh": {
+    "accuracy_mean_mm": 1.8243262767791748,
+    "completeness_mean_mm": 5.182643890380859,
+    "precision_at_2mm": 0.6695724956965303,
+    "recall_at_2mm": 0.48776998894317963,
+    "predicted_samples_in_scope": 63321,
+    "reference_samples_in_scope": 274039
+  },
+  "same_frame_budget_real": {
+    "coverage": 0.6665092514249359,
+    "pixels": 203236,
+    "mae_mm": 4.8187456130981445,
+    "rmse_mm": 6.842013835906982,
+    "absrel": 0.13774558901786804
+  },
+  "same_frame_budget_real_mesh": {
+    "accuracy_mean_mm": 1.7195121049880981,
+    "completeness_mean_mm": 4.773809432983398,
+    "precision_at_2mm": 0.6998196844477836,
+    "recall_at_2mm": 0.5197508383843176,
+    "predicted_samples_in_scope": 66550,
+    "reference_samples_in_scope": 274039
+  },
+  "paired": {
+    "baseline": {
+      "common_pixels": 193924,
+      "common_coverage": 0.6359706945291644,
+      "before_mae_mm": 4.806004047393799,
+      "after_mae_mm": 4.80557918548584,
+      "gain_mm": 0.0004248619079589844,
+      "new_pixel_fraction": 0.21493411516236727,
+      "new_pixel_mae_mm": 6.563686847686768,
+      "lost_pixel_fraction": 0.0035975941703888814,
+      "lost_pixel_mae_mm": 5.369508743286133
+    },
+    "real_mvs_fused": {
+      "common_pixels": 194816,
+      "common_coverage": 0.6388959944379948,
+      "before_mae_mm": 4.797910690307617,
+      "after_mae_mm": 4.8014068603515625,
+      "gain_mm": -0.0034961700439453125,
+      "new_pixel_fraction": 0.21200881525353693,
+      "new_pixel_mae_mm": 6.600519180297852,
+      "lost_pixel_fraction": 0.030745164400543083,
+      "lost_pixel_mae_mm": 4.25938606262207
+    },
+    "virtual_unchecked": {
+      "common_pixels": 257266,
+      "common_coverage": 0.8436997828981457,
+      "before_mae_mm": 5.266584396362305,
+      "after_mae_mm": 5.250588893890381,
+      "gain_mm": 0.015995502471923828,
+      "new_pixel_fraction": 0.007205026793385937,
+      "new_pixel_mae_mm": 5.141844272613525,
+      "lost_pixel_fraction": 0.08833290700038698,
+      "lost_pixel_mae_mm": 4.871784687042236
+    },
+    "virtual_checked": {
+      "common_pixels": 257299,
+      "common_coverage": 0.8438080058768357,
+      "before_mae_mm": 5.231766700744629,
+      "after_mae_mm": 5.256123065948486,
+      "gain_mm": -0.024356365203857422,
+      "new_pixel_fraction": 0.007096803814696025,
+      "new_pixel_mae_mm": 4.4821953773498535,
+      "lost_pixel_fraction": 0.0776024346890721,
+      "lost_pixel_mae_mm": 4.764336585998535
+    },
+    "real_mvs_same_frame_budget": {
+      "common_pixels": 194733,
+      "common_coverage": 0.6386237972491686,
+      "before_mae_mm": 4.8018646240234375,
+      "after_mae_mm": 4.809101104736328,
+      "gain_mm": -0.007236480712890625,
+      "new_pixel_fraction": 0.21228101244236305,
+      "new_pixel_mae_mm": 6.5750627517700195,
+      "lost_pixel_fraction": 0.027885454175767235,
+      "lost_pixel_mae_mm": 5.205361366271973
+    }
+  },
+  "common_coverage": 0.6268110951509547,
+  "all_shared_mae_mm": {
+    "baseline": 4.806509494781494,
+    "real_mvs_fused": 4.80250883102417,
+    "virtual_unchecked": 4.778341770172119,
+    "virtual_checked": 4.773008823394775,
+    "real_mvs_same_frame_budget": 4.799366474151611,
+    "virtual_verified": 4.806035041809082
+  },
+  "candidate_audit": {
+    "labeled_candidates": 343239,
+    "harmful": 57402,
+    "helpful": 81666,
+    "scored_labeled": 65633,
+    "verified": {
+      "accepted_labeled": 2516,
+      "accepted_harmful": 497,
+      "accepted_helpful": 519,
+      "rejected_harmful": 56905,
+      "rejected_helpful": 81147
+    },
+    "legacy": {
+      "accepted_labeled": 259188,
+      "accepted_harmful": 33947,
+      "accepted_helpful": 66670,
+      "rejected_harmful": 23455,
+      "rejected_helpful": 14996
+    },
+    "unchecked": {
+      "accepted_labeled": 343239,
+      "accepted_harmful": 57402,
+      "accepted_helpful": 81666,
+      "rejected_harmful": 0,
+      "rejected_helpful": 0
+    },
+    "same_budget_expected": {
+      "legacy": {
+        "accepted_harmful": 329.5316604163773,
+        "accepted_helpful": 647.1816596447367
+      },
+      "unchecked": {
+        "accepted_harmful": 420.7663814426682,
+        "accepted_helpful": 598.6256107260539
+      }
+    },
+    "scored_region": {
+      "verified": {
+        "accepted_labeled": 2516,
+        "accepted_harmful": 497,
+        "accepted_helpful": 519,
+        "rejected_harmful": 9420,
+        "rejected_helpful": 6196
+      },
+      "legacy": {
+        "accepted_labeled": 56548,
+        "accepted_harmful": 7391,
+        "accepted_helpful": 5508,
+        "rejected_harmful": 2526,
+        "rejected_helpful": 1207
+      },
+      "unchecked": {
+        "accepted_labeled": 65633,
+        "accepted_harmful": 9917,
+        "accepted_helpful": 6715,
+        "rejected_harmful": 0,
+        "rejected_helpful": 0
+      }
+    }
+  }
+}

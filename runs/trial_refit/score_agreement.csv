@@ -1,0 +1,5 @@
+zone,stage,paired_nodes,same_sign,spearman
+boundary,direct,9,5,0.48333333333333334
+boundary,trial,9,5,0.5
+all,direct,20,6,0.037593984962406006
+all,trial,20,8,0.07669172932330826

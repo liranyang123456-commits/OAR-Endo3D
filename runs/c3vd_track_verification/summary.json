@@ -1,0 +1,1427 @@
+{
+  "sequences": {
+    "cecum_t1_a": {
+      "diagnostics": {
+        "verification_ids": [
+          25,
+          60,
+          94,
+          129,
+          163,
+          197,
+          232,
+          266
+        ],
+        "localized": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "pnp_inliers": [
+          663,
+          1265,
+          1618,
+          1973,
+          2032,
+          1888,
+          1980,
+          2048
+        ],
+        "pnp_median_error_px": [
+          0.9701769431940723,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "verification_pairs": 13,
+        "verification_tracks": 3453,
+        "same_frame_budget_real": {
+          "real_pairs": 37,
+          "real_depth_pixels": [
+            14770,
+            19530,
+            23819,
+            30429,
+            18642,
+            45846,
+            49470,
+            14533,
+            8349,
+            37381,
+            40854,
+            40849,
+            48621,
+            46958,
+            45966,
+            45638,
+            50591,
+            42326,
+            0,
+            0
+          ]
+        },
+        "acceptance_threshold": 0.08
+      },
+      "verified": {
+        "coverage": 0.9580229591836734,
+        "pixels": 300436,
+        "mae_mm": 4.418239593505859,
+        "rmse_mm": 5.306484222412109,
+        "absrel": 0.0912165716290474
+      },
+      "mesh": {
+        "accuracy_mean_mm": 2.707407236099243,
+        "completeness_mean_mm": 3.1848561763763428,
+        "precision_at_2mm": 0.46350310092087954,
+        "recall_at_2mm": 0.4229315036506839,
+        "predicted_samples_in_scope": 53210,
+        "reference_samples_in_scope": 222698
+      },
+      "same_frame_budget_real": {
+        "coverage": 0.9716836734693878,
+        "pixels": 304720,
+        "mae_mm": 4.291221618652344,
+        "rmse_mm": 5.176171779632568,
+        "absrel": 0.08973269164562225
+      },
+      "same_frame_budget_real_mesh": {
+        "accuracy_mean_mm": 2.4827234745025635,
+        "completeness_mean_mm": 2.0350310802459717,
+        "precision_at_2mm": 0.4664140788215715,
+        "recall_at_2mm": 0.5903151352953326,
+        "predicted_samples_in_scope": 56482,
+        "reference_samples_in_scope": 222698
+      },
+      "paired": {
+        "baseline": {
+          "common_pixels": 297796,
+          "common_coverage": 0.9496045918367347,
+          "before_mae_mm": 4.435426235198975,
+          "after_mae_mm": 4.4189043045043945,
+          "gain_mm": 0.016521930694580078,
+          "new_pixel_fraction": 0.008418367346938776,
+          "new_pixel_mae_mm": 4.343359470367432,
+          "lost_pixel_fraction": 0.003246173469387755,
+          "lost_pixel_mae_mm": 4.629964351654053
+        },
+        "real_mvs_fused": {
+          "common_pixels": 298550,
+          "common_coverage": 0.9520089285714286,
+          "before_mae_mm": 4.22214937210083,
+          "after_mae_mm": 4.4167160987854,
+          "gain_mm": -0.1945667266845703,
+          "new_pixel_fraction": 0.006014030612244898,
+          "new_pixel_mae_mm": 4.659505844116211,
+          "lost_pixel_fraction": 0.0125,
+          "lost_pixel_mae_mm": 3.608154058456421
+        },
+        "virtual_unchecked": {
+          "common_pixels": 299613,
+          "common_coverage": 0.9553985969387755,
+          "before_mae_mm": 4.364556312561035,
+          "after_mae_mm": 4.414700508117676,
+          "gain_mm": -0.050144195556640625,
+          "new_pixel_fraction": 0.002624362244897959,
+          "new_pixel_mae_mm": 5.706919193267822,
+          "lost_pixel_fraction": 0.02670280612244898,
+          "lost_pixel_mae_mm": 4.917210578918457
+        },
+        "virtual_checked": {
+          "common_pixels": 298799,
+          "common_coverage": 0.9528029336734694,
+          "before_mae_mm": 4.385476112365723,
+          "after_mae_mm": 4.416228294372559,
+          "gain_mm": -0.030752182006835938,
+          "new_pixel_fraction": 0.005220025510204082,
+          "new_pixel_mae_mm": 4.785462379455566,
+          "lost_pixel_fraction": 0.014614158163265306,
+          "lost_pixel_mae_mm": 4.382544040679932
+        },
+        "real_mvs_same_frame_budget": {
+          "common_pixels": 297845,
+          "common_coverage": 0.9497608418367347,
+          "before_mae_mm": 4.294593334197998,
+          "after_mae_mm": 4.41880464553833,
+          "gain_mm": -0.12421131134033203,
+          "new_pixel_fraction": 0.008262117346938776,
+          "new_pixel_mae_mm": 4.353394031524658,
+          "lost_pixel_fraction": 0.021922831632653062,
+          "lost_pixel_mae_mm": 4.145186901092529
+        }
+      },
+      "common_coverage": 0.9392825255102041,
+      "all_shared_mae_mm": {
+        "baseline": 4.437610149383545,
+        "real_mvs_fused": 4.224127769470215,
+        "virtual_unchecked": 4.369174957275391,
+        "virtual_checked": 4.389970779418945,
+        "real_mvs_same_frame_budget": 4.29315710067749,
+        "virtual_verified": 4.420843601226807
+      },
+      "candidate_audit": {
+        "labeled_candidates": 347748,
+        "harmful": 64898,
+        "helpful": 103469,
+        "scored_labeled": 214628,
+        "verified": {
+          "accepted_labeled": 29127,
+          "accepted_harmful": 4649,
+          "accepted_helpful": 17061,
+          "rejected_harmful": 60249,
+          "rejected_helpful": 86408
+        },
+        "legacy": {
+          "accepted_labeled": 249470,
+          "accepted_harmful": 35346,
+          "accepted_helpful": 65355,
+          "rejected_harmful": 29552,
+          "rejected_helpful": 38114
+        },
+        "unchecked": {
+          "accepted_labeled": 347748,
+          "accepted_harmful": 64898,
+          "accepted_helpful": 103469,
+          "rejected_harmful": 0,
+          "rejected_helpful": 0
+        },
+        "same_budget_expected": {
+          "legacy": {
+            "accepted_harmful": 4126.840670220869,
+            "accepted_helpful": 7630.5571210967255
+          },
+          "unchecked": {
+            "accepted_harmful": 5435.786966423962,
+            "accepted_helpful": 8666.452612236448
+          },
+          "support_only": {
+            "accepted_harmful": 3685.4554811115045,
+            "accepted_helpful": 8930.75281883072
+          }
+        },
+        "scored_region": {
+          "verified": {
+            "accepted_labeled": 29127,
+            "accepted_harmful": 4649,
+            "accepted_helpful": 17061,
+            "rejected_harmful": 22508,
+            "rejected_helpful": 48747
+          },
+          "legacy": {
+            "accepted_labeled": 169210,
+            "accepted_harmful": 16784,
+            "accepted_helpful": 44771,
+            "rejected_harmful": 10373,
+            "rejected_helpful": 21037
+          },
+          "unchecked": {
+            "accepted_labeled": 214628,
+            "accepted_harmful": 27157,
+            "accepted_helpful": 65808,
+            "rejected_harmful": 0,
+            "rejected_helpful": 0
+          }
+        }
+      },
+      "cohort": "development",
+      "candidate_rates": {
+        "verified": {
+          "acceptance": 0.08375892887953346,
+          "reject_harmful": 0.9283645104625721,
+          "reject_helpful": 0.835110032956731
+        },
+        "legacy": {
+          "acceptance": 0.7173873034496244,
+          "reject_harmful": 0.4553607198989183,
+          "reject_helpful": 0.3683615382385062
+        },
+        "unchecked": {
+          "acceptance": 1.0,
+          "reject_harmful": 0.0,
+          "reject_helpful": 0.0
+        }
+      },
+      "endo3r_pair": {
+        "common_pixels": 244082,
+        "common_coverage": 0.7783227040816326,
+        "before_mae_mm": 3.235442638397217,
+        "after_mae_mm": 4.1628875732421875,
+        "gain_mm": -0.9274449348449707,
+        "new_pixel_fraction": 0.17970025510204082,
+        "new_pixel_mae_mm": 5.52423095703125,
+        "lost_pixel_fraction": 0.02462372448979592,
+        "lost_pixel_mae_mm": 2.833939790725708
+      }
+    },
+    "cecum_t2_a": {
+      "diagnostics": {
+        "verification_ids": [
+          34,
+          80,
+          126,
+          172,
+          219,
+          265,
+          311,
+          357
+        ],
+        "localized": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "pnp_inliers": [
+          1839,
+          2234,
+          2209,
+          1948,
+          2068,
+          2220,
+          1765,
+          2326
+        ],
+        "pnp_median_error_px": [
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "verification_pairs": 12,
+        "verification_tracks": 4175,
+        "same_frame_budget_real": {
+          "real_pairs": 37,
+          "real_depth_pixels": [
+            32829,
+            36799,
+            51265,
+            47322,
+            42198,
+            40368,
+            38431,
+            51597,
+            54800,
+            54281,
+            52173,
+            52925,
+            57762,
+            48415,
+            44260,
+            39922,
+            25861,
+            33145,
+            5306,
+            0
+          ]
+        },
+        "acceptance_threshold": 0.08
+      },
+      "verified": {
+        "coverage": 0.9451913265306122,
+        "pixels": 296412,
+        "mae_mm": 4.685455799102783,
+        "rmse_mm": 8.338214874267578,
+        "absrel": 0.13874468207359314
+      },
+      "mesh": {
+        "accuracy_mean_mm": 1.8907862901687622,
+        "completeness_mean_mm": 3.3377087116241455,
+        "precision_at_2mm": 0.6308533868584159,
+        "recall_at_2mm": 0.4856320777562974,
+        "predicted_samples_in_scope": 45337,
+        "reference_samples_in_scope": 243633
+      },
+      "same_frame_budget_real": {
+        "coverage": 0.949234693877551,
+        "pixels": 297680,
+        "mae_mm": 4.558206081390381,
+        "rmse_mm": 8.169740676879883,
+        "absrel": 0.13369810581207275
+      },
+      "same_frame_budget_real_mesh": {
+        "accuracy_mean_mm": 1.8460500240325928,
+        "completeness_mean_mm": 2.9523117542266846,
+        "precision_at_2mm": 0.6285976474514057,
+        "recall_at_2mm": 0.5878555039752414,
+        "predicted_samples_in_scope": 47948,
+        "reference_samples_in_scope": 243633
+      },
+      "paired": {
+        "baseline": {
+          "common_pixels": 288579,
+          "common_coverage": 0.9202136479591837,
+          "before_mae_mm": 4.5646586418151855,
+          "after_mae_mm": 4.534484386444092,
+          "gain_mm": 0.03017425537109375,
+          "new_pixel_fraction": 0.02497767857142857,
+          "new_pixel_mae_mm": 10.247461318969727,
+          "lost_pixel_fraction": 0.0026052295918367347,
+          "lost_pixel_mae_mm": 5.216836452484131
+        },
+        "real_mvs_fused": {
+          "common_pixels": 289379,
+          "common_coverage": 0.9227646683673469,
+          "before_mae_mm": 4.4671125411987305,
+          "after_mae_mm": 4.5290961265563965,
+          "gain_mm": -0.061983585357666016,
+          "new_pixel_fraction": 0.022426658163265306,
+          "new_pixel_mae_mm": 11.118996620178223,
+          "lost_pixel_fraction": 0.016830357142857143,
+          "lost_pixel_mae_mm": 3.105604648590088
+        },
+        "virtual_unchecked": {
+          "common_pixels": 295045,
+          "common_coverage": 0.9408322704081633,
+          "before_mae_mm": 4.690978050231934,
+          "after_mae_mm": 4.68126916885376,
+          "gain_mm": 0.009708881378173828,
+          "new_pixel_fraction": 0.00435905612244898,
+          "new_pixel_mae_mm": 5.588946342468262,
+          "lost_pixel_fraction": 0.02457908163265306,
+          "lost_pixel_mae_mm": 6.4769606590271
+        },
+        "virtual_checked": {
+          "common_pixels": 294371,
+          "common_coverage": 0.9386830357142857,
+          "before_mae_mm": 4.648582458496094,
+          "after_mae_mm": 4.67005729675293,
+          "gain_mm": -0.021474838256835938,
+          "new_pixel_fraction": 0.006508290816326531,
+          "new_pixel_mae_mm": 6.906233787536621,
+          "lost_pixel_fraction": 0.012611607142857143,
+          "lost_pixel_mae_mm": 4.690101623535156
+        },
+        "real_mvs_same_frame_budget": {
+          "common_pixels": 288782,
+          "common_coverage": 0.9208609693877551,
+          "before_mae_mm": 4.604272842407227,
+          "after_mae_mm": 4.490058898925781,
+          "gain_mm": 0.11421394348144531,
+          "new_pixel_fraction": 0.024330357142857143,
+          "new_pixel_mae_mm": 12.080862045288086,
+          "lost_pixel_fraction": 0.02837372448979592,
+          "lost_pixel_mae_mm": 3.0631368160247803
+        }
+      },
+      "common_coverage": 0.9073565051020408,
+      "all_shared_mae_mm": {
+        "baseline": 4.520965576171875,
+        "real_mvs_fused": 4.4342803955078125,
+        "virtual_unchecked": 4.492063522338867,
+        "virtual_checked": 4.467320442199707,
+        "real_mvs_same_frame_budget": 4.6114630699157715,
+        "virtual_verified": 4.489920616149902
+      },
+      "candidate_audit": {
+        "labeled_candidates": 344014,
+        "harmful": 70252,
+        "helpful": 79419,
+        "scored_labeled": 173978,
+        "verified": {
+          "accepted_labeled": 34994,
+          "accepted_harmful": 3224,
+          "accepted_helpful": 15938,
+          "rejected_harmful": 67028,
+          "rejected_helpful": 63481
+        },
+        "legacy": {
+          "accepted_labeled": 223789,
+          "accepted_harmful": 35070,
+          "accepted_helpful": 46532,
+          "rejected_harmful": 35182,
+          "rejected_helpful": 32887
+        },
+        "unchecked": {
+          "accepted_labeled": 344014,
+          "accepted_harmful": 70252,
+          "accepted_helpful": 79419,
+          "rejected_harmful": 0,
+          "rejected_helpful": 0
+        },
+        "same_budget_expected": {
+          "legacy": {
+            "accepted_harmful": 5483.913775922856,
+            "accepted_helpful": 7276.232558347372
+          },
+          "unchecked": {
+            "accepted_harmful": 7146.216398169842,
+            "accepted_helpful": 8078.707511903585
+          },
+          "support_only": {
+            "accepted_harmful": 4718.5520353148095,
+            "accepted_helpful": 8209.745508052742
+          }
+        },
+        "scored_region": {
+          "verified": {
+            "accepted_labeled": 34994,
+            "accepted_harmful": 3224,
+            "accepted_helpful": 15938,
+            "rejected_harmful": 20235,
+            "rejected_helpful": 24878
+          },
+          "legacy": {
+            "accepted_labeled": 124126,
+            "accepted_harmful": 11983,
+            "accepted_helpful": 25301,
+            "rejected_harmful": 11476,
+            "rejected_helpful": 15515
+          },
+          "unchecked": {
+            "accepted_labeled": 173978,
+            "accepted_harmful": 23459,
+            "accepted_helpful": 40816,
+            "rejected_harmful": 0,
+            "rejected_helpful": 0
+          }
+        }
+      },
+      "cohort": "replication",
+      "candidate_rates": {
+        "verified": {
+          "acceptance": 0.10172260431261518,
+          "reject_harmful": 0.9541080680977054,
+          "reject_helpful": 0.7993175436608368
+        },
+        "legacy": {
+          "acceptance": 0.6505229438336811,
+          "reject_harmful": 0.5007971303308091,
+          "reject_helpful": 0.41409486394943273
+        },
+        "unchecked": {
+          "acceptance": 1.0,
+          "reject_harmful": 0.0,
+          "reject_helpful": 0.0
+        }
+      },
+      "endo3r_pair": {
+        "common_pixels": 259837,
+        "common_coverage": 0.8285618622448979,
+        "before_mae_mm": 4.194705009460449,
+        "after_mae_mm": 3.6194241046905518,
+        "gain_mm": 0.5752809047698975,
+        "new_pixel_fraction": 0.11662946428571429,
+        "new_pixel_mae_mm": 12.258783340454102,
+        "lost_pixel_fraction": 0.03702487244897959,
+        "lost_pixel_mae_mm": 6.323304176330566
+      }
+    },
+    "sigmoid_t3_b": {
+      "diagnostics": {
+        "verification_ids": [
+          50,
+          117,
+          184,
+          251,
+          317,
+          384,
+          451,
+          518
+        ],
+        "localized": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "pnp_inliers": [
+          1665,
+          1626,
+          1666,
+          2121,
+          2169,
+          1750,
+          1883,
+          2036
+        ],
+        "pnp_median_error_px": [
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "verification_pairs": 13,
+        "verification_tracks": 4593,
+        "same_frame_budget_real": {
+          "real_pairs": 37,
+          "real_depth_pixels": [
+            19898,
+            21074,
+            28298,
+            37856,
+            34336,
+            37095,
+            28774,
+            10381,
+            0,
+            29226,
+            11670,
+            13646,
+            29000,
+            39587,
+            37571,
+            35836,
+            32120,
+            27777,
+            2294,
+            25740
+          ]
+        },
+        "acceptance_threshold": 0.08
+      },
+      "verified": {
+        "coverage": 0.9537308673469388,
+        "pixels": 299090,
+        "mae_mm": 2.225778579711914,
+        "rmse_mm": 2.873314142227173,
+        "absrel": 0.08108767867088318
+      },
+      "mesh": {
+        "accuracy_mean_mm": 1.5123683214187622,
+        "completeness_mean_mm": 1.7216861248016357,
+        "precision_at_2mm": 0.684440519512158,
+        "recall_at_2mm": 0.6619447481673391,
+        "predicted_samples_in_scope": 65677,
+        "reference_samples_in_scope": 185659
+      },
+      "same_frame_budget_real": {
+        "coverage": 0.975625,
+        "pixels": 305956,
+        "mae_mm": 2.183328628540039,
+        "rmse_mm": 2.823503017425537,
+        "absrel": 0.08005032688379288
+      },
+      "same_frame_budget_real_mesh": {
+        "accuracy_mean_mm": 1.4583733081817627,
+        "completeness_mean_mm": 1.3187105655670166,
+        "precision_at_2mm": 0.7124185777061874,
+        "recall_at_2mm": 0.7951190085048395,
+        "predicted_samples_in_scope": 70773,
+        "reference_samples_in_scope": 185659
+      },
+      "paired": {
+        "baseline": {
+          "common_pixels": 295757,
+          "common_coverage": 0.9431026785714286,
+          "before_mae_mm": 2.222630500793457,
+          "after_mae_mm": 2.219024181365967,
+          "gain_mm": 0.0036063194274902344,
+          "new_pixel_fraction": 0.010628188775510205,
+          "new_pixel_mae_mm": 2.825152635574341,
+          "lost_pixel_fraction": 0.002152423469387755,
+          "lost_pixel_mae_mm": 3.130892276763916
+        },
+        "real_mvs_fused": {
+          "common_pixels": 297489,
+          "common_coverage": 0.948625637755102,
+          "before_mae_mm": 2.171678066253662,
+          "after_mae_mm": 2.2202000617980957,
+          "gain_mm": -0.048521995544433594,
+          "new_pixel_fraction": 0.005105229591836734,
+          "new_pixel_mae_mm": 3.262284278869629,
+          "lost_pixel_fraction": 0.01811862244897959,
+          "lost_pixel_mae_mm": 1.913817048072815
+        },
+        "virtual_unchecked": {
+          "common_pixels": 298274,
+          "common_coverage": 0.9511288265306123,
+          "before_mae_mm": 2.199721336364746,
+          "after_mae_mm": 2.2221930027008057,
+          "gain_mm": -0.02247166633605957,
+          "new_pixel_fraction": 0.0026020408163265306,
+          "new_pixel_mae_mm": 3.5365121364593506,
+          "lost_pixel_fraction": 0.030318877551020407,
+          "lost_pixel_mae_mm": 2.7929646968841553
+        },
+        "virtual_checked": {
+          "common_pixels": 297674,
+          "common_coverage": 0.9492155612244898,
+          "before_mae_mm": 2.2050089836120605,
+          "after_mae_mm": 2.221726894378662,
+          "gain_mm": -0.016717910766601562,
+          "new_pixel_fraction": 0.00451530612244898,
+          "new_pixel_mae_mm": 3.0775718688964844,
+          "lost_pixel_fraction": 0.023386479591836734,
+          "lost_pixel_mae_mm": 2.648374080657959
+        },
+        "real_mvs_same_frame_budget": {
+          "common_pixels": 297960,
+          "common_coverage": 0.9501275510204081,
+          "before_mae_mm": 2.1864776611328125,
+          "after_mae_mm": 2.2179620265960693,
+          "gain_mm": -0.031484365463256836,
+          "new_pixel_fraction": 0.003603316326530612,
+          "new_pixel_mae_mm": 4.2868757247924805,
+          "lost_pixel_fraction": 0.025497448979591837,
+          "lost_pixel_mae_mm": 2.0659966468811035
+        }
+      },
+      "common_coverage": 0.9380899234693878,
+      "all_shared_mae_mm": {
+        "baseline": 2.2187390327453613,
+        "real_mvs_fused": 2.1667721271514893,
+        "virtual_unchecked": 2.193277597427368,
+        "virtual_checked": 2.198817253112793,
+        "real_mvs_same_frame_budget": 2.183397054672241,
+        "virtual_verified": 2.2152035236358643
+      },
+      "candidate_audit": {
+        "labeled_candidates": 348432,
+        "harmful": 37957,
+        "helpful": 57781,
+        "scored_labeled": 222003,
+        "verified": {
+          "accepted_labeled": 21913,
+          "accepted_harmful": 2640,
+          "accepted_helpful": 5832,
+          "rejected_harmful": 35317,
+          "rejected_helpful": 51949
+        },
+        "legacy": {
+          "accepted_labeled": 273553,
+          "accepted_harmful": 23880,
+          "accepted_helpful": 36932,
+          "rejected_harmful": 14077,
+          "rejected_helpful": 20849
+        },
+        "unchecked": {
+          "accepted_labeled": 348432,
+          "accepted_harmful": 37957,
+          "accepted_helpful": 57781,
+          "rejected_harmful": 0,
+          "rejected_helpful": 0
+        },
+        "same_budget_expected": {
+          "legacy": {
+            "accepted_harmful": 1912.9106242665955,
+            "accepted_helpful": 2958.442846541621
+          },
+          "unchecked": {
+            "accepted_harmful": 2387.1278786104604,
+            "accepted_helpful": 3633.8655835284935
+          },
+          "support_only": {
+            "accepted_harmful": 1790.3271307144498,
+            "accepted_helpful": 3690.810016080864
+          }
+        },
+        "scored_region": {
+          "verified": {
+            "accepted_labeled": 21913,
+            "accepted_harmful": 2640,
+            "accepted_helpful": 5832,
+            "rejected_harmful": 15498,
+            "rejected_helpful": 31560
+          },
+          "legacy": {
+            "accepted_labeled": 182098,
+            "accepted_harmful": 12296,
+            "accepted_helpful": 25071,
+            "rejected_harmful": 5842,
+            "rejected_helpful": 12321
+          },
+          "unchecked": {
+            "accepted_labeled": 222003,
+            "accepted_harmful": 18138,
+            "accepted_helpful": 37392,
+            "rejected_harmful": 0,
+            "rejected_helpful": 0
+          }
+        }
+      },
+      "cohort": "replication",
+      "candidate_rates": {
+        "verified": {
+          "acceptance": 0.06289032006245121,
+          "reject_harmful": 0.9304476117712148,
+          "reject_helpful": 0.8990671674079714
+        },
+        "legacy": {
+          "acceptance": 0.7850972356155577,
+          "reject_harmful": 0.37086703374871566,
+          "reject_helpful": 0.360827953825652
+        },
+        "unchecked": {
+          "acceptance": 1.0,
+          "reject_harmful": 0.0,
+          "reject_helpful": 0.0
+        }
+      },
+      "endo3r_pair": {
+        "common_pixels": 284071,
+        "common_coverage": 0.9058386479591837,
+        "before_mae_mm": 1.644443154335022,
+        "after_mae_mm": 2.1916868686676025,
+        "gain_mm": -0.5472437143325806,
+        "new_pixel_fraction": 0.0478922193877551,
+        "new_pixel_mae_mm": 2.8706014156341553,
+        "lost_pixel_fraction": 0.03866390306122449,
+        "lost_pixel_mae_mm": 2.0492498874664307
+      }
+    },
+    "trans_t1_a": {
+      "diagnostics": {
+        "verification_ids": [
+          6,
+          13,
+          20,
+          28,
+          36,
+          43,
+          50,
+          58
+        ],
+        "localized": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "pnp_inliers": [
+          2032,
+          2303,
+          2160,
+          2233,
+          2302,
+          2174,
+          2075,
+          2357
+        ],
+        "pnp_median_error_px": [
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "verification_pairs": 13,
+        "verification_tracks": 5994,
+        "same_frame_budget_real": {
+          "real_pairs": 37,
+          "real_depth_pixels": [
+            30681,
+            30289,
+            37371,
+            40395,
+            28889,
+            40558,
+            34996,
+            34077,
+            33233,
+            30065,
+            31119,
+            19931,
+            32818,
+            26572,
+            21575,
+            24007,
+            22281,
+            20835,
+            0,
+            384
+          ]
+        },
+        "acceptance_threshold": 0.08
+      },
+      "verified": {
+        "coverage": 0.9217907868088953,
+        "pixels": 279463,
+        "mae_mm": 5.174012184143066,
+        "rmse_mm": 7.257507801055908,
+        "absrel": 0.1649566888809204
+      },
+      "mesh": {
+        "accuracy_mean_mm": 2.1791298389434814,
+        "completeness_mean_mm": 5.40014123916626,
+        "precision_at_2mm": 0.5601810954063604,
+        "recall_at_2mm": 0.3796170537579691,
+        "predicted_samples_in_scope": 63392,
+        "reference_samples_in_scope": 279047
+      },
+      "same_frame_budget_real": {
+        "coverage": 0.9381147459874527,
+        "pixels": 284412,
+        "mae_mm": 5.0672688484191895,
+        "rmse_mm": 7.185678958892822,
+        "absrel": 0.1560499668121338
+      },
+      "same_frame_budget_real_mesh": {
+        "accuracy_mean_mm": 1.9115853309631348,
+        "completeness_mean_mm": 5.177577018737793,
+        "precision_at_2mm": 0.6252761949063844,
+        "recall_at_2mm": 0.4571487957225844,
+        "predicted_samples_in_scope": 68792,
+        "reference_samples_in_scope": 279047
+      },
+      "paired": {
+        "baseline": {
+          "common_pixels": 264058,
+          "common_coverage": 0.8709783820512313,
+          "before_mae_mm": 5.150822639465332,
+          "after_mae_mm": 5.134633541107178,
+          "gain_mm": 0.016189098358154297,
+          "new_pixel_fraction": 0.050812404757663916,
+          "new_pixel_mae_mm": 5.849002838134766,
+          "lost_pixel_fraction": 0.005600744127134912,
+          "lost_pixel_mae_mm": 6.162661552429199
+        },
+        "real_mvs_fused": {
+          "common_pixels": 270053,
+          "common_coverage": 0.8907525051620522,
+          "before_mae_mm": 5.033182144165039,
+          "after_mae_mm": 5.156332492828369,
+          "gain_mm": -0.12315034866333008,
+          "new_pixel_fraction": 0.031038281646843066,
+          "new_pixel_mae_mm": 5.681379318237305,
+          "lost_pixel_fraction": 0.04640239598382447,
+          "lost_pixel_mae_mm": 6.63827657699585
+        },
+        "virtual_unchecked": {
+          "common_pixels": 277997,
+          "common_coverage": 0.9169552798063159,
+          "before_mae_mm": 5.146966934204102,
+          "after_mae_mm": 5.16890811920166,
+          "gain_mm": -0.021941184997558594,
+          "new_pixel_fraction": 0.004835507002579377,
+          "new_pixel_mae_mm": 6.141685962677002,
+          "lost_pixel_fraction": 0.05437801394578691,
+          "lost_pixel_mae_mm": 7.371417999267578
+        },
+        "virtual_checked": {
+          "common_pixels": 277035,
+          "common_coverage": 0.9137821844881158,
+          "before_mae_mm": 5.153512477874756,
+          "after_mae_mm": 5.168214797973633,
+          "gain_mm": -0.014702320098876953,
+          "new_pixel_fraction": 0.008008602320779486,
+          "new_pixel_mae_mm": 5.8354058265686035,
+          "lost_pixel_fraction": 0.04253662913046633,
+          "lost_pixel_mae_mm": 8.075827598571777
+        },
+        "real_mvs_same_frame_budget": {
+          "common_pixels": 270520,
+          "common_coverage": 0.8922928747188084,
+          "before_mae_mm": 5.066272258758545,
+          "after_mae_mm": 5.139804840087891,
+          "gain_mm": -0.0735325813293457,
+          "new_pixel_fraction": 0.02949791209008688,
+          "new_pixel_mae_mm": 6.208760738372803,
+          "lost_pixel_fraction": 0.045821871268644405,
+          "lost_pixel_mae_mm": 5.086679935455322
+        }
+      },
+      "common_coverage": 0.8609742260220203,
+      "all_shared_mae_mm": {
+        "baseline": 5.146073341369629,
+        "real_mvs_fused": 5.012295246124268,
+        "virtual_unchecked": 5.107324123382568,
+        "virtual_checked": 5.115968704223633,
+        "real_mvs_same_frame_budget": 5.05788516998291,
+        "virtual_verified": 5.1300530433654785
+      },
+      "candidate_audit": {
+        "labeled_candidates": 333145,
+        "harmful": 68179,
+        "helpful": 92460,
+        "scored_labeled": 186068,
+        "verified": {
+          "accepted_labeled": 48420,
+          "accepted_harmful": 7873,
+          "accepted_helpful": 19383,
+          "rejected_harmful": 60306,
+          "rejected_helpful": 73077
+        },
+        "legacy": {
+          "accepted_labeled": 239819,
+          "accepted_harmful": 38830,
+          "accepted_helpful": 65322,
+          "rejected_harmful": 29349,
+          "rejected_helpful": 27138
+        },
+        "unchecked": {
+          "accepted_labeled": 333145,
+          "accepted_harmful": 68179,
+          "accepted_helpful": 92460,
+          "rejected_harmful": 0,
+          "rejected_helpful": 0
+        },
+        "same_budget_expected": {
+          "legacy": {
+            "accepted_harmful": 7839.865064903114,
+            "accepted_helpful": 13188.659947710565
+          },
+          "unchecked": {
+            "accepted_harmful": 9909.280283360098,
+            "accepted_helpful": 13438.332257725615
+          },
+          "support_only": {
+            "accepted_harmful": 8162.554227486726,
+            "accepted_helpful": 14501.694756755594
+          }
+        },
+        "scored_region": {
+          "verified": {
+            "accepted_labeled": 48420,
+            "accepted_harmful": 7873,
+            "accepted_helpful": 19383,
+            "rejected_harmful": 23494,
+            "rejected_helpful": 36344
+          },
+          "legacy": {
+            "accepted_labeled": 139451,
+            "accepted_harmful": 18754,
+            "accepted_helpful": 39443,
+            "rejected_harmful": 12613,
+            "rejected_helpful": 16284
+          },
+          "unchecked": {
+            "accepted_labeled": 186068,
+            "accepted_harmful": 31367,
+            "accepted_helpful": 55727,
+            "rejected_harmful": 0,
+            "rejected_helpful": 0
+          }
+        }
+      },
+      "cohort": "replication",
+      "candidate_rates": {
+        "verified": {
+          "acceptance": 0.1453421182968377,
+          "reject_harmful": 0.8845245603484944,
+          "reject_helpful": 0.7903634003893576
+        },
+        "legacy": {
+          "acceptance": 0.719863723003497,
+          "reject_harmful": 0.4304697927514337,
+          "reject_helpful": 0.2935107073329007
+        },
+        "unchecked": {
+          "acceptance": 1.0,
+          "reject_harmful": 0.0,
+          "reject_helpful": 0.0
+        }
+      },
+      "endo3r_pair": {
+        "common_pixels": 219233,
+        "common_coverage": 0.7231259936538094,
+        "before_mae_mm": 6.136068344116211,
+        "after_mae_mm": 5.15923547744751,
+        "gain_mm": 0.9768328666687012,
+        "new_pixel_fraction": 0.19866479315508587,
+        "new_pixel_mae_mm": 5.22779655456543,
+        "lost_pixel_fraction": 0.05866927902788498,
+        "lost_pixel_mae_mm": 9.431071281433105
+      }
+    },
+    "trans_t2_b": {
+      "diagnostics": {
+        "verification_ids": [
+          9,
+          22,
+          35,
+          48,
+          60,
+          73,
+          86,
+          99
+        ],
+        "localized": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "pnp_inliers": [
+          1543,
+          2082,
+          1926,
+          1317,
+          1527,
+          1531,
+          1862,
+          2343
+        ],
+        "pnp_median_error_px": [
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "verification_pairs": 11,
+        "verification_tracks": 3218,
+        "same_frame_budget_real": {
+          "real_pairs": 37,
+          "real_depth_pixels": [
+            21321,
+            24921,
+            34295,
+            20827,
+            24937,
+            26410,
+            32202,
+            34405,
+            23243,
+            14843,
+            13199,
+            15889,
+            27265,
+            16752,
+            31463,
+            31659,
+            36105,
+            20433,
+            0,
+            0
+          ]
+        },
+        "acceptance_threshold": 0.08
+      },
+      "verified": {
+        "coverage": 0.8068752847643637,
+        "pixels": 244388,
+        "mae_mm": 5.004090785980225,
+        "rmse_mm": 7.370768070220947,
+        "absrel": 0.14863534271717072
+      },
+      "mesh": {
+        "accuracy_mean_mm": 2.0818748474121094,
+        "completeness_mean_mm": 4.764923572540283,
+        "precision_at_2mm": 0.5917403777193402,
+        "recall_at_2mm": 0.48133021207188587,
+        "predicted_samples_in_scope": 66928,
+        "reference_samples_in_scope": 302869
+      },
+      "same_frame_budget_real": {
+        "coverage": 0.8349390191559749,
+        "pixels": 252888,
+        "mae_mm": 4.724340915679932,
+        "rmse_mm": 7.121410846710205,
+        "absrel": 0.13487516343593597
+      },
+      "same_frame_budget_real_mesh": {
+        "accuracy_mean_mm": 1.9924308061599731,
+        "completeness_mean_mm": 4.372349739074707,
+        "precision_at_2mm": 0.6190723530898167,
+        "recall_at_2mm": 0.538410996173263,
+        "predicted_samples_in_scope": 71234,
+        "reference_samples_in_scope": 302869
+      },
+      "paired": {
+        "baseline": {
+          "common_pixels": 227595,
+          "common_coverage": 0.7514312504539722,
+          "before_mae_mm": 5.074397563934326,
+          "after_mae_mm": 5.055361270904541,
+          "gain_mm": 0.019036293029785156,
+          "new_pixel_fraction": 0.05544403431039151,
+          "new_pixel_mae_mm": 4.309226036071777,
+          "lost_pixel_fraction": 0.006890472197093257,
+          "lost_pixel_mae_mm": 4.9866623878479
+        },
+        "real_mvs_fused": {
+          "common_pixels": 232176,
+          "common_coverage": 0.7665559524831452,
+          "before_mae_mm": 4.853487014770508,
+          "after_mae_mm": 5.019453048706055,
+          "gain_mm": -0.16596603393554688,
+          "new_pixel_fraction": 0.04031933228121843,
+          "new_pixel_mae_mm": 4.712030410766602,
+          "lost_pixel_fraction": 0.06355280274166177,
+          "lost_pixel_mae_mm": 4.164726257324219
+        },
+        "virtual_unchecked": {
+          "common_pixels": 240306,
+          "common_coverage": 0.7933980890247687,
+          "before_mae_mm": 4.902852535247803,
+          "after_mae_mm": 4.990813255310059,
+          "gain_mm": -0.08796072006225586,
+          "new_pixel_fraction": 0.013477195739594957,
+          "new_pixel_mae_mm": 5.785735607147217,
+          "lost_pixel_fraction": 0.07694085485436572,
+          "lost_pixel_mae_mm": 4.697332382202148
+        },
+        "virtual_checked": {
+          "common_pixels": 239411,
+          "common_coverage": 0.7904431428741227,
+          "before_mae_mm": 4.969148635864258,
+          "after_mae_mm": 5.015433311462402,
+          "gain_mm": -0.04628467559814453,
+          "new_pixel_fraction": 0.016432141890241083,
+          "new_pixel_mae_mm": 4.458520889282227,
+          "lost_pixel_fraction": 0.046404210220481905,
+          "lost_pixel_mae_mm": 5.320688724517822
+        },
+        "real_mvs_same_frame_budget": {
+          "common_pixels": 231865,
+          "common_coverage": 0.7655291499659933,
+          "before_mae_mm": 4.834080219268799,
+          "after_mae_mm": 5.01456880569458,
+          "gain_mm": -0.18048858642578125,
+          "new_pixel_fraction": 0.04134613479837032,
+          "new_pixel_mae_mm": 4.810103893280029,
+          "lost_pixel_fraction": 0.06940986918998157,
+          "lost_pixel_mae_mm": 3.514019250869751
+        }
+      },
+      "common_coverage": 0.7288217853817658,
+      "all_shared_mae_mm": {
+        "baseline": 5.092032432556152,
+        "real_mvs_fused": 4.914034843444824,
+        "virtual_unchecked": 4.9916205406188965,
+        "virtual_checked": 5.02887487411499,
+        "real_mvs_same_frame_budget": 4.902444362640381,
+        "virtual_verified": 5.074032306671143
+      },
+      "candidate_audit": {
+        "labeled_candidates": 330892,
+        "harmful": 69600,
+        "helpful": 94174,
+        "scored_labeled": 117290,
+        "verified": {
+          "accepted_labeled": 29687,
+          "accepted_harmful": 9031,
+          "accepted_helpful": 8745,
+          "rejected_harmful": 60569,
+          "rejected_helpful": 85429
+        },
+        "legacy": {
+          "accepted_labeled": 216059,
+          "accepted_harmful": 38312,
+          "accepted_helpful": 56720,
+          "rejected_harmful": 31288,
+          "rejected_helpful": 37454
+        },
+        "unchecked": {
+          "accepted_labeled": 330892,
+          "accepted_harmful": 69600,
+          "accepted_helpful": 94174,
+          "rejected_harmful": 0,
+          "rejected_helpful": 0
+        },
+        "same_budget_expected": {
+          "legacy": {
+            "accepted_harmful": 5264.1562906428335,
+            "accepted_helpful": 7793.457527804905
+          },
+          "unchecked": {
+            "accepted_harmful": 6244.379434981806,
+            "accepted_helpful": 8449.1119096261
+          },
+          "support_only": {
+            "accepted_harmful": 6035.099565180322,
+            "accepted_helpful": 7836.97315201637
+          }
+        },
+        "scored_region": {
+          "verified": {
+            "accepted_labeled": 29687,
+            "accepted_harmful": 9031,
+            "accepted_helpful": 8745,
+            "rejected_harmful": 14813,
+            "rejected_helpful": 22218
+          },
+          "legacy": {
+            "accepted_labeled": 83055,
+            "accepted_harmful": 14185,
+            "accepted_helpful": 20802,
+            "rejected_harmful": 9659,
+            "rejected_helpful": 10161
+          },
+          "unchecked": {
+            "accepted_labeled": 117290,
+            "accepted_harmful": 23844,
+            "accepted_helpful": 30963,
+            "rejected_harmful": 0,
+            "rejected_helpful": 0
+          }
+        }
+      },
+      "cohort": "replication",
+      "candidate_rates": {
+        "verified": {
+          "acceptance": 0.08971809533019837,
+          "reject_harmful": 0.8702442528735632,
+          "reject_helpful": 0.9071399749400046
+        },
+        "legacy": {
+          "acceptance": 0.6529592737207306,
+          "reject_harmful": 0.4495402298850575,
+          "reject_helpful": 0.3977106207658165
+        },
+        "unchecked": {
+          "acceptance": 1.0,
+          "reject_harmful": 0.0,
+          "reject_helpful": 0.0
+        }
+      },
+      "endo3r_pair": {
+        "common_pixels": 177780,
+        "common_coverage": 0.5869612588400763,
+        "before_mae_mm": 7.712888717651367,
+        "after_mae_mm": 5.36890172958374,
+        "gain_mm": 2.343986988067627,
+        "new_pixel_fraction": 0.21991402592428735,
+        "new_pixel_mae_mm": 4.030394554138184,
+        "lost_pixel_fraction": 0.10824017274053922,
+        "lost_pixel_mae_mm": 7.429928302764893
+      }
+    }
+  },
+  "replication_only_common_rays": {
+    "baseline": {
+      "count": 4,
+      "wins": 4,
+      "median_mm": 0.017612695693969727,
+      "range_mm": [
+        0.0036063194274902344,
+        0.03017425537109375
+      ]
+    },
+    "virtual_unchecked": {
+      "count": 4,
+      "wins": 1,
+      "median_mm": -0.022206425666809082,
+      "range_mm": [
+        -0.08796072006225586,
+        0.009708881378173828
+      ]
+    },
+    "virtual_checked": {
+      "count": 4,
+      "wins": 0,
+      "median_mm": -0.01909637451171875,
+      "range_mm": [
+        -0.04628467559814453,
+        -0.014702320098876953
+      ]
+    },
+    "real_mvs_fused": {
+      "count": 4,
+      "wins": 0,
+      "median_mm": -0.09256696701049805,
+      "range_mm": [
+        -0.16596603393554688,
+        -0.048521995544433594
+      ]
+    },
+    "real_mvs_same_frame_budget": {
+      "count": 4,
+      "wins": 1,
+      "median_mm": -0.05250847339630127,
+      "range_mm": [
+        -0.18048858642578125,
+        0.11421394348144531
+      ]
+    },
+    "endo3r": {
+      "count": 4,
+      "wins": 3,
+      "median_mm": 0.7760568857192993,
+      "range_mm": [
+        -0.5472437143325806,
+        2.343986988067627
+      ]
+    }
+  },
+  "equal_candidate_budget": {
+    "legacy": {
+      "accepted_harmful": {
+        "sequence_deltas": [
+          -2259.913775922856,
+          727.0893757334045,
+          33.13493509688578,
+          3766.8437093571665
+        ],
+        "median_delta": 380.11215541514514
+      },
+      "accepted_helpful": {
+        "sequence_deltas": [
+          8661.767441652628,
+          2873.557153458379,
+          6194.340052289435,
+          951.5424721950949
+        ],
+        "median_delta": 4533.9486028739075
+      }
+    },
+    "unchecked": {
+      "accepted_harmful": {
+        "sequence_deltas": [
+          -3922.2163981698423,
+          252.87212138953964,
+          -2036.280283360098,
+          2786.6205650181937
+        ],
+        "median_delta": -891.7040809852792
+      },
+      "accepted_helpful": {
+        "sequence_deltas": [
+          7859.292488096415,
+          2198.1344164715065,
+          5944.667742274385,
+          295.8880903738991
+        ],
+        "median_delta": 4071.401079372946
+      }
+    },
+    "support_only": {
+      "accepted_harmful": {
+        "sequence_deltas": [
+          -1494.5520353148095,
+          849.6728692855502,
+          -289.5542274867257,
+          2995.9004348196777
+        ],
+        "median_delta": 280.0593208994122
+      },
+      "accepted_helpful": {
+        "sequence_deltas": [
+          7728.254491947258,
+          2141.189983919136,
+          4881.305243244406,
+          908.0268479836304
+        ],
+        "median_delta": 3511.2476135817706
+      }
+    }
+  }
+}

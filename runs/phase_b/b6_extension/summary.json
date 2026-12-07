@@ -1,0 +1,748 @@
+{
+  "E1_endosim_ext8": {
+    "cohort": "E1_EndoEgoSim_Ext8",
+    "total": 8,
+    "scored": 7,
+    "abstained": 1,
+    "pose_rmse_median_mm": {
+      "orig": 4.429898634271276,
+      "b5": 2.0150244367836714
+    },
+    "pose_rot_median_deg": {
+      "orig": 0.5766985962232964,
+      "b5": 0.42143891187711746
+    },
+    "mae_gain_mm": {
+      "median": -0.017045974731445312,
+      "mean": -0.06601473263331822,
+      "min": -0.23223304748535156,
+      "max": 0.006800413131713867,
+      "positive": 1,
+      "non_negative": 3
+    },
+    "clips": [
+      {
+        "sequence": "seq_00900106",
+        "status": "scored",
+        "organ": null,
+        "motion_type": "hover",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 1.4589486830870357,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 4.429898634271276,
+          "b5": 1.186017977940418
+        },
+        "fit_rot_deg": {
+          "orig": 0.5766985962232964,
+          "b5": 0.11351487288189883
+        },
+        "mae_mm": {
+          "phase_a": 15.83877944946289,
+          "phase_b": 16.040149688720703,
+          "gain": -0.2013702392578125
+        },
+        "correct_2mm_pct": {
+          "phase_a": 6.2109375,
+          "phase_b": 5.652262369791667
+        },
+        "common_rays": 245760
+      },
+      {
+        "sequence": "seq_00900107",
+        "status": "scored",
+        "organ": null,
+        "motion_type": "insertion",
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.16209045403274003,
+        "b3_proposed": 74,
+        "fit_pose_rmse_mm": {
+          "orig": 5.062325816272437,
+          "b5": 5.054482739681326
+        },
+        "fit_rot_deg": {
+          "orig": 0.5417386562515419,
+          "b5": 0.42143891187711746
+        },
+        "mae_mm": {
+          "phase_a": 10.956733703613281,
+          "phase_b": 11.188966751098633,
+          "gain": -0.23223304748535156
+        },
+        "correct_2mm_pct": {
+          "phase_a": 17.643826949811448,
+          "phase_b": 17.65756241311279
+        },
+        "common_rays": 235659
+      },
+      {
+        "sequence": "seq_00900109",
+        "status": "scored",
+        "organ": "cecum_mold",
+        "motion_type": "hover",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.9451901453474685,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 2.3997311315313232,
+          "b5": 0.5743891587648826
+        },
+        "fit_rot_deg": {
+          "orig": 0.3690203944870249,
+          "b5": 0.3083872625069382
+        },
+        "mae_mm": {
+          "phase_a": 3.77660870552063,
+          "phase_b": 3.7948520183563232,
+          "gain": -0.01824331283569336
+        },
+        "correct_2mm_pct": {
+          "phase_a": 38.20425591002187,
+          "phase_b": 38.79786163085361
+        },
+        "common_rays": 226932
+      },
+      {
+        "sequence": "seq_00900117",
+        "status": "abstained",
+        "reason": "Insufficient textured reference support for material tracks (78 nodes)"
+      },
+      {
+        "sequence": "seq_00900147",
+        "status": "scored",
+        "organ": null,
+        "motion_type": "free",
+        "mode": "abstain_high_res",
+        "poses_changed": false,
+        "ratio_6dof_over_rot": 12.203231167410165,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 25.450004903297373,
+          "b5": 25.450004903297373
+        },
+        "fit_rot_deg": {
+          "orig": 4.966942965167996,
+          "b5": 4.966942965167996
+        },
+        "mae_mm": {
+          "phase_a": 62.09922409057617,
+          "phase_b": 62.09922409057617,
+          "gain": 0.0
+        },
+        "correct_2mm_pct": {
+          "phase_a": 6.969684263491132,
+          "phase_b": 6.969684263491132
+        },
+        "common_rays": 66386
+      },
+      {
+        "sequence": "seq_00900209",
+        "status": "scored",
+        "organ": "cecum_t1_a",
+        "motion_type": "free",
+        "mode": "joint_ba_6dof",
+        "poses_changed": false,
+        "ratio_6dof_over_rot": 0.19897042035344656,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 2.0150244367836714,
+          "b5": 2.0150244367836714
+        },
+        "fit_rot_deg": {
+          "orig": 1.397842341699486,
+          "b5": 1.397842341699486
+        },
+        "mae_mm": {
+          "phase_a": 5.935273170471191,
+          "phase_b": 5.93528413772583,
+          "gain": -1.0967254638671875e-05
+        },
+        "correct_2mm_pct": {
+          "phase_a": 22.63614375412279,
+          "phase_b": 22.635655126920916
+        },
+        "common_rays": 194792
+      },
+      {
+        "sequence": "seq_00900233",
+        "status": "scored",
+        "organ": "cecum_mold",
+        "motion_type": "orbital",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.9073195227917716,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 0.20099439369061936,
+          "b5": 0.0
+        },
+        "fit_rot_deg": {
+          "orig": 0.14616458797738746,
+          "b5": 0.04198836486419965
+        },
+        "mae_mm": {
+          "phase_a": 3.9026994705200195,
+          "phase_b": 3.8958990573883057,
+          "gain": 0.006800413131713867
+        },
+        "correct_2mm_pct": {
+          "phase_a": 36.319173177083336,
+          "phase_b": 36.926676432291664
+        },
+        "common_rays": 234987
+      },
+      {
+        "sequence": "seq_00900248",
+        "status": "scored",
+        "organ": "sigmoid_mold",
+        "motion_type": "insertion",
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.7714781965089109,
+        "b3_proposed": 16,
+        "fit_pose_rmse_mm": {
+          "orig": 6.430135983066266,
+          "b5": 6.440658721768175
+        },
+        "fit_rot_deg": {
+          "orig": 2.7164694230101785,
+          "b5": 2.9872806416217172
+        },
+        "mae_mm": {
+          "phase_a": 3.7079970836639404,
+          "phase_b": 3.7250430583953857,
+          "gain": -0.017045974731445312
+        },
+        "correct_2mm_pct": {
+          "phase_a": 26.781208600835626,
+          "phase_b": 26.790583919290736
+        },
+        "common_rays": 163304
+      }
+    ]
+  },
+  "E2a_unseen_castings": {
+    "cohort": "E2a_Unseen_Castings6",
+    "total": 6,
+    "scored": 6,
+    "abstained": 0,
+    "pose_rmse_median_mm": {
+      "orig": 2.378399203225195,
+      "b5": 3.192842620018449
+    },
+    "pose_rot_median_deg": {
+      "orig": 3.5623279905897043,
+      "b5": 2.7759677467291883
+    },
+    "mae_gain_mm": {
+      "median": -0.0006929636001586914,
+      "mean": 0.010653138160705566,
+      "min": -0.037474632263183594,
+      "max": 0.09833478927612305,
+      "positive": 2,
+      "non_negative": 5
+    },
+    "clips": [
+      {
+        "sequence": "seq_00710001",
+        "status": "scored",
+        "organ": "trans_mold_top",
+        "motion_type": "orbital",
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.5759334516663176,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 1.5677248703253737,
+          "b5": 1.5675884243557519
+        },
+        "fit_rot_deg": {
+          "orig": 7.331391890746075,
+          "b5": 7.53337991686958
+        },
+        "mae_mm": {
+          "phase_a": 14.159723281860352,
+          "phase_b": 14.164523124694824,
+          "gain": -0.004799842834472656
+        },
+        "correct_2mm_pct": {
+          "phase_a": 17.989410478799666,
+          "phase_b": 17.979473930756456
+        },
+        "common_rays": 128785
+      },
+      {
+        "sequence": "seq_00710002",
+        "status": "scored",
+        "organ": "desc_mold_bottom",
+        "motion_type": "hover",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.8560275193713944,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 3.1890735361250164,
+          "b5": 4.818096815681146
+        },
+        "fit_rot_deg": {
+          "orig": 3.079288084322964,
+          "b5": 1.5326367595442634
+        },
+        "mae_mm": {
+          "phase_a": 9.187728881835938,
+          "phase_b": 9.174851417541504,
+          "gain": 0.012877464294433594
+        },
+        "correct_2mm_pct": {
+          "phase_a": 21.54872702930316,
+          "phase_b": 21.741993996847267
+        },
+        "common_rays": 182094
+      },
+      {
+        "sequence": "seq_00710003",
+        "status": "scored",
+        "organ": "cecum_mold_top",
+        "motion_type": "free",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.8919260751822534,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 46.553873556609055,
+          "b5": 46.678776162669855
+        },
+        "fit_rot_deg": {
+          "orig": 27.688439858244944,
+          "b5": 27.68843984706646
+        },
+        "mae_mm": {
+          "phase_a": 7.293094635009766,
+          "phase_b": 7.194759845733643,
+          "gain": 0.09833478927612305
+        },
+        "correct_2mm_pct": {
+          "phase_a": 0.22013346354166666,
+          "phase_b": 0.240478515625
+        },
+        "common_rays": 13923
+      },
+      {
+        "sequence": "seq_00710004",
+        "status": "scored",
+        "organ": "desc_mold_bottom",
+        "motion_type": "hover",
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.290013305313071,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 0.35386412167637005,
+          "b5": 0.3542896427214595
+        },
+        "fit_rot_deg": {
+          "orig": 1.0421438671882632,
+          "b5": 1.5390713319279548
+        },
+        "mae_mm": {
+          "phase_a": 1.9772708415985107,
+          "phase_b": 1.9738569259643555,
+          "gain": 0.0034139156341552734
+        },
+        "correct_2mm_pct": {
+          "phase_a": 26.258892543342437,
+          "phase_b": 26.161122808221233
+        },
+        "common_rays": 97226
+      },
+      {
+        "sequence": "seq_00710005",
+        "status": "scored",
+        "organ": "trans_mold_top",
+        "motion_type": "hover",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.5762335017479406,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 7.604349614289958,
+          "b5": 7.623981935639022
+        },
+        "fit_rot_deg": {
+          "orig": 4.045367896856445,
+          "b5": 4.0128641615304215
+        },
+        "mae_mm": {
+          "phase_a": 2.7606258392333984,
+          "phase_b": 2.7690587043762207,
+          "gain": -0.008432865142822266
+        },
+        "correct_2mm_pct": {
+          "phase_a": 7.93701171875,
+          "phase_b": 7.883707682291667
+        },
+        "common_rays": 34247
+      },
+      {
+        "sequence": "seq_00710006",
+        "status": "scored",
+        "organ": "cecum_mold_top",
+        "motion_type": "hover",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.9242773312210391,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 0.7723690849133152,
+          "b5": 1.057283323281628
+        },
+        "fit_rot_deg": {
+          "orig": 0.41907191453466436,
+          "b5": 0.33695875378636186
+        },
+        "mae_mm": {
+          "phase_a": 5.453297138214111,
+          "phase_b": 5.490771770477295,
+          "gain": -0.037474632263183594
+        },
+        "correct_2mm_pct": {
+          "phase_a": 19.74163675717143,
+          "phase_b": 19.411034092258234
+        },
+        "common_rays": 218203
+      }
+    ]
+  },
+  "E2b_c3vdv2_c2_sigmoid": {
+    "cohort": "E2b_C3VDv2_c2_sigmoid6",
+    "total": 6,
+    "scored": 5,
+    "abstained": 1,
+    "pose_rmse_median_mm": {
+      "orig": 1.9399652389453312,
+      "b5": 1.9391862993659927
+    },
+    "pose_rot_median_deg": {
+      "orig": 1.542317636796501,
+      "b5": 1.542317636796501
+    },
+    "mae_gain_mm": {
+      "median": 0.022130966186523438,
+      "mean": 0.024868011474609375,
+      "min": -0.040904998779296875,
+      "max": 0.0903778076171875,
+      "positive": 3,
+      "non_negative": 4
+    },
+    "clips": [
+      {
+        "sequence": "seq_00710007",
+        "status": "scored",
+        "organ": "c2_sigmoid",
+        "motion_type": "orbital",
+        "mode": "joint_ba_6dof",
+        "poses_changed": false,
+        "ratio_6dof_over_rot": 0.15148291944321068,
+        "b3_proposed": 152,
+        "fit_pose_rmse_mm": {
+          "orig": 4.074885321618587,
+          "b5": 4.074885321618587
+        },
+        "fit_rot_deg": {
+          "orig": 1.542317636796501,
+          "b5": 1.542317636796501
+        },
+        "mae_mm": {
+          "phase_a": 9.706255912780762,
+          "phase_b": 9.615878105163574,
+          "gain": 0.0903778076171875
+        },
+        "correct_2mm_pct": {
+          "phase_a": 15.807291666666666,
+          "phase_b": 16.848958333333332
+        },
+        "common_rays": 223891
+      },
+      {
+        "sequence": "seq_00710008",
+        "status": "scored",
+        "organ": "c2_sigmoid",
+        "motion_type": "hover",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.6612290569883275,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 0.30091129980472536,
+          "b5": 0.31572205540605686
+        },
+        "fit_rot_deg": {
+          "orig": 0.23124290086162358,
+          "b5": 0.2709342681048311
+        },
+        "mae_mm": {
+          "phase_a": 9.233230590820312,
+          "phase_b": 9.27413558959961,
+          "gain": -0.040904998779296875
+        },
+        "correct_2mm_pct": {
+          "phase_a": 17.322184244791668,
+          "phase_b": 16.822509765625
+        },
+        "common_rays": 236935
+      },
+      {
+        "sequence": "seq_00710009",
+        "status": "scored",
+        "organ": "c2_sigmoid",
+        "motion_type": "free",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 1.63758835400761,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 6.407885651107992,
+          "b5": 8.769799838038352
+        },
+        "fit_rot_deg": {
+          "orig": 11.792788237703801,
+          "b5": 10.481504933049836
+        },
+        "mae_mm": {
+          "phase_a": 9.427180290222168,
+          "phase_b": 9.405049324035645,
+          "gain": 0.022130966186523438
+        },
+        "correct_2mm_pct": {
+          "phase_a": 19.536539713541668,
+          "phase_b": 20.337727864583332
+        },
+        "common_rays": 231388
+      },
+      {
+        "sequence": "seq_00710010",
+        "status": "abstained",
+        "reason": "Insufficient textured reference support for material tracks (1 nodes)"
+      },
+      {
+        "sequence": "seq_00710011",
+        "status": "scored",
+        "organ": "c2_sigmoid",
+        "motion_type": "insertion",
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.11271153540930866,
+        "b3_proposed": 5,
+        "fit_pose_rmse_mm": {
+          "orig": 1.9399652389453312,
+          "b5": 1.9391862993659927
+        },
+        "fit_rot_deg": {
+          "orig": 2.656095069126277,
+          "b5": 2.3645149617455363
+        },
+        "mae_mm": {
+          "phase_a": 4.8627800941467285,
+          "phase_b": 4.8613152503967285,
+          "gain": 0.00146484375
+        },
+        "correct_2mm_pct": {
+          "phase_a": 23.612467447916668,
+          "phase_b": 23.683268229166668
+        },
+        "common_rays": 241817
+      },
+      {
+        "sequence": "seq_00710012",
+        "status": "scored",
+        "organ": "c2_sigmoid",
+        "motion_type": "orbital",
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 1.0005932354026446,
+        "b3_proposed": 0,
+        "fit_pose_rmse_mm": {
+          "orig": 0.4491067648589927,
+          "b5": 0.0
+        },
+        "fit_rot_deg": {
+          "orig": 0.4874622261304658,
+          "b5": 0.19694377311710481
+        },
+        "mae_mm": {
+          "phase_a": 8.970901489257812,
+          "phase_b": 8.91963005065918,
+          "gain": 0.05127143859863281
+        },
+        "correct_2mm_pct": {
+          "phase_a": 11.940104166666666,
+          "phase_b": 12.272542317708334
+        },
+        "common_rays": 224869
+      }
+    ]
+  },
+  "E3_drends_exvivo": {
+    "organs": {
+      "Seq01_Colon_Med": {
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.8052098944125402,
+        "b3_proposed": 59,
+        "metrics": {
+          "static": {
+            "mae_mm": 20.658421290256886,
+            "oracle_offset_mae_mm": 15.28707873089792,
+            "coverage": 1.0,
+            "correct2": 0.06135986733001658,
+            "correct4": 0.11276948590381426,
+            "chord_mae_mm": 6.204762180051887,
+            "chords": 1
+          },
+          "phase_a": {
+            "mae_mm": 18.734587825945955,
+            "oracle_offset_mae_mm": 14.038607937384205,
+            "coverage": 1.0,
+            "correct2": 0.06135986733001658,
+            "correct4": 0.10945273631840796,
+            "chord_mae_mm": 6.471977904454263,
+            "chords": 1
+          },
+          "phase_b": {
+            "mae_mm": 18.834456461183667,
+            "oracle_offset_mae_mm": 14.063446095531457,
+            "coverage": 1.0,
+            "correct2": 0.05638474295190713,
+            "correct4": 0.10945273631840796,
+            "chord_mae_mm": 6.3121099598723305,
+            "chords": 1
+          }
+        }
+      },
+      "Seq04_Intestine_Med": {
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.8728981392787257,
+        "b3_proposed": 0,
+        "metrics": {
+          "static": {
+            "mae_mm": 7.505287333554442,
+            "oracle_offset_mae_mm": 5.436829860855198,
+            "coverage": 1.0,
+            "correct2": 0.15723270440251572,
+            "correct4": 0.37610062893081764,
+            "chord_mae_mm": null,
+            "chords": 0
+          },
+          "phase_a": {
+            "mae_mm": 9.81324738316566,
+            "oracle_offset_mae_mm": 5.226530754041372,
+            "coverage": 1.0,
+            "correct2": 0.0779874213836478,
+            "correct4": 0.18867924528301888,
+            "chord_mae_mm": null,
+            "chords": 0
+          },
+          "phase_b": {
+            "mae_mm": 8.650126964641068,
+            "oracle_offset_mae_mm": 5.221533193528277,
+            "coverage": 1.0,
+            "correct2": 0.11320754716981132,
+            "correct4": 0.26163522012578616,
+            "chord_mae_mm": null,
+            "chords": 0
+          }
+        }
+      },
+      "Seq07_Stomach_Med": {
+        "mode": "pure_rotation",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.8229138978516277,
+        "b3_proposed": 0,
+        "metrics": {
+          "static": {
+            "mae_mm": 16.401766238792714,
+            "oracle_offset_mae_mm": 9.339098038942241,
+            "coverage": 1.0,
+            "correct2": 0.09020771513353115,
+            "correct4": 0.17329376854599407,
+            "chord_mae_mm": 1.5451124187353997,
+            "chords": 1
+          },
+          "phase_a": {
+            "mae_mm": 16.655722575654615,
+            "oracle_offset_mae_mm": 8.762532713575958,
+            "coverage": 1.0,
+            "correct2": 0.08664688427299704,
+            "correct4": 0.15964391691394658,
+            "chord_mae_mm": 4.052440681304148,
+            "chords": 1
+          },
+          "phase_b": {
+            "mae_mm": 16.63765504650263,
+            "oracle_offset_mae_mm": 8.531561329103011,
+            "coverage": 1.0,
+            "correct2": 0.08664688427299704,
+            "correct4": 0.16439169139465876,
+            "chord_mae_mm": 3.709130449572612,
+            "chords": 1
+          }
+        }
+      },
+      "Seq10_Pancreas_Med": {
+        "mode": "joint_ba_6dof",
+        "poses_changed": true,
+        "ratio_6dof_over_rot": 0.5797476820528054,
+        "b3_proposed": 0,
+        "metrics": {
+          "static": {
+            "mae_mm": 9.466738790835974,
+            "oracle_offset_mae_mm": 8.217710423019698,
+            "coverage": 1.0,
+            "correct2": 0.11136890951276102,
+            "correct4": 0.2273781902552204,
+            "chord_mae_mm": null,
+            "chords": 0
+          },
+          "phase_a": {
+            "mae_mm": 9.39261846722297,
+            "oracle_offset_mae_mm": 8.123660573419535,
+            "coverage": 0.9860788863109049,
+            "correct2": 0.08816705336426914,
+            "correct4": 0.23201856148491878,
+            "chord_mae_mm": null,
+            "chords": 0
+          },
+          "phase_b": {
+            "mae_mm": 9.36375349872517,
+            "oracle_offset_mae_mm": 8.11160308909866,
+            "coverage": 0.9860788863109049,
+            "correct2": 0.09048723897911833,
+            "correct4": 0.23201856148491878,
+            "chord_mae_mm": null,
+            "chords": 0
+          }
+        }
+      }
+    },
+    "mean_mae_mm": {
+      "static": 13.508053413360004,
+      "phase_a": 13.649044062997302,
+      "phase_b": 13.371497992763135
+    },
+    "mean_correct2_pct": {
+      "static": 10.504229909470611,
+      "phase_a": 7.854030658773264,
+      "phase_b": 8.668160334345846
+    },
+    "tri_chord_mae_mm": {
+      "static": 2.731538397061008,
+      "phase_a": 3.2317625592879153,
+      "phase_b": 3.071542275323862
+    },
+    "tri_chords": 10
+  }
+}

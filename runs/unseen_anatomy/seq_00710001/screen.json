@@ -1,0 +1,16 @@
+{
+  "first_gate": {
+    "proposed": 627,
+    "checkable": 54,
+    "accepted": 0,
+    "max_parallax_deg": 3.620140249716296,
+    "median_score": -9.947124873936173e-05
+  },
+  "choices": {
+    "direct": [],
+    "trial": [],
+    "zero": [],
+    "original": []
+  },
+  "rows": []
+}

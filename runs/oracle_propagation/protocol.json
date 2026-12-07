@@ -1,0 +1,21 @@
+{
+  "rule": {
+    "radius_px": 14,
+    "extras_per_seed": 16,
+    "annulus_px": 2,
+    "emergency_k": 20,
+    "delta_threshold_mm": 0.01,
+    "steps": 36,
+    "seed": 15,
+    "partition": {
+      "depth_jump": 0.07,
+      "motion_jump": 0.012,
+      "guard_radius": 1,
+      "max_edge": 21,
+      "depth_span": 0.1,
+      "motion_span": 0.02,
+      "harmful_mm": 0.5
+    }
+  },
+  "source_sha256": "f9966aa233e3fc8a5095e87ebaf3dfbb1785b1a5ad291a91b46062380161c512"
+}

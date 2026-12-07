@@ -1,0 +1,332 @@
+{
+  "endo3r": {
+    "frontend": "endo3r",
+    "organs": {
+      "Seq01_Colon_Med": {
+        "mode": "joint_ba_6dof",
+        "ratio_6dof_over_rot": 0.7744339826416939,
+        "b3_proposed": 2,
+        "static": {
+          "mae_mm": 8.552848689394013,
+          "oracle_offset_mae_mm": 5.643747674489694,
+          "coverage": 1.0,
+          "correct2": 0.13764510779436154,
+          "correct4": 0.25538971807628524,
+          "chord_mae_mm": 8.451450215500355,
+          "chords": 1
+        },
+        "phase_a": {
+          "mae_mm": 7.004731338020186,
+          "oracle_offset_mae_mm": 5.322499681665727,
+          "coverage": 1.0,
+          "correct2": 0.16583747927031509,
+          "correct4": 0.31343283582089554,
+          "chord_mae_mm": 8.705767678764786,
+          "chords": 1
+        },
+        "phase_b": {
+          "mae_mm": 6.90903843615581,
+          "oracle_offset_mae_mm": 5.276763511138967,
+          "coverage": 1.0,
+          "correct2": 0.1857379767827529,
+          "correct4": 0.3416252072968491,
+          "chord_mae_mm": 8.981105802286312,
+          "chords": 1
+        },
+        "tri_chord_static": 3.8216100702686977,
+        "tri_chord_phase_a": 3.7198645157849484,
+        "tri_chord_phase_b": 4.248726258124833,
+        "tri_chords": 3
+      },
+      "Seq04_Intestine_Med": {
+        "mode": "pure_rotation",
+        "ratio_6dof_over_rot": 1.2377457376805456,
+        "b3_proposed": 0,
+        "static": {
+          "mae_mm": 4.865552727081491,
+          "oracle_offset_mae_mm": 3.4075079959893375,
+          "coverage": 1.0,
+          "correct2": 0.2993710691823899,
+          "correct4": 0.5710691823899371,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_a": {
+          "mae_mm": 7.437047197833751,
+          "oracle_offset_mae_mm": 3.6873499264507172,
+          "coverage": 1.0,
+          "correct2": 0.09811320754716982,
+          "correct4": 0.22264150943396227,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_b": {
+          "mae_mm": 4.969669721111561,
+          "oracle_offset_mae_mm": 3.3839377253310485,
+          "coverage": 1.0,
+          "correct2": 0.2842767295597484,
+          "correct4": 0.5446540880503145,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "tri_chord_static": 0.6949826031477606,
+        "tri_chord_phase_a": 1.0346578273552733,
+        "tri_chord_phase_b": 0.786383117046551,
+        "tri_chords": 2
+      },
+      "Seq07_Stomach_Med": {
+        "mode": "abstain_high_res",
+        "ratio_6dof_over_rot": 1.4642371978806241,
+        "b3_proposed": 0,
+        "static": {
+          "mae_mm": 7.513791207252906,
+          "oracle_offset_mae_mm": 4.900790263837247,
+          "coverage": 1.0,
+          "correct2": 0.21839762611275965,
+          "correct4": 0.39525222551928785,
+          "chord_mae_mm": 1.8756599767813,
+          "chords": 1
+        },
+        "phase_a": {
+          "mae_mm": 8.552597154695507,
+          "oracle_offset_mae_mm": 5.313337347582558,
+          "coverage": 0.998813056379822,
+          "correct2": 0.12759643916913946,
+          "correct4": 0.32997032640949553,
+          "chord_mae_mm": 2.5474411041434735,
+          "chords": 1
+        },
+        "phase_b": {
+          "mae_mm": 8.554314058590558,
+          "oracle_offset_mae_mm": 5.314596868595479,
+          "coverage": 0.998813056379822,
+          "correct2": 0.12759643916913946,
+          "correct4": 0.32997032640949553,
+          "chord_mae_mm": 2.5474237863029856,
+          "chords": 1
+        },
+        "tri_chord_static": 2.21987519997964,
+        "tri_chord_phase_a": 2.9408736150265398,
+        "tri_chord_phase_b": 2.9408722627351076,
+        "tri_chords": 3
+      },
+      "Seq10_Pancreas_Med": {
+        "mode": "pure_rotation",
+        "ratio_6dof_over_rot": 1.0952785988485476,
+        "b3_proposed": 0,
+        "static": {
+          "mae_mm": 11.457691800767098,
+          "oracle_offset_mae_mm": 9.749058156773664,
+          "coverage": 1.0,
+          "correct2": 0.1716937354988399,
+          "correct4": 0.3039443155452436,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_a": {
+          "mae_mm": 11.153390672471788,
+          "oracle_offset_mae_mm": 9.658718311844241,
+          "coverage": 0.9953596287703016,
+          "correct2": 0.1531322505800464,
+          "correct4": 0.31322505800464034,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_b": {
+          "mae_mm": 11.297482624146097,
+          "oracle_offset_mae_mm": 8.88708682221491,
+          "coverage": 0.9651972157772621,
+          "correct2": 0.20417633410672853,
+          "correct4": 0.32018561484918795,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "tri_chord_static": 2.8003437016953736,
+        "tri_chord_phase_a": 3.002893255180892,
+        "tri_chord_phase_b": 2.8503668722711684,
+        "tri_chords": 2
+      }
+    },
+    "mean_mae_mm": {
+      "static": 8.097471106123876,
+      "phase_a": 8.536941590755308,
+      "phase_b": 7.932626210001008
+    },
+    "mean_correct2_pct": {
+      "static": 20.677688464708776,
+      "phase_a": 13.616984414166769,
+      "phase_b": 20.04468699045923
+    },
+    "tri_chord_mae_mm": {
+      "static": 2.511510842043128,
+      "phase_a": 2.8057316557506793,
+      "phase_b": 2.884229554121526
+    },
+    "tri_chords": 10
+  },
+  "depth_anything_v2": {
+    "frontend": "depth_anything_v2",
+    "organs": {
+      "Seq01_Colon_Med": {
+        "mode": "joint_ba_6dof",
+        "ratio_6dof_over_rot": 0.5009564501284645,
+        "b3_proposed": 25,
+        "static": {
+          "mae_mm": 9.098944187955082,
+          "oracle_offset_mae_mm": 8.718487171786737,
+          "coverage": 1.0,
+          "correct2": 0.1791044776119403,
+          "correct4": 0.32172470978441126,
+          "chord_mae_mm": 7.937848816882866,
+          "chords": 1
+        },
+        "phase_a": {
+          "mae_mm": 8.380966059999482,
+          "oracle_offset_mae_mm": 7.682368896889252,
+          "coverage": 1.0,
+          "correct2": 0.1691542288557214,
+          "correct4": 0.33001658374792703,
+          "chord_mae_mm": 9.42206792386634,
+          "chords": 1
+        },
+        "phase_b": {
+          "mae_mm": 8.378011232189476,
+          "oracle_offset_mae_mm": 7.677785503330515,
+          "coverage": 1.0,
+          "correct2": 0.1724709784411277,
+          "correct4": 0.33001658374792703,
+          "chord_mae_mm": 9.419095215804393,
+          "chords": 1
+        },
+        "tri_chord_static": 5.097853855024925,
+        "tri_chord_phase_a": 5.018752108135166,
+        "tri_chord_phase_b": 5.0159438530403335,
+        "tri_chords": 3
+      },
+      "Seq04_Intestine_Med": {
+        "mode": "pure_rotation",
+        "ratio_6dof_over_rot": 0.8442506759495187,
+        "b3_proposed": 0,
+        "static": {
+          "mae_mm": 19.051189820871414,
+          "oracle_offset_mae_mm": 18.214719299700274,
+          "coverage": 1.0,
+          "correct2": 0.08553459119496855,
+          "correct4": 0.20628930817610064,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_a": {
+          "mae_mm": 13.663375672154457,
+          "oracle_offset_mae_mm": 13.044114435543804,
+          "coverage": 1.0,
+          "correct2": 0.0779874213836478,
+          "correct4": 0.20628930817610064,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_b": {
+          "mae_mm": 15.532026605186223,
+          "oracle_offset_mae_mm": 14.854004712374705,
+          "coverage": 1.0,
+          "correct2": 0.07169811320754717,
+          "correct4": 0.1710691823899371,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "tri_chord_static": 19.726110003079622,
+        "tri_chord_phase_a": 14.452030020486141,
+        "tri_chord_phase_b": 13.989417774873623,
+        "tri_chords": 2
+      },
+      "Seq07_Stomach_Med": {
+        "mode": "joint_ba_6dof",
+        "ratio_6dof_over_rot": 0.2745015384465304,
+        "b3_proposed": 0,
+        "static": {
+          "mae_mm": 30.78280441329458,
+          "oracle_offset_mae_mm": 20.448265800136486,
+          "coverage": 1.0,
+          "correct2": 0.08783382789317508,
+          "correct4": 0.16913946587537093,
+          "chord_mae_mm": 40.483754982762754,
+          "chords": 1
+        },
+        "phase_a": {
+          "mae_mm": 30.746228824241932,
+          "oracle_offset_mae_mm": 24.62888906235511,
+          "coverage": 1.0,
+          "correct2": 0.11097922848664689,
+          "correct4": 0.19287833827893175,
+          "chord_mae_mm": 93.69747422822314,
+          "chords": 1
+        },
+        "phase_b": {
+          "mae_mm": 30.743229874517514,
+          "oracle_offset_mae_mm": 24.626001551596985,
+          "coverage": 1.0,
+          "correct2": 0.11097922848664689,
+          "correct4": 0.19287833827893175,
+          "chord_mae_mm": 93.69051921055987,
+          "chords": 1
+        },
+        "tri_chord_static": 14.362116744799556,
+        "tri_chord_phase_a": 26.83648766792206,
+        "tri_chord_phase_b": 11.68670363119742,
+        "tri_chords": 3
+      },
+      "Seq10_Pancreas_Med": {
+        "mode": "joint_ba_6dof",
+        "ratio_6dof_over_rot": 0.7491905453391148,
+        "b3_proposed": 0,
+        "static": {
+          "mae_mm": 13.556131226339458,
+          "oracle_offset_mae_mm": 12.409477233886719,
+          "coverage": 1.0,
+          "correct2": 0.06728538283062645,
+          "correct4": 0.1740139211136891,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_a": {
+          "mae_mm": 13.934971015835986,
+          "oracle_offset_mae_mm": 12.262841382438754,
+          "coverage": 0.9396751740139211,
+          "correct2": 0.06496519721577726,
+          "correct4": 0.16705336426914152,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "phase_b": {
+          "mae_mm": 13.934973879213686,
+          "oracle_offset_mae_mm": 12.262844716766734,
+          "coverage": 0.9396751740139211,
+          "correct2": 0.06496519721577726,
+          "correct4": 0.16705336426914152,
+          "chord_mae_mm": null,
+          "chords": 0
+        },
+        "tri_chord_static": 7.326263023518495,
+        "tri_chord_phase_a": 4.0576191856109265,
+        "tri_chord_phase_b": 4.056209024079578,
+        "tri_chords": 2
+      }
+    },
+    "mean_mae_mm": {
+      "static": 18.122267412115136,
+      "phase_a": 16.681385393057965,
+      "phase_b": 17.147060397776723
+    },
+    "mean_correct2_pct": {
+      "static": 10.49395698826776,
+      "phase_a": 10.577151898544834,
+      "phase_b": 10.502837933777476
+    },
+    "tri_chord_mae_mm": {
+      "static": 11.248465785266967,
+      "phase_a": 13.258501774036583,
+      "phase_b": 8.619919605061966
+    },
+    "tri_chords": 10
+  }
+}

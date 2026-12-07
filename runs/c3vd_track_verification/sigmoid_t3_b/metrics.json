@@ -1,0 +1,228 @@
+{
+  "diagnostics": {
+    "verification_ids": [
+      50,
+      117,
+      184,
+      251,
+      317,
+      384,
+      451,
+      518
+    ],
+    "localized": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pnp_inliers": [
+      1665,
+      1626,
+      1666,
+      2121,
+      2169,
+      1750,
+      1883,
+      2036
+    ],
+    "pnp_median_error_px": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "verification_pairs": 13,
+    "verification_tracks": 4593,
+    "same_frame_budget_real": {
+      "real_pairs": 37,
+      "real_depth_pixels": [
+        19898,
+        21074,
+        28298,
+        37856,
+        34336,
+        37095,
+        28774,
+        10381,
+        0,
+        29226,
+        11670,
+        13646,
+        29000,
+        39587,
+        37571,
+        35836,
+        32120,
+        27777,
+        2294,
+        25740
+      ]
+    },
+    "acceptance_threshold": 0.08
+  },
+  "verified": {
+    "coverage": 0.9537308673469388,
+    "pixels": 299090,
+    "mae_mm": 2.225778579711914,
+    "rmse_mm": 2.873314142227173,
+    "absrel": 0.08108767867088318
+  },
+  "mesh": {
+    "accuracy_mean_mm": 1.5123683214187622,
+    "completeness_mean_mm": 1.7216861248016357,
+    "precision_at_2mm": 0.684440519512158,
+    "recall_at_2mm": 0.6619447481673391,
+    "predicted_samples_in_scope": 65677,
+    "reference_samples_in_scope": 185659
+  },
+  "same_frame_budget_real": {
+    "coverage": 0.975625,
+    "pixels": 305956,
+    "mae_mm": 2.183328628540039,
+    "rmse_mm": 2.823503017425537,
+    "absrel": 0.08005032688379288
+  },
+  "same_frame_budget_real_mesh": {
+    "accuracy_mean_mm": 1.4583733081817627,
+    "completeness_mean_mm": 1.3187105655670166,
+    "precision_at_2mm": 0.7124185777061874,
+    "recall_at_2mm": 0.7951190085048395,
+    "predicted_samples_in_scope": 70773,
+    "reference_samples_in_scope": 185659
+  },
+  "paired": {
+    "baseline": {
+      "common_pixels": 295757,
+      "common_coverage": 0.9431026785714286,
+      "before_mae_mm": 2.222630500793457,
+      "after_mae_mm": 2.219024181365967,
+      "gain_mm": 0.0036063194274902344,
+      "new_pixel_fraction": 0.010628188775510205,
+      "new_pixel_mae_mm": 2.825152635574341,
+      "lost_pixel_fraction": 0.002152423469387755,
+      "lost_pixel_mae_mm": 3.130892276763916
+    },
+    "real_mvs_fused": {
+      "common_pixels": 297489,
+      "common_coverage": 0.948625637755102,
+      "before_mae_mm": 2.171678066253662,
+      "after_mae_mm": 2.2202000617980957,
+      "gain_mm": -0.048521995544433594,
+      "new_pixel_fraction": 0.005105229591836734,
+      "new_pixel_mae_mm": 3.262284278869629,
+      "lost_pixel_fraction": 0.01811862244897959,
+      "lost_pixel_mae_mm": 1.913817048072815
+    },
+    "virtual_unchecked": {
+      "common_pixels": 298274,
+      "common_coverage": 0.9511288265306123,
+      "before_mae_mm": 2.199721336364746,
+      "after_mae_mm": 2.2221930027008057,
+      "gain_mm": -0.02247166633605957,
+      "new_pixel_fraction": 0.0026020408163265306,
+      "new_pixel_mae_mm": 3.5365121364593506,
+      "lost_pixel_fraction": 0.030318877551020407,
+      "lost_pixel_mae_mm": 2.7929646968841553
+    },
+    "virtual_checked": {
+      "common_pixels": 297674,
+      "common_coverage": 0.9492155612244898,
+      "before_mae_mm": 2.2050089836120605,
+      "after_mae_mm": 2.221726894378662,
+      "gain_mm": -0.016717910766601562,
+      "new_pixel_fraction": 0.00451530612244898,
+      "new_pixel_mae_mm": 3.0775718688964844,
+      "lost_pixel_fraction": 0.023386479591836734,
+      "lost_pixel_mae_mm": 2.648374080657959
+    },
+    "real_mvs_same_frame_budget": {
+      "common_pixels": 297960,
+      "common_coverage": 0.9501275510204081,
+      "before_mae_mm": 2.1864776611328125,
+      "after_mae_mm": 2.2179620265960693,
+      "gain_mm": -0.031484365463256836,
+      "new_pixel_fraction": 0.003603316326530612,
+      "new_pixel_mae_mm": 4.2868757247924805,
+      "lost_pixel_fraction": 0.025497448979591837,
+      "lost_pixel_mae_mm": 2.0659966468811035
+    }
+  },
+  "common_coverage": 0.9380899234693878,
+  "all_shared_mae_mm": {
+    "baseline": 2.2187390327453613,
+    "real_mvs_fused": 2.1667721271514893,
+    "virtual_unchecked": 2.193277597427368,
+    "virtual_checked": 2.198817253112793,
+    "real_mvs_same_frame_budget": 2.183397054672241,
+    "virtual_verified": 2.2152035236358643
+  },
+  "candidate_audit": {
+    "labeled_candidates": 348432,
+    "harmful": 37957,
+    "helpful": 57781,
+    "scored_labeled": 222003,
+    "verified": {
+      "accepted_labeled": 21913,
+      "accepted_harmful": 2640,
+      "accepted_helpful": 5832,
+      "rejected_harmful": 35317,
+      "rejected_helpful": 51949
+    },
+    "legacy": {
+      "accepted_labeled": 273553,
+      "accepted_harmful": 23880,
+      "accepted_helpful": 36932,
+      "rejected_harmful": 14077,
+      "rejected_helpful": 20849
+    },
+    "unchecked": {
+      "accepted_labeled": 348432,
+      "accepted_harmful": 37957,
+      "accepted_helpful": 57781,
+      "rejected_harmful": 0,
+      "rejected_helpful": 0
+    },
+    "same_budget_expected": {
+      "legacy": {
+        "accepted_harmful": 1912.9106242665955,
+        "accepted_helpful": 2958.442846541621
+      },
+      "unchecked": {
+        "accepted_harmful": 2387.1278786104604,
+        "accepted_helpful": 3633.8655835284935
+      }
+    },
+    "scored_region": {
+      "verified": {
+        "accepted_labeled": 21913,
+        "accepted_harmful": 2640,
+        "accepted_helpful": 5832,
+        "rejected_harmful": 15498,
+        "rejected_helpful": 31560
+      },
+      "legacy": {
+        "accepted_labeled": 182098,
+        "accepted_harmful": 12296,
+        "accepted_helpful": 25071,
+        "rejected_harmful": 5842,
+        "rejected_helpful": 12321
+      },
+      "unchecked": {
+        "accepted_labeled": 222003,
+        "accepted_harmful": 18138,
+        "accepted_helpful": 37392,
+        "rejected_harmful": 0,
+        "rejected_helpful": 0
+      }
+    }
+  }
+}

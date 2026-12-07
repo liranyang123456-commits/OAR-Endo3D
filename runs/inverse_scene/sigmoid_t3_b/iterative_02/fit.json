@@ -1,0 +1,26 @@
+{
+  "loss": {
+    "rgb": 0.02491597505286336,
+    "real_depth": 0.02559969653763498,
+    "virtual_depth": 0.004489617417372453
+  },
+  "physical_parameters": {
+    "ambient": 0.4330986440181732,
+    "point_light": 0.5798097252845764,
+    "mean_specular": 0.04123535007238388,
+    "mean_roughness": 0.5744377970695496,
+    "mean_abs_parameter_update": {
+      "means": 0.003500963794067502,
+      "quats": 0.011354354210197926,
+      "log_scales": 0.01780060864984989,
+      "opacity_logits": 0.08244679868221283,
+      "albedo_logits": 0.13516393303871155,
+      "texture_logits": 0.1568567454814911,
+      "specular_logits": 0.028197281062602997,
+      "roughness_logits": 0.01424396876245737,
+      "light_logits": 0.1783665418624878
+    }
+  },
+  "feedback_pixels": 90052,
+  "candidate_source": "iterative_02"
+}

@@ -1,0 +1,413 @@
+{
+  "clips": {
+    "seq_00900141": {
+      "sequence": "seq_00900141",
+      "pose_rmse_mm": {
+        "interp": 0.7373302607023012,
+        "pnp": 0.7458245278730293
+      },
+      "rot_deg": {
+        "interp": 0.5289798253537782,
+        "pnp": 0.5289798253537782
+      },
+      "pnp_frames_accepted": 2,
+      "pnp_diag": [
+        {
+          "frame": 0,
+          "accepted": true,
+          "reg_inliers": 198,
+          "med_e0_px": 0.6916461399785763,
+          "med_e1_px": 0.1376217270178602,
+          "delta_t_rel": 0.002334938853245332,
+          "delta_rot_deg": 0.303628310082726
+        },
+        {
+          "frame": 1,
+          "accepted": false,
+          "reason": "too_few_reg_points"
+        },
+        {
+          "frame": 2,
+          "accepted": true,
+          "reg_inliers": 191,
+          "med_e0_px": 1.562653776709002,
+          "med_e1_px": 1.0104850858059478,
+          "delta_t_rel": 0.010291226084386972,
+          "delta_rot_deg": 0.3405957502050102
+        }
+      ],
+      "arms": {
+        "phase_a": {
+          "obs": 43,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        },
+        "pnp_only_old_gate": {
+          "obs": 52,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        },
+        "b2_pnp_mds": {
+          "obs": 0,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        }
+      }
+    },
+    "seq_00900179": {
+      "sequence": "seq_00900179",
+      "pose_rmse_mm": {
+        "interp": 3.5192340704115534,
+        "pnp": 3.129490159449366
+      },
+      "rot_deg": {
+        "interp": 2.336082248756642,
+        "pnp": 2.436688643395797
+      },
+      "pnp_frames_accepted": 3,
+      "pnp_diag": [
+        {
+          "frame": 0,
+          "accepted": true,
+          "reg_inliers": 536,
+          "med_e0_px": 0.9461780009973046,
+          "med_e1_px": 0.2093893339291729,
+          "delta_t_rel": 0.008212426083379357,
+          "delta_rot_deg": 0.2513274416738669
+        },
+        {
+          "frame": 1,
+          "accepted": true,
+          "reg_inliers": 379,
+          "med_e0_px": 1.7168434159533732,
+          "med_e1_px": 0.9223203396123122,
+          "delta_t_rel": 0.008831110060032349,
+          "delta_rot_deg": 0.4703406406886395
+        },
+        {
+          "frame": 2,
+          "accepted": true,
+          "reg_inliers": 312,
+          "med_e0_px": 1.3876595894110357,
+          "med_e1_px": 0.9831847335419984,
+          "delta_t_rel": 0.010967305551225905,
+          "delta_rot_deg": 0.6263351958163664
+        }
+      ],
+      "arms": {
+        "phase_a": {
+          "obs": 313,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        },
+        "pnp_only_old_gate": {
+          "obs": 282,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        },
+        "b2_pnp_mds": {
+          "obs": 0,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        }
+      }
+    },
+    "seq_00900187": {
+      "sequence": "seq_00900187",
+      "pose_rmse_mm": {
+        "interp": 1.4367986922340317,
+        "pnp": 1.4543757653860032
+      },
+      "rot_deg": {
+        "interp": 1.9725804810172327,
+        "pnp": 1.5346416708729227
+      },
+      "pnp_frames_accepted": 2,
+      "pnp_diag": [
+        {
+          "frame": 0,
+          "accepted": true,
+          "reg_inliers": 279,
+          "med_e0_px": 3.613858241366441,
+          "med_e1_px": 0.22188189531394986,
+          "delta_t_rel": 0.011635472813990312,
+          "delta_rot_deg": 0.4533720579108978
+        },
+        {
+          "frame": 1,
+          "accepted": true,
+          "reg_inliers": 193,
+          "med_e0_px": 5.169904762133796,
+          "med_e1_px": 1.365636209999497,
+          "delta_t_rel": 0.019993290900524704,
+          "delta_rot_deg": 1.2465869793792692
+        },
+        {
+          "frame": 2,
+          "accepted": false,
+          "reason": "too_few_reg_points"
+        }
+      ],
+      "arms": {
+        "phase_a": {
+          "obs": 139,
+          "acc": 34,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 4.6876500558957614
+        },
+        "pnp_only_old_gate": {
+          "obs": 139,
+          "acc": 8,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": -1.0496409962652746
+        },
+        "b2_pnp_mds": {
+          "obs": 75,
+          "acc": 1,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": -0.20138091845136596
+        }
+      }
+    },
+    "seq_00900346": {
+      "sequence": "seq_00900346",
+      "pose_rmse_mm": {
+        "interp": 0.33001243483243364,
+        "pnp": 2.518584295236756
+      },
+      "rot_deg": {
+        "interp": 0.6249893139823653,
+        "pnp": 0.2709759552794496
+      },
+      "pnp_frames_accepted": 3,
+      "pnp_diag": [
+        {
+          "frame": 0,
+          "accepted": true,
+          "reg_inliers": 497,
+          "med_e0_px": 2.78616595732007,
+          "med_e1_px": 0.25839536801710317,
+          "delta_t_rel": 0.007188496173468454,
+          "delta_rot_deg": 0.591371019085217
+        },
+        {
+          "frame": 1,
+          "accepted": true,
+          "reg_inliers": 221,
+          "med_e0_px": 1.227865412128296,
+          "med_e1_px": 0.8445542803410089,
+          "delta_t_rel": 0.006118082093606369,
+          "delta_rot_deg": 0.1324241969732869
+        },
+        {
+          "frame": 2,
+          "accepted": true,
+          "reg_inliers": 44,
+          "med_e0_px": 8.626367008625518,
+          "med_e1_px": 3.6095146146348442,
+          "delta_t_rel": 0.11727939830307808,
+          "delta_rot_deg": 4.444286140608954
+        }
+      ],
+      "arms": {
+        "phase_a": {
+          "obs": 121,
+          "acc": 20,
+          "helpful": 1,
+          "harmful": 12,
+          "net_mm": -15.737874087523121
+        },
+        "pnp_only_old_gate": {
+          "obs": 121,
+          "acc": 1,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": -0.4480177918877075
+        },
+        "b2_pnp_mds": {
+          "obs": 19,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        }
+      }
+    },
+    "seq_00900528": {
+      "sequence": "seq_00900528",
+      "pose_rmse_mm": {
+        "interp": 3.1945766666580755,
+        "pnp": 3.179586200812424
+      },
+      "rot_deg": {
+        "interp": 2.0078575763968907,
+        "pnp": 1.383338880640524
+      },
+      "pnp_frames_accepted": 3,
+      "pnp_diag": [
+        {
+          "frame": 0,
+          "accepted": true,
+          "reg_inliers": 416,
+          "med_e0_px": 1.200993869939101,
+          "med_e1_px": 0.4916914416998356,
+          "delta_t_rel": 0.0018177232667355736,
+          "delta_rot_deg": 0.2716281692173113
+        },
+        {
+          "frame": 1,
+          "accepted": true,
+          "reg_inliers": 274,
+          "med_e0_px": 2.6367160795087825,
+          "med_e1_px": 2.086456491343168,
+          "delta_t_rel": 0.017078931235583215,
+          "delta_rot_deg": 0.92158598328117
+        },
+        {
+          "frame": 2,
+          "accepted": true,
+          "reg_inliers": 173,
+          "med_e0_px": 3.39009075678429,
+          "med_e1_px": 2.7076094002092628,
+          "delta_t_rel": 0.05932952962621247,
+          "delta_rot_deg": 1.8509869109706738
+        }
+      ],
+      "arms": {
+        "phase_a": {
+          "obs": 0,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        },
+        "pnp_only_old_gate": {
+          "obs": 0,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        },
+        "b2_pnp_mds": {
+          "obs": 0,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        }
+      }
+    },
+    "seq_00900669": {
+      "sequence": "seq_00900669",
+      "pose_rmse_mm": {
+        "interp": 1.8285622477046768,
+        "pnp": 1.8981999821239794
+      },
+      "rot_deg": {
+        "interp": 0.3925096839467358,
+        "pnp": 0.3925096839467358
+      },
+      "pnp_frames_accepted": 1,
+      "pnp_diag": [
+        {
+          "frame": 0,
+          "accepted": false,
+          "reg_inliers": 552,
+          "med_e0_px": 0.28500431824285677,
+          "med_e1_px": 0.2708450740574817,
+          "delta_t_rel": 0.0016388775939918708,
+          "delta_rot_deg": 0.10623276350435885
+        },
+        {
+          "frame": 1,
+          "accepted": false,
+          "reg_inliers": 503,
+          "med_e0_px": 0.8874519645104989,
+          "med_e1_px": 0.923124206501166,
+          "delta_t_rel": 0.0008335157227319371,
+          "delta_rot_deg": 0.1379620365139836
+        },
+        {
+          "frame": 2,
+          "accepted": true,
+          "reg_inliers": 492,
+          "med_e0_px": 1.9746582361790728,
+          "med_e1_px": 1.8343497167222702,
+          "delta_t_rel": 0.002893562098560401,
+          "delta_rot_deg": 0.11776012040843561
+        }
+      ],
+      "arms": {
+        "phase_a": {
+          "obs": 343,
+          "acc": 2,
+          "helpful": 2,
+          "harmful": 0,
+          "net_mm": 3.9654782612591997
+        },
+        "pnp_only_old_gate": {
+          "obs": 339,
+          "acc": 2,
+          "helpful": 2,
+          "harmful": 0,
+          "net_mm": 3.9654782612591997
+        },
+        "b2_pnp_mds": {
+          "obs": 4,
+          "acc": 0,
+          "helpful": 0,
+          "harmful": 0,
+          "net_mm": 0.0
+        }
+      }
+    }
+  },
+  "pooled": {
+    "median_pose_rmse_mm": {
+      "interp": 1.6326804699693542,
+      "pnp": 2.2083921386803675
+    },
+    "median_rot_deg": {
+      "interp": 1.298784897499799,
+      "pnp": 0.956159352997151
+    },
+    "arms": {
+      "phase_a": {
+        "acc": 56,
+        "h": 3,
+        "b": 12,
+        "net": -7.0847457703681584,
+        "obs": 959
+      },
+      "pnp_only_old_gate": {
+        "acc": 11,
+        "h": 2,
+        "b": 0,
+        "net": 2.4678194731062177,
+        "obs": 933
+      },
+      "b2_pnp_mds": {
+        "acc": 1,
+        "h": 0,
+        "b": 0,
+        "net": -0.20138091845136596,
+        "obs": 98
+      }
+    }
+  }
+}

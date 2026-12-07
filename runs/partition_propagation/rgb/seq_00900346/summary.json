@@ -1,0 +1,411 @@
+{
+  "sequence": "00900346",
+  "mode": "rgb",
+  "units": 0.9800258874893188,
+  "scale": 35.867977142333984,
+  "fit": [
+    0,
+    6,
+    12,
+    15,
+    18,
+    24,
+    25
+  ],
+  "checks": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21
+  ],
+  "tests": [
+    3,
+    11,
+    19
+  ],
+  "affected_budget": 0,
+  "regions": {
+    "source": {
+      "prior": {
+        "n": 12,
+        "mae": 37.72531541188558,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 12,
+        "mae": 37.49827003479004,
+        "changed": 12,
+        "helpful": 9,
+        "harmful": 3,
+        "gain": 0.22704537709554037
+      },
+      "pinned": {
+        "n": 12,
+        "mae": 37.50783030192057,
+        "changed": 12,
+        "helpful": 9,
+        "harmful": 3,
+        "gain": 0.2174851099650065
+      },
+      "budget": {
+        "n": 12,
+        "mae": 37.50783030192057,
+        "changed": 12,
+        "helpful": 9,
+        "harmful": 3,
+        "gain": 0.2174851099650065
+      },
+      "new": {
+        "n": 12,
+        "mae": 37.50783030192057,
+        "changed": 12,
+        "helpful": 9,
+        "harmful": 3,
+        "gain": 0.2174851099650065
+      },
+      "old_checked": {
+        "n": 12,
+        "mae": 38.14054616292318,
+        "changed": 10,
+        "helpful": 7,
+        "harmful": 3,
+        "gain": -0.41523075103759766
+      },
+      "new_checked": {
+        "n": 12,
+        "mae": 38.56643486022949,
+        "changed": 9,
+        "helpful": 6,
+        "harmful": 3,
+        "gain": -0.8411194483439127
+      }
+    },
+    "interior": {
+      "prior": {
+        "n": 72643,
+        "mae": 2.7581590886778544,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 72643,
+        "mae": 2.7621713070535794,
+        "changed": 258,
+        "helpful": 133,
+        "harmful": 123,
+        "gain": -0.004012218375724756
+      },
+      "pinned": {
+        "n": 72643,
+        "mae": 2.7621713070535794,
+        "changed": 258,
+        "helpful": 133,
+        "harmful": 123,
+        "gain": -0.004012218375724756
+      },
+      "budget": {
+        "n": 72643,
+        "mae": 2.7581590886778544,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "new": {
+        "n": 72643,
+        "mae": 2.7581590886778544,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old_checked": {
+        "n": 72643,
+        "mae": 2.7610902849795536,
+        "changed": 163,
+        "helpful": 90,
+        "harmful": 73,
+        "gain": -0.002931196301699213
+      },
+      "new_checked": {
+        "n": 72643,
+        "mae": 2.7581590886778544,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      }
+    },
+    "boundary": {
+      "prior": {
+        "n": 7862,
+        "mae": 15.831345580486024,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 7862,
+        "mae": 15.957295793335845,
+        "changed": 712,
+        "helpful": 340,
+        "harmful": 340,
+        "gain": -0.12595021284982102
+      },
+      "pinned": {
+        "n": 7862,
+        "mae": 15.957295793335845,
+        "changed": 712,
+        "helpful": 340,
+        "harmful": 340,
+        "gain": -0.12595021284982102
+      },
+      "budget": {
+        "n": 7862,
+        "mae": 15.831345580486024,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "new": {
+        "n": 7862,
+        "mae": 15.831345580486024,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old_checked": {
+        "n": 7862,
+        "mae": 15.851398472627045,
+        "changed": 361,
+        "helpful": 236,
+        "harmful": 125,
+        "gain": -0.0200528921410195
+      },
+      "new_checked": {
+        "n": 7862,
+        "mae": 15.831345580486024,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      }
+    },
+    "surroundings": {
+      "prior": {
+        "n": 80505,
+        "mae": 4.034867270760903,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 80505,
+        "mae": 4.050787774492262,
+        "changed": 970,
+        "helpful": 473,
+        "harmful": 463,
+        "gain": -0.015920503731359125
+      },
+      "pinned": {
+        "n": 80505,
+        "mae": 4.050787774492262,
+        "changed": 970,
+        "helpful": 473,
+        "harmful": 463,
+        "gain": -0.015920503731359125
+      },
+      "budget": {
+        "n": 80505,
+        "mae": 4.034867270760903,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "new": {
+        "n": 80505,
+        "mae": 4.034867270760903,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old_checked": {
+        "n": 80505,
+        "mae": 4.039470546718384,
+        "changed": 524,
+        "helpful": 326,
+        "harmful": 198,
+        "gain": -0.00460327595748129
+      },
+      "new_checked": {
+        "n": 80505,
+        "mae": 4.034867270760903,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      }
+    },
+    "all": {
+      "prior": {
+        "n": 80517,
+        "mae": 4.039888389005417,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 80517,
+        "mae": 4.055772681867395,
+        "changed": 982,
+        "helpful": 482,
+        "harmful": 466,
+        "gain": -0.015884292861978462
+      },
+      "pinned": {
+        "n": 80517,
+        "mae": 4.055774106699487,
+        "changed": 982,
+        "helpful": 482,
+        "harmful": 466,
+        "gain": -0.01588571769407065
+      },
+      "budget": {
+        "n": 80517,
+        "mae": 4.039855975709845,
+        "changed": 12,
+        "helpful": 9,
+        "harmful": 3,
+        "gain": 3.2413295572116176e-05
+      },
+      "new": {
+        "n": 80517,
+        "mae": 4.039855975709845,
+        "changed": 12,
+        "helpful": 9,
+        "harmful": 3,
+        "gain": 3.2413295572116176e-05
+      },
+      "old_checked": {
+        "n": 80517,
+        "mae": 4.044552863588045,
+        "changed": 534,
+        "helpful": 333,
+        "harmful": 201,
+        "gain": -0.004664474582628295
+      },
+      "new_checked": {
+        "n": 80517,
+        "mae": 4.040013746797934,
+        "changed": 9,
+        "helpful": 6,
+        "harmful": 3,
+        "gain": -0.00012535779251744293
+      }
+    },
+    "overlap_updates": {
+      "prior": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "old": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "pinned": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "budget": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "new": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "old_checked": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "new_checked": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      }
+    }
+  },
+  "surface": {
+    "valid": 220425,
+    "shared": 214765,
+    "coverage": 0.9743223318589089,
+    "mae": {
+      "old": 5.166136301926228,
+      "pinned": 5.166131904189435,
+      "budget": 5.146535608787502,
+      "new": 5.146535541055822,
+      "old_checked": 5.154567768315488,
+      "new_checked": 5.146622549311051,
+      "prior": 5.144816929110687
+    },
+    "correct2_coverage": {
+      "old": 0.5180764432346603,
+      "pinned": 0.5180764432346603,
+      "budget": 0.5180855166156288,
+      "new": 0.5180855166156288,
+      "old_checked": 0.5181036633775661,
+      "new_checked": 0.5180855166156288,
+      "prior": 0.5180900533061132
+    },
+    "individual_coverage": {
+      "old": 0.9782374957468527,
+      "pinned": 0.9782783259612113,
+      "budget": 0.9794351820347057,
+      "new": 0.9794351820347057,
+      "old_checked": 0.9782057389134626,
+      "new_checked": 0.9794487921061585,
+      "prior": 0.9794442554156743
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sequence": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_t1_a/cecum_t1_a",
+  "train_ids": [
+    0,
+    17,
+    52,
+    69,
+    103,
+    120,
+    155,
+    172,
+    206,
+    223,
+    258,
+    275
+  ],
+  "test_ids": [
+    34,
+    86,
+    138,
+    189,
+    241
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-official-ba",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "implementation": "VGGT demo VGGSfM tracks and PyCOLMAP BA with fixed calibrated intrinsics",
+    "tracker_image_size": 512,
+    "tracks": 22234,
+    "initial_reprojection_threshold_px": 32.0,
+    "ba_to_raw_depth_scale": 0.006173188639341769
+  }
+}

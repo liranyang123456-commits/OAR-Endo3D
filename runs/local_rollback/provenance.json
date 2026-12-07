@@ -1,0 +1,52 @@
+{
+  "cohorts": {
+    "cohort_one": [
+      "seq_00900119",
+      "seq_00900247",
+      "seq_00900283",
+      "seq_00900288",
+      "seq_00900402",
+      "seq_00900407"
+    ],
+    "cohort_two": [
+      "seq_00900244",
+      "seq_00900317",
+      "seq_00900572",
+      "seq_00900151",
+      "seq_00900387",
+      "seq_00900389"
+    ]
+  },
+  "mesh_occurrences_in_initializer_train": {
+    "cecum_t1_a": 33,
+    "cecum_mold": 36,
+    "trans_mold": 37,
+    "desc_mold": 42
+  },
+  "prior_window_assets": {
+    "seq_00900106": null,
+    "seq_00900107": null,
+    "seq_00900109": "cecum_mold",
+    "seq_00900117": null,
+    "seq_00900141": null,
+    "seq_00900147": null,
+    "seq_00900179": null,
+    "seq_00900187": "cecum_mold",
+    "seq_00900209": "cecum_t1_a",
+    "seq_00900233": "cecum_mold",
+    "seq_00900248": "sigmoid_mold",
+    "seq_00900346": "trans_mold",
+    "seq_00900528": null,
+    "seq_00900669": null
+  },
+  "pre_gate_abstentions": {
+    "seq_00900317": "Insufficient textured reference support for material tracks (0 nodes)"
+  },
+  "checkpoints": {
+    "best.pth": "b48f8d9c9c0c7c826b6eb6d5c37261fa0f008fb9a7533efbb1cf2ec3b464ee55",
+    "DLNR_Middlebury.pth": "57e46b8fed66b685f732b730ebffd71998dcabea49f8443ca77e015419f6ae18",
+    "raft_small_C_T_V2-01064c6d.pth": "01064c6dba73b0fc9fc8edf772248560a00a3acfd62ac6677e9eeebad9680e27"
+  },
+  "followup_source_sha256": "9e556270dae4143f20fb8729a703f184e89a1aab6cc373d0531d8ffa1bd16416",
+  "interpretation": "All four organ meshes occur in one initializer training split. Cohort two was registered after cohort one reported, before any cohort-two clip was scored. Trajectory hashes in protocol(2).json cover uniqueness and prior use; the first-gate reruns reproduce the archived transfer choices on 382."
+}

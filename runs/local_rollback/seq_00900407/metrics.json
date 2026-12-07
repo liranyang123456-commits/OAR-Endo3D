@@ -1,0 +1,62 @@
+{
+  "zero": {
+    "whole_mae": 8.708515843685992,
+    "coverage": 0.9247843288404204,
+    "interior_n": 0,
+    "interior_mae": null,
+    "boundary_n": 0,
+    "boundary_mae": null,
+    "outside_n": 81578,
+    "outside_mae": 8.708515843685992
+  },
+  "original": {
+    "whole_mae": 8.708515843685992,
+    "coverage": 0.9247843288404204,
+    "interior_n": 0,
+    "interior_mae": null,
+    "boundary_n": 0,
+    "boundary_mae": null,
+    "outside_n": 81578,
+    "outside_mae": 8.708515843685992
+  },
+  "direct": {
+    "whole_mae": 8.708515843685992,
+    "coverage": 0.9247843288404204,
+    "interior_n": 0,
+    "interior_mae": null,
+    "boundary_n": 0,
+    "boundary_mae": null,
+    "outside_n": 81578,
+    "outside_mae": 8.708515843685992
+  },
+  "trial": {
+    "whole_mae": 8.708515843685992,
+    "coverage": 0.9247843288404204,
+    "interior_n": 0,
+    "interior_mae": null,
+    "boundary_n": 0,
+    "boundary_mae": null,
+    "outside_n": 81578,
+    "outside_mae": 8.708515843685992
+  },
+  "rollback": {
+    "whole_mae": 8.708515843685992,
+    "coverage": 0.9247843288404204,
+    "interior_n": 0,
+    "interior_mae": null,
+    "boundary_n": 0,
+    "boundary_mae": null,
+    "outside_n": 81578,
+    "outside_mae": 8.708515843685992
+  },
+  "rollback_direct": {
+    "whole_mae": 8.708515843685992,
+    "coverage": 0.9247843288404204,
+    "interior_n": 0,
+    "interior_mae": null,
+    "boundary_n": 0,
+    "boundary_mae": null,
+    "outside_n": 81578,
+    "outside_mae": 8.708515843685992
+  }
+}

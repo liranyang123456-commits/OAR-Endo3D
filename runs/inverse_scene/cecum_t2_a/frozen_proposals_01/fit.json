@@ -1,0 +1,26 @@
+{
+  "loss": {
+    "rgb": 0.053163290489465,
+    "real_depth": 0.021494599621898185,
+    "virtual_depth": 0.00474699350403777
+  },
+  "physical_parameters": {
+    "ambient": 0.4340569078922272,
+    "point_light": 0.5753286480903625,
+    "mean_specular": 0.04036211222410202,
+    "mean_roughness": 0.5716119408607483,
+    "mean_abs_parameter_update": {
+      "means": 0.003899599891155958,
+      "quats": 0.009359429590404034,
+      "log_scales": 0.015797767788171768,
+      "opacity_logits": 0.08243659883737564,
+      "albedo_logits": 0.11595921963453293,
+      "texture_logits": 0.10059268772602081,
+      "specular_logits": 0.049895189702510834,
+      "roughness_logits": 0.02964293397963047,
+      "light_logits": 0.18559876084327698
+    }
+  },
+  "feedback_pixels": 85936,
+  "candidate_source": "frozen_proposals_01"
+}

@@ -1,0 +1,20 @@
+{
+  "common_pixels": 297804,
+  "common_coverage": 0.9496301020408163,
+  "coverage": {
+    "virtual_continuous": 0.9538042091836735,
+    "virtual_verified": 0.9537308673469388,
+    "real_mvs_same_frame_budget": 0.975625
+  },
+  "common_mae_mm": {
+    "virtual_continuous": 2.2169032096862793,
+    "virtual_verified": 2.2178456783294678,
+    "real_mvs_same_frame_budget": 2.1863951683044434
+  },
+  "proposal_scores": {
+    "candidates": 348432,
+    "supported": 222003,
+    "hard_positive": 21913,
+    "continuous_positive": 106858
+  }
+}

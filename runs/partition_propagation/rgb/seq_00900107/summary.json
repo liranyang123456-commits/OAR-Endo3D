@@ -1,0 +1,411 @@
+{
+  "sequence": "00900107",
+  "mode": "rgb",
+  "units": 1.0245096683502197,
+  "scale": 98.76671600341797,
+  "fit": [
+    0,
+    6,
+    12,
+    15,
+    18,
+    24,
+    25
+  ],
+  "checks": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21
+  ],
+  "tests": [
+    3,
+    11,
+    19
+  ],
+  "affected_budget": 5008,
+  "regions": {
+    "source": {
+      "prior": {
+        "n": 173,
+        "mae": 17.414978071444295,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 173,
+        "mae": 28.620434976037526,
+        "changed": 173,
+        "helpful": 25,
+        "harmful": 144,
+        "gain": -11.20545690459323
+      },
+      "pinned": {
+        "n": 173,
+        "mae": 28.62376844814058,
+        "changed": 173,
+        "helpful": 24,
+        "harmful": 143,
+        "gain": -11.208790376696284
+      },
+      "budget": {
+        "n": 173,
+        "mae": 28.62376844814058,
+        "changed": 173,
+        "helpful": 24,
+        "harmful": 143,
+        "gain": -11.208790376696284
+      },
+      "new": {
+        "n": 173,
+        "mae": 28.62376844814058,
+        "changed": 173,
+        "helpful": 24,
+        "harmful": 143,
+        "gain": -11.208790376696284
+      },
+      "old_checked": {
+        "n": 173,
+        "mae": 17.567732573933686,
+        "changed": 4,
+        "helpful": 0,
+        "harmful": 4,
+        "gain": -0.15275450248938766
+      },
+      "new_checked": {
+        "n": 173,
+        "mae": 17.576576850317807,
+        "changed": 4,
+        "helpful": 0,
+        "harmful": 4,
+        "gain": -0.16159877887350976
+      }
+    },
+    "interior": {
+      "prior": {
+        "n": 80087,
+        "mae": 9.868828099852253,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 80087,
+        "mae": 11.094216280210844,
+        "changed": 14422,
+        "helpful": 3264,
+        "harmful": 9753,
+        "gain": -1.2253881803585902
+      },
+      "pinned": {
+        "n": 80087,
+        "mae": 11.094216280210844,
+        "changed": 14422,
+        "helpful": 3264,
+        "harmful": 9753,
+        "gain": -1.2253881803585902
+      },
+      "budget": {
+        "n": 80087,
+        "mae": 10.542770719975342,
+        "changed": 5008,
+        "helpful": 768,
+        "harmful": 4162,
+        "gain": -0.6739426201230893
+      },
+      "new": {
+        "n": 80087,
+        "mae": 10.620700840277985,
+        "changed": 5008,
+        "helpful": 638,
+        "harmful": 4322,
+        "gain": -0.7518727404257318
+      },
+      "old_checked": {
+        "n": 80087,
+        "mae": 9.885169604093527,
+        "changed": 204,
+        "helpful": 0,
+        "harmful": 204,
+        "gain": -0.016341504241273844
+      },
+      "new_checked": {
+        "n": 80087,
+        "mae": 9.879576859604038,
+        "changed": 139,
+        "helpful": 0,
+        "harmful": 139,
+        "gain": -0.01074875975178507
+      }
+    },
+    "boundary": {
+      "prior": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "old": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "pinned": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "budget": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "new": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "old_checked": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      },
+      "new_checked": {
+        "n": 0,
+        "mae": null,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": null
+      }
+    },
+    "surroundings": {
+      "prior": {
+        "n": 80087,
+        "mae": 9.868828099852253,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 80087,
+        "mae": 11.094216280210844,
+        "changed": 14422,
+        "helpful": 3264,
+        "harmful": 9753,
+        "gain": -1.2253881803585902
+      },
+      "pinned": {
+        "n": 80087,
+        "mae": 11.094216280210844,
+        "changed": 14422,
+        "helpful": 3264,
+        "harmful": 9753,
+        "gain": -1.2253881803585902
+      },
+      "budget": {
+        "n": 80087,
+        "mae": 10.542770719975342,
+        "changed": 5008,
+        "helpful": 768,
+        "harmful": 4162,
+        "gain": -0.6739426201230893
+      },
+      "new": {
+        "n": 80087,
+        "mae": 10.620700840277985,
+        "changed": 5008,
+        "helpful": 638,
+        "harmful": 4322,
+        "gain": -0.7518727404257318
+      },
+      "old_checked": {
+        "n": 80087,
+        "mae": 9.885169604093527,
+        "changed": 204,
+        "helpful": 0,
+        "harmful": 204,
+        "gain": -0.016341504241273844
+      },
+      "new_checked": {
+        "n": 80087,
+        "mae": 9.879576859604038,
+        "changed": 139,
+        "helpful": 0,
+        "harmful": 139,
+        "gain": -0.01074875975178507
+      }
+    },
+    "all": {
+      "prior": {
+        "n": 80260,
+        "mae": 9.885093785686859,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 80260,
+        "mae": 11.131993950711442,
+        "changed": 14595,
+        "helpful": 3289,
+        "harmful": 9897,
+        "gain": -1.2469001650245832
+      },
+      "pinned": {
+        "n": 80260,
+        "mae": 11.1320011359927,
+        "changed": 14595,
+        "helpful": 3288,
+        "harmful": 9896,
+        "gain": -1.2469073503058419
+      },
+      "budget": {
+        "n": 80260,
+        "mae": 10.58174421370787,
+        "changed": 5181,
+        "helpful": 792,
+        "harmful": 4305,
+        "gain": -0.6966504280210106
+      },
+      "new": {
+        "n": 80260,
+        "mae": 10.659506356053717,
+        "changed": 5181,
+        "helpful": 662,
+        "harmful": 4465,
+        "gain": -0.7744125703668583
+      },
+      "old_checked": {
+        "n": 80260,
+        "mae": 9.901729327415012,
+        "changed": 208,
+        "helpful": 0,
+        "harmful": 208,
+        "gain": -0.016635541728153035
+      },
+      "new_checked": {
+        "n": 80260,
+        "mae": 9.896167701846668,
+        "changed": 143,
+        "helpful": 0,
+        "harmful": 143,
+        "gain": -0.01107391615980972
+      }
+    },
+    "overlap_updates": {
+      "prior": {
+        "n": 5008,
+        "mae": 13.119285353456442,
+        "changed": 0,
+        "helpful": 0,
+        "harmful": 0,
+        "gain": 0.0
+      },
+      "old": {
+        "n": 5008,
+        "mae": 25.19134061252728,
+        "changed": 5008,
+        "helpful": 634,
+        "harmful": 4320,
+        "gain": -12.072055259070838
+      },
+      "pinned": {
+        "n": 5008,
+        "mae": 25.19134061252728,
+        "changed": 5008,
+        "helpful": 634,
+        "harmful": 4320,
+        "gain": -12.072055259070838
+      },
+      "budget": {
+        "n": 5008,
+        "mae": 20.480675698850103,
+        "changed": 3064,
+        "helpful": 356,
+        "harmful": 2665,
+        "gain": -7.3613903453936596
+      },
+      "new": {
+        "n": 5008,
+        "mae": 25.143093692608915,
+        "changed": 5008,
+        "helpful": 638,
+        "harmful": 4322,
+        "gain": -12.023808339152474
+      },
+      "old_checked": {
+        "n": 5008,
+        "mae": 13.286668520004223,
+        "changed": 132,
+        "helpful": 0,
+        "harmful": 132,
+        "gain": -0.16738316654778138
+      },
+      "new_checked": {
+        "n": 5008,
+        "mae": 13.291177510453489,
+        "changed": 139,
+        "helpful": 0,
+        "harmful": 139,
+        "gain": -0.1718921569970469
+      }
+    }
+  },
+  "surface": {
+    "valid": 240254,
+    "shared": 233299,
+    "coverage": 0.9710514705270256,
+    "mae": {
+      "old": 12.206452959772834,
+      "pinned": 12.206901899977776,
+      "budget": 11.896581304305878,
+      "new": 11.736343424863048,
+      "old_checked": 10.812822734059406,
+      "new_checked": 10.803458721847358,
+      "prior": 10.788878374761666
+    },
+    "correct2_coverage": {
+      "old": 0.17826134008174682,
+      "pinned": 0.17819474389604337,
+      "budget": 0.17978472782971355,
+      "new": 0.18090437620185304,
+      "old_checked": 0.17751629525418933,
+      "new_checked": 0.17750797073097638,
+      "prior": 0.17750797073097638
+    },
+    "individual_coverage": {
+      "old": 0.9711263912359419,
+      "pinned": 0.9711263912359419,
+      "budget": 0.9711055799279096,
+      "new": 0.9711055799279096,
+      "old_checked": 0.9711055799279096,
+      "new_checked": 0.9711055799279096,
+      "prior": 0.9711055799279096
+    }
+  }
+}

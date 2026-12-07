@@ -1,0 +1,113 @@
+{
+  "stages": {
+    "rigid": {
+      "support": 258,
+      "sparse_mm": 13.033979692594018,
+      "shared_accepted_sparse_mm": null,
+      "dense_mm": 10.461885452270508,
+      "center_mm": 10.40468825679519,
+      "source_audit": {
+        "count": 258,
+        "raw_gain_mm": 2.881049883822379,
+        "propagated_gain_same_nodes_mm": 3.9160420894622803,
+        "changed_other_pixels": 43140,
+        "propagated_gain_other_pixels_mm": 3.455029010772705
+      }
+    },
+    "EE": {
+      "support": 280,
+      "sparse_mm": 12.763891567280014,
+      "shared_accepted_sparse_mm": null,
+      "dense_mm": 10.234284400939941,
+      "center_mm": 10.158206066305068,
+      "source_audit": {
+        "count": 280,
+        "raw_gain_mm": 3.7244235461092217,
+        "propagated_gain_same_nodes_mm": 4.448579788208008,
+        "changed_other_pixels": 44619,
+        "propagated_gain_other_pixels_mm": 3.7175419330596924
+      }
+    },
+    "RE": {
+      "support": 0,
+      "sparse_mm": 13.70423291726507,
+      "shared_accepted_sparse_mm": null,
+      "dense_mm": 12.464078903198242,
+      "center_mm": 12.412303973455286,
+      "source_audit": {
+        "count": 0,
+        "raw_gain_mm": null,
+        "propagated_gain_same_nodes_mm": null,
+        "changed_other_pixels": 0,
+        "propagated_gain_other_pixels_mm": null
+      }
+    },
+    "ER": {
+      "support": 49,
+      "sparse_mm": 14.545030792445724,
+      "shared_accepted_sparse_mm": null,
+      "dense_mm": 14.558755874633789,
+      "center_mm": 14.377163940321111,
+      "source_audit": {
+        "count": 49,
+        "raw_gain_mm": -19.029486820181177,
+        "propagated_gain_same_nodes_mm": -14.589476585388184,
+        "changed_other_pixels": 28034,
+        "propagated_gain_other_pixels_mm": -5.574553966522217
+      }
+    },
+    "RR": {
+      "support": 224,
+      "sparse_mm": 12.877200264960939,
+      "shared_accepted_sparse_mm": null,
+      "dense_mm": 10.086055755615234,
+      "center_mm": 10.069152599698963,
+      "source_audit": {
+        "count": 224,
+        "raw_gain_mm": 4.094550204477467,
+        "propagated_gain_same_nodes_mm": 5.517447471618652,
+        "changed_other_pixels": 40477,
+        "propagated_gain_other_pixels_mm": 4.372659206390381
+      }
+    },
+    "prior": {
+      "support": 0,
+      "sparse_mm": 13.704233169555664,
+      "shared_accepted_sparse_mm": null,
+      "dense_mm": 12.464078903198242,
+      "center_mm": 12.412303973455286
+    }
+  },
+  "common_sparse": 1109,
+  "shared_accepted": 0,
+  "surface": {
+    "valid": 224955,
+    "shared": 157023,
+    "coverage": 0.6980196039207841,
+    "mae": {
+      "rigid": 9.21386718611525,
+      "EE": 8.769906627041147,
+      "RE": 12.526534708301638,
+      "ER": 15.037431118597224,
+      "RR": 9.566506916849129,
+      "prior": 12.526534769546497
+    },
+    "correct2_coverage": {
+      "rigid": 0.13968571492076193,
+      "EE": 0.146780467204552,
+      "RE": 0.10051343602053744,
+      "ER": 0.12273565824275966,
+      "RR": 0.14109044031028428,
+      "prior": 0.10051343602053744
+    },
+    "individual_coverage": {
+      "rigid": 0.7058567269009357,
+      "EE": 0.7065057455935632,
+      "RE": 0.7025182814340646,
+      "ER": 0.6999088706630215,
+      "RR": 0.7048609721944389,
+      "prior": 0.7025182814340646
+    }
+  },
+  "scale": 0.9558681845664978
+}

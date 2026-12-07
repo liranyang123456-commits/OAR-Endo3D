@@ -1,0 +1,62 @@
+{
+  "cohort": [
+    "seq_00710007",
+    "seq_00710008",
+    "seq_00710009",
+    "seq_00710010",
+    "seq_00710011",
+    "seq_00710012"
+  ],
+  "mold_paths": {
+    "c2_sigmoid": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/c2_sigmoid/c2_sigmoid/c2_sigmoid_core.stl"
+  },
+  "mold_sha256": {
+    "c2_sigmoid": "5fd2cbea943564884ebee996cf86bc7ee2d9d6bc50dac95e373ce8e8c6e5d089"
+  },
+  "mold_archive_md5": "a57ecebf674297f9f3e4d59ce1e0f334",
+  "provenance": "C3VDv2 colon2 sigmoid mold (doi:10.7281/T1/JC64MK, file id 14259, CC BY 4.0); no initializer training split lists the c2 anatomy.",
+  "trained_organs": [
+    "cecum_mold",
+    "cecum_t1_a",
+    "desc_mold",
+    "sigmoid_mold",
+    "trans_mold"
+  ],
+  "trajectory_sha256": {
+    "seq_00710007": "37a20344b1c2c519453bbad0aa4446fec3bb36f3f43810349378fdf753b40253",
+    "seq_00710008": "f605357ca2a9f380bb612206fc60524e362cdc24c3408627a5ec93d942b6c7cc",
+    "seq_00710009": "d3535c0c843decabcff740de623afb7b987e52e0ea04fe2aa8ef35bd19a86444",
+    "seq_00710010": "fc45a876e9d7c259ca353af170c041c32a81e4f8125947613495e74a9b8368b8",
+    "seq_00710011": "e2f2d40093c9b67c4ff889781c57a0efffcda35672507ae14698a5f9dd6616c8",
+    "seq_00710012": "e9e5006f6aa4a54f89f68b50266ab5e741a4f63454c34dc9cc166791a2e021a5"
+  },
+  "rule": {
+    "vote_arms": [
+      "direct",
+      "trial"
+    ],
+    "interior_keep": "inside_pass keeps class-0 and class-2 shifts",
+    "guard_keep": "edge_pass keeps class-1 shifts",
+    "neither": "whole-point veto",
+    "final_steps": 36,
+    "seed": 15,
+    "endpoint": "Clipwise final MAE difference from zero update on common guard-zone rays of the original gate's neighborhoods; whole surface secondary.",
+    "coverage": "Valid and within 2 mm divided by all reference rays in each baseline zone.",
+    "evaluation": "Simulator camera and first-frame tissue scale for evaluation only."
+  },
+  "endpoint": "Clipwise final MAE difference from zero update on common guard-zone rays of the original gate's neighborhoods; whole surface secondary.",
+  "arms": "zero, original gate, direct veto, trial veto, zone-gated rollback on both vote sets; 36-step final fits",
+  "source_sha256": {
+    "unseen_specimen_study.py": "f402a0836c7e304a0250d1489b9d3c47b222dfc7937483e59f0c525f0519ab6e",
+    "generate_unseen_specimen.py": "36d79302c5c33ca6225ec2594d461394b24b36945c4736dcf29f3378f5f1fc96",
+    "local_rollback_study.py": "7ff6f407dd7634fbd008203bb594c75d685c016f08ed3e503ade2b99f9ff6eac",
+    "checked_propagation_study.py": "a32b4d5ff18ef3b70c6b0fd201bb58f9fa1925f5b45ad182ab9e15fd716943bb",
+    "trial_refit_study.py": "67c2904f5e0acf48d7f3eb5bcdeeff66f8751ba3c55b4b0edade398a88b2fa8c",
+    "neighborhood_check.py": "5faabfcdd61ba74341e7169bc2aaca514a5d2f975aeeeb5d45079a9611454f97",
+    "dynamic_scene_study.py": "bc2dbcc9fc78330f6b46c6fe2a2b3f3d9a7802f25aefe70eac4006f4c1de5561",
+    "material_motion.py": "1d2868b1371cca942911941fedcb5038b34f2559e5d9e5b155c77f24b7448055",
+    "material_partition_study.py": "4507cd07dfcba740fa93007b39354c20450a43baa36884438c6e56cce7e80e0b",
+    "oracle_propagation_study.py": "f9966aa233e3fc8a5095e87ebaf3dfbb1785b1a5ad291a91b46062380161c512",
+    "independent_boundary_study.py": "f78019fb71b16819a786e75f722500456a87e1c4284477a5f004859dab4cf399"
+  }
+}

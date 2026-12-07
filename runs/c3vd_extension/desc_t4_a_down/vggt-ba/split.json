@@ -1,0 +1,108 @@
+{
+  "sequence": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/c3vd_extension/desc_t4_a_down",
+  "train_ids": [
+    0,
+    5,
+    14,
+    18,
+    27,
+    32,
+    41,
+    46,
+    55,
+    59,
+    68,
+    73
+  ],
+  "test_ids": [
+    9,
+    23,
+    36,
+    50,
+    64
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-ba",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "rgb_pnp_edges": 11,
+    "selected_ba_seed": "rgb-pnp",
+    "bundle_adjustment": {
+      "vggt": {
+        "initial_median_error_px": 6.271830061477139,
+        "final_median_error_px": 0.34646832847642506,
+        "clipped_mean_error_px": 0.6757168849038501,
+        "observations": 8928,
+        "nfev": 85
+      },
+      "rgb-pnp": {
+        "initial_median_error_px": 0.236710382096543,
+        "final_median_error_px": 0.09825762325754395,
+        "clipped_mean_error_px": 0.1371413573381948,
+        "observations": 8928,
+        "nfev": 20
+      }
+    },
+    "relative_depth_scale": 1.3187359330730342,
+    "frame_depth_support": [
+      {
+        "tracks": 168,
+        "influenced_pixels": 48675
+      },
+      {
+        "tracks": 323,
+        "influenced_pixels": 52928
+      },
+      {
+        "tracks": 476,
+        "influenced_pixels": 59678
+      },
+      {
+        "tracks": 599,
+        "influenced_pixels": 58198
+      },
+      {
+        "tracks": 633,
+        "influenced_pixels": 44039
+      },
+      {
+        "tracks": 679,
+        "influenced_pixels": 41203
+      },
+      {
+        "tracks": 681,
+        "influenced_pixels": 36842
+      },
+      {
+        "tracks": 690,
+        "influenced_pixels": 34893
+      },
+      {
+        "tracks": 616,
+        "influenced_pixels": 33652
+      },
+      {
+        "tracks": 636,
+        "influenced_pixels": 33952
+      },
+      {
+        "tracks": 652,
+        "influenced_pixels": 34098
+      },
+      {
+        "tracks": 635,
+        "influenced_pixels": 34215
+      }
+    ]
+  }
+}

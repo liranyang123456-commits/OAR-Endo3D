@@ -1,0 +1,73 @@
+{
+  "cohort": [
+    "seq_00710001",
+    "seq_00710002",
+    "seq_00710003",
+    "seq_00710004",
+    "seq_00710005",
+    "seq_00710006"
+  ],
+  "organs": {
+    "seq_00710001": "trans_mold_top",
+    "seq_00710002": "desc_mold_bottom",
+    "seq_00710003": "cecum_mold_top",
+    "seq_00710004": "desc_mold_bottom",
+    "seq_00710005": "trans_mold_top",
+    "seq_00710006": "cecum_mold_top"
+  },
+  "part_paths": {
+    "cecum_mold_top": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_mold/cecum_mold/cecum_mold_top.stl",
+    "desc_mold_bottom": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/desc_mold/desc_mold/desc_mold_bottom.stl",
+    "trans_mold_top": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/trans_mold/trans_mold/trans_mold_top.stl"
+  },
+  "part_sha256": {
+    "cecum_mold_top": "a013015af5900e718eae5ab211b89cf46d8924941b7619f1a4288e91ee345a20",
+    "desc_mold_bottom": "5beba20901fbeabc115e100eee7c3df9ff3f496b0cbfcb2fb3279ba5ab4ee6d7",
+    "trans_mold_top": "008c858f3b89cad9733a291d059b0c7c4867f3ef0c4fa7689d188b5d03c2dcef"
+  },
+  "trained_organs": [
+    "cecum_mold",
+    "cecum_t1_a",
+    "desc_mold",
+    "sigmoid_mold",
+    "trans_mold"
+  ],
+  "trajectory_sha256": {
+    "seq_00710001": "950eedcfb071783521bccb60904b751afdd3e20147b2cdabbd9209a65c5fed9a",
+    "seq_00710002": "6dc99164ad8b12097c1c68c580e3d36fe34769dd265f4411048c29e16a00fd4b",
+    "seq_00710003": "eff2c4919abcedb2d5d7751de542a25d46db10a0bafcdfb816bf7f198d30cde4",
+    "seq_00710004": "f7c574ffb5da0968781b361cd561382f11df4b486180cf80a909c69e903ccf09",
+    "seq_00710005": "a577a8d545dcc488bbb45d1e228a046c5cdccf0c2f7277de9964901da3c4fe4c",
+    "seq_00710006": "aafd2bbdb8a8c67e52fb10ccbfb1ea3f3756bf84395505b3bd770d1c44ad8a64"
+  },
+  "rule": {
+    "vote_arms": [
+      "direct",
+      "trial"
+    ],
+    "interior_keep": "inside_pass keeps class-0 and class-2 shifts",
+    "guard_keep": "edge_pass keeps class-1 shifts",
+    "neither": "whole-point veto",
+    "final_steps": 36,
+    "seed": 15,
+    "endpoint": "Clipwise final MAE difference from zero update on common guard-zone rays of the original gate's neighborhoods; whole surface secondary.",
+    "coverage": "Valid and within 2 mm divided by all reference rays in each baseline zone.",
+    "evaluation": "Simulator camera and first-frame tissue scale for evaluation only."
+  },
+  "provenance": "Complementary castings of molds whose *_core* meshes alone were rendered during training; no training split lists these parts.",
+  "endpoint": "Clipwise final MAE difference from zero update on common guard-zone rays of the original gate's neighborhoods; whole surface secondary.",
+  "arms": "zero, original gate, direct veto, trial veto, zone-gated rollback on both vote sets; 36-step final fits",
+  "source_sha256": {
+    "unseen_anatomy_study.py": "9f5517e25d6037cc3a64dc13a880e2e0a8657f024b763b041a8e1efb12325c5d",
+    "local_rollback_study.py": "7ff6f407dd7634fbd008203bb594c75d685c016f08ed3e503ade2b99f9ff6eac",
+    "generate_unseen_clips.py": "319a570ebf7fff2e330bca8550707bfa6bdc3a7d0a0fec98ed385a444af90ff7",
+    "checked_propagation_study.py": "a32b4d5ff18ef3b70c6b0fd201bb58f9fa1925f5b45ad182ab9e15fd716943bb",
+    "trial_refit_study.py": "67c2904f5e0acf48d7f3eb5bcdeeff66f8751ba3c55b4b0edade398a88b2fa8c",
+    "neighborhood_check.py": "5faabfcdd61ba74341e7169bc2aaca514a5d2f975aeeeb5d45079a9611454f97",
+    "dynamic_scene_study.py": "bc2dbcc9fc78330f6b46c6fe2a2b3f3d9a7802f25aefe70eac4006f4c1de5561",
+    "material_motion.py": "1d2868b1371cca942911941fedcb5038b34f2559e5d9e5b155c77f24b7448055",
+    "material_partition_study.py": "4507cd07dfcba740fa93007b39354c20450a43baa36884438c6e56cce7e80e0b",
+    "oracle_propagation_study.py": "f9966aa233e3fc8a5095e87ebaf3dfbb1785b1a5ad291a91b46062380161c512",
+    "independent_boundary_study.py": "f78019fb71b16819a786e75f722500456a87e1c4284477a5f004859dab4cf399"
+  }
+}

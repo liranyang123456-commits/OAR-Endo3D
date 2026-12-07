@@ -1,0 +1,96 @@
+{
+  "sequence": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/c3vd_study/sigmoid_t3_b",
+  "train_ids": [
+    0,
+    33,
+    100,
+    134,
+    201,
+    234,
+    301,
+    334,
+    401,
+    435,
+    502,
+    535
+  ],
+  "test_ids": [
+    67,
+    167,
+    268,
+    368,
+    468
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-depth",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "fixed_camera_fit": {
+      "observations": 9248,
+      "nfev": 76,
+      "initial_median_error_px": 6.844674300251696,
+      "final_median_error_px": 4.4296060956432495
+    },
+    "relative_depth_scale": 1.1829243261603715,
+    "frame_depth_support": [
+      {
+        "tracks": 66,
+        "influenced_pixels": 29231
+      },
+      {
+        "tracks": 68,
+        "influenced_pixels": 29793
+      },
+      {
+        "tracks": 27,
+        "influenced_pixels": 18215
+      },
+      {
+        "tracks": 27,
+        "influenced_pixels": 15592
+      },
+      {
+        "tracks": 77,
+        "influenced_pixels": 21536
+      },
+      {
+        "tracks": 117,
+        "influenced_pixels": 25508
+      },
+      {
+        "tracks": 99,
+        "influenced_pixels": 20486
+      },
+      {
+        "tracks": 109,
+        "influenced_pixels": 26258
+      },
+      {
+        "tracks": 143,
+        "influenced_pixels": 29126
+      },
+      {
+        "tracks": 94,
+        "influenced_pixels": 21813
+      },
+      {
+        "tracks": 167,
+        "influenced_pixels": 46900
+      },
+      {
+        "tracks": 176,
+        "influenced_pixels": 45128
+      }
+    ]
+  }
+}

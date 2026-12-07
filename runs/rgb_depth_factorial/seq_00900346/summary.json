@@ -1,0 +1,81 @@
+{
+  "sequence": "00900346",
+  "fit": [
+    0,
+    6,
+    12,
+    15,
+    18,
+    24,
+    25
+  ],
+  "test": [
+    3,
+    11,
+    19
+  ],
+  "excluded_checks": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21
+  ],
+  "steps": 36,
+  "seed": 14,
+  "scale_mm": 0.9800258874893188,
+  "support": {
+    "nodes": 1374,
+    "supported": 238,
+    "accepted_observations": 527,
+    "median_reprojection_px": {
+      "prior": 1.1517480156730708,
+      "rgb": 0.8510573139841272
+    },
+    "tracks": 238,
+    "influenced_pixels": 54372
+  },
+  "centers": 16000,
+  "changed_centers": 12017,
+  "valid_rays": 220425,
+  "primary": {
+    "rays": 208256,
+    "mae_mm": {
+      "prior_ego": 4.415430367299766,
+      "rgb_ego": 4.763956753847309,
+      "prior_track": 4.68511636236473,
+      "rgb_track": 4.8775854628091215
+    },
+    "motion_gain_mm": {
+      "prior": -0.2696859950649637,
+      "rgb": -0.11362870896181221
+    },
+    "interaction_mm": 0.1560572861031515
+  },
+  "nested": {
+    "rays": 166384,
+    "mae_mm": {
+      "prior_ego": 2.538788512138486,
+      "rgb_ego": 3.1164446122280185,
+      "prior_track": 2.648221769703387,
+      "rgb_track": 3.1664440772867923,
+      "oracle_ego": 0.8416127045116283,
+      "oracle_track": 0.8288247571597708
+    },
+    "motion_gain_mm": {
+      "prior": -0.10943325756490108,
+      "rgb": -0.04999946505877384,
+      "oracle": 0.01278794735185751
+    },
+    "interaction_mm": 0.059433792506127237
+  },
+  "archived_baseline_difference_mm": {
+    "ego": 6.859205541331903e-07,
+    "track": 4.2129633470722183e-07
+  },
+  "first_mae_mm": {
+    "prior": 4.039888381958008,
+    "rgb": 4.293115139007568
+  }
+}

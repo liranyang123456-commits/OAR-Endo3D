@@ -1,0 +1,100 @@
+{
+  "first_gate": {
+    "proposed": 635,
+    "checkable": 188,
+    "accepted": 1,
+    "max_parallax_deg": 13.049359416213841,
+    "median_score": -0.0016849082412014006
+  },
+  "choices": {
+    "direct": [
+      946
+    ],
+    "trial": [
+      946
+    ],
+    "zero": [],
+    "original": [
+      946
+    ]
+  },
+  "rows": [
+    {
+      "node": 946,
+      "direct": {
+        "inside": [
+          0.0024692923647118372,
+          0.0025381957942805914,
+          null
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          6.60161117015177e-07,
+          7.223696736380516e-07,
+          0.0
+        ],
+        "inside_pixels": [
+          11,
+          11,
+          0
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          49546,
+          49358,
+          17732
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": true,
+        "inside_pass": true,
+        "edge_pass": true
+      },
+      "trial": {
+        "inside": [
+          0.0015463308128128225,
+          0.001840197626052978,
+          null
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          5.2195083077983354e-08,
+          -2.6805270388077226e-07,
+          0.0
+        ],
+        "inside_pixels": [
+          13,
+          13,
+          0
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          49547,
+          49359,
+          17738
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": true,
+        "inside_pass": true,
+        "edge_pass": true
+      }
+    }
+  ]
+}

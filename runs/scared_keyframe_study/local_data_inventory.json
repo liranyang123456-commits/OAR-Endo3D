@@ -1,0 +1,41 @@
+{
+  "search_root": "/mnt/e/World_Agent_Enoscopy/datasets",
+  "SCARED": {
+    "video_clips": 23,
+    "video_depth_calibration_pose": 23
+  },
+  "C3VD": {
+    "v4_extracted": 14,
+    "v4_with_reference_depth": 0,
+    "registered_meshes": [
+      "cecum_t1_a/cecum_t1_a/coverage_mesh.obj"
+    ]
+  },
+  "StereoMIS": {
+    "video_files": 11,
+    "trajectories": 11,
+    "calibrations": 11,
+    "measured_depth_tiffs": 0
+  },
+  "EndoNeRF": {
+    "cutting_tissues_twice": [
+      "depth",
+      "gt_masks",
+      "images",
+      "images_right",
+      "masks",
+      "poses_bounds.npy"
+    ],
+    "pulling_soft_tissues": [
+      "depth",
+      "gt_masks",
+      "images",
+      "images_right",
+      "masks",
+      "poses_bounds.npy"
+    ]
+  },
+  "EndoPhysBench_local_synthetic": {
+    "scene_folders": 303
+  }
+}

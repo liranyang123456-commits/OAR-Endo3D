@@ -1,0 +1,384 @@
+{
+  "sequence": "seq_00900346",
+  "requested_k": 20,
+  "native_k": 20,
+  "k": 20,
+  "proposed": 497,
+  "eligible": 121,
+  "centers": {
+    "control": 0,
+    "single": 20,
+    "region": 243,
+    "cross": 243
+  },
+  "crossing": {
+    "other_component": 4,
+    "guard": 21
+  },
+  "valid": 220425,
+  "common": 215684,
+  "original_fraction": 0.004135296517449838,
+  "replay": 0.0,
+  "metrics": {
+    "direct_control": {
+      "coverage": 0.9794442554156743,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.22071671825924,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.678094586185084,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.6375797440282183,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.9852692384381,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.456553128736345,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        }
+      }
+    },
+    "direct_single": {
+      "coverage": 0.9794034252013156,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.2195211657585325,
+          "gain": 0.0011955525007081849,
+          "changed": 886,
+          "improved": 709,
+          "worsened": 177
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.387154798744495,
+          "gain": 0.2909397874405906,
+          "changed": 886,
+          "improved": 709,
+          "worsened": 177
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.6254652140951844,
+          "gain": 0.012114529933034001,
+          "changed": 532,
+          "improved": 467,
+          "worsened": 65
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.97977342401213,
+          "gain": 0.0054958144259680645,
+          "changed": 342,
+          "improved": 237,
+          "worsened": 105
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.456546682118422,
+          "gain": 6.4466179229378745e-06,
+          "changed": 12,
+          "improved": 5,
+          "worsened": 7
+        }
+      }
+    },
+    "direct_region": {
+      "coverage": 0.9794079618917999,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.210398344688411,
+          "gain": 0.010318373570829799,
+          "changed": 7549,
+          "improved": 5641,
+          "worsened": 1899
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.317706594617857,
+          "gain": 0.3603879915672285,
+          "changed": 867,
+          "improved": 677,
+          "worsened": 190
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.5139241001144366,
+          "gain": 0.12365564391378173,
+          "changed": 6674,
+          "improved": 5077,
+          "worsened": 1588
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.974172301610487,
+          "gain": 0.011096936827611033,
+          "changed": 590,
+          "improved": 363,
+          "worsened": 227
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.456071046738513,
+          "gain": 0.0004820819978313022,
+          "changed": 285,
+          "improved": 201,
+          "worsened": 84
+        }
+      }
+    },
+    "direct_cross": {
+      "coverage": 0.9793580582964727,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.211198276556493,
+          "gain": 0.00951844170274779,
+          "changed": 7408,
+          "improved": 5436,
+          "worsened": 1963
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.33029293421967,
+          "gain": 0.3478016519654147,
+          "changed": 871,
+          "improved": 683,
+          "worsened": 188
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.5334166336878927,
+          "gain": 0.10416311034032559,
+          "changed": 5925,
+          "improved": 4567,
+          "worsened": 1349
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.95966394868407,
+          "gain": 0.025605289754027923,
+          "changed": 1105,
+          "improved": 643,
+          "worsened": 462
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.456130890896563,
+          "gain": 0.00042223783978146247,
+          "changed": 378,
+          "improved": 226,
+          "worsened": 152
+        }
+      }
+    },
+    "fit_control": {
+      "coverage": 0.9930361801066122,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.228143833398143,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.932744058475537,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.7454686408614997,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.83910215112205,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.464078686033944,
+          "gain": 0.0,
+          "changed": 0,
+          "improved": 0,
+          "worsened": 0
+        }
+      }
+    },
+    "fit_single": {
+      "coverage": 0.9929363729159578,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.226008150309196,
+          "gain": 0.002135683088945871,
+          "changed": 6772,
+          "improved": 3641,
+          "worsened": 3129
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.803742669236849,
+          "gain": 0.12900138923868906,
+          "changed": 671,
+          "improved": 440,
+          "worsened": 231
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.732949080676453,
+          "gain": 0.012519560185046458,
+          "changed": 3441,
+          "improved": 1905,
+          "worsened": 1534
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.813371503139674,
+          "gain": 0.025730647982377845,
+          "changed": 2356,
+          "improved": 1250,
+          "worsened": 1106
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.464188564706662,
+          "gain": -0.00010987867271714988,
+          "changed": 975,
+          "improved": 486,
+          "worsened": 489
+        }
+      }
+    },
+    "fit_region": {
+      "coverage": 0.9930543268685494,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.218680128689785,
+          "gain": 0.009463704708357801,
+          "changed": 18693,
+          "improved": 10787,
+          "worsened": 7884
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.76473777288777,
+          "gain": 0.16800628558776717,
+          "changed": 741,
+          "improved": 492,
+          "worsened": 249
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.636258506950479,
+          "gain": 0.10921013391102044,
+          "changed": 10540,
+          "improved": 6760,
+          "worsened": 3762
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.825131144613422,
+          "gain": 0.013971006508627344,
+          "changed": 2845,
+          "improved": 1444,
+          "worsened": 1400
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.46349018555634,
+          "gain": 0.0005885004776039,
+          "changed": 5308,
+          "improved": 2583,
+          "worsened": 2722
+        }
+      }
+    },
+    "fit_cross": {
+      "coverage": 0.9930407167970965,
+      "regions": {
+        "all": {
+          "n": 215684,
+          "mae": 5.219340023576425,
+          "gain": 0.008803809821717329,
+          "changed": 18356,
+          "improved": 10673,
+          "worsened": 7662
+        },
+        "original_footprint": {
+          "n": 886,
+          "mae": 10.742737619387109,
+          "gain": 0.1900064390884296,
+          "changed": 731,
+          "improved": 503,
+          "worsened": 228
+        },
+        "interior": {
+          "n": 16295,
+          "mae": 3.6428950852578166,
+          "gain": 0.10257355560368284,
+          "changed": 10252,
+          "improved": 6662,
+          "worsened": 3572
+        },
+        "boundary": {
+          "n": 10779,
+          "mae": 20.824184108415267,
+          "gain": 0.014918042706784098,
+          "changed": 2832,
+          "improved": 1382,
+          "worsened": 1450
+        },
+        "outside": {
+          "n": 188610,
+          "mae": 4.463725559228956,
+          "gain": 0.0003531268049882974,
+          "changed": 5272,
+          "improved": 2629,
+          "worsened": 2640
+        }
+      }
+    }
+  }
+}

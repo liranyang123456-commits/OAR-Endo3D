@@ -1,0 +1,39 @@
+{
+  "development": [
+    "Seq01_Colon_Med",
+    "Seq04_Intestine_Med"
+  ],
+  "heldout": [
+    "Seq07_Stomach_Med",
+    "Seq10_Pancreas_Med"
+  ],
+  "rows": [
+    {
+      "sequence": "Seq01_Colon_Med",
+      "start": 0,
+      "mono_scale": 1.75034761428833,
+      "shaft_mm": 7.329417944622949
+    },
+    {
+      "sequence": "Seq01_Colon_Med",
+      "start": 24,
+      "mono_scale": 1.604061245918274,
+      "shaft_mm": 7.383078294145234
+    },
+    {
+      "sequence": "Seq04_Intestine_Med",
+      "start": 0,
+      "mono_scale": 1.5666601657867432,
+      "shaft_mm": 7.036154928733288
+    },
+    {
+      "sequence": "Seq04_Intestine_Med",
+      "start": 24,
+      "mono_scale": 1.7621270418167114,
+      "shaft_mm": null
+    }
+  ],
+  "mono_scale": 1.677204430103302,
+  "diameter_mm": 7.329417944622949,
+  "protocol_sha256": "436f9c8a3412025d3ad574833af0e6cf4541bd6ae17ece497f55b7a539666810"
+}

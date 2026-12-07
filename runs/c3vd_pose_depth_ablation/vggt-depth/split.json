@@ -1,0 +1,96 @@
+{
+  "sequence": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_t1_a/cecum_t1_a",
+  "train_ids": [
+    0,
+    17,
+    52,
+    69,
+    103,
+    120,
+    155,
+    172,
+    206,
+    223,
+    258,
+    275
+  ],
+  "test_ids": [
+    34,
+    86,
+    138,
+    189,
+    241
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-depth",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "fixed_camera_fit": {
+      "observations": 7929,
+      "nfev": 85,
+      "initial_median_error_px": 12.795390610945395,
+      "final_median_error_px": 7.849916613827321
+    },
+    "relative_depth_scale": 0.33028573053391264,
+    "frame_depth_support": [
+      {
+        "tracks": 1,
+        "influenced_pixels": 0
+      },
+      {
+        "tracks": 1,
+        "influenced_pixels": 0
+      },
+      {
+        "tracks": 13,
+        "influenced_pixels": 2662
+      },
+      {
+        "tracks": 26,
+        "influenced_pixels": 12310
+      },
+      {
+        "tracks": 69,
+        "influenced_pixels": 24080
+      },
+      {
+        "tracks": 85,
+        "influenced_pixels": 28179
+      },
+      {
+        "tracks": 19,
+        "influenced_pixels": 10241
+      },
+      {
+        "tracks": 13,
+        "influenced_pixels": 7814
+      },
+      {
+        "tracks": 43,
+        "influenced_pixels": 15377
+      },
+      {
+        "tracks": 39,
+        "influenced_pixels": 14190
+      },
+      {
+        "tracks": 144,
+        "influenced_pixels": 50710
+      },
+      {
+        "tracks": 146,
+        "influenced_pixels": 50921
+      }
+    ]
+  }
+}

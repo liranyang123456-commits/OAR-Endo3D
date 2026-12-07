@@ -1,0 +1,22 @@
+{
+  "t0": {
+    "proposed": 1310,
+    "checkable": 3,
+    "accepted": 0
+  },
+  "t1": {
+    "proposed": 1310,
+    "checkable": 3,
+    "accepted": 0
+  },
+  "t2": {
+    "proposed": 1310,
+    "checkable": 3,
+    "accepted": 0
+  },
+  "t3": {
+    "proposed": 1310,
+    "checkable": 3,
+    "accepted": 2
+  }
+}

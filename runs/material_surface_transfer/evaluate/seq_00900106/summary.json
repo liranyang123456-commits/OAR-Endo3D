@@ -1,0 +1,105 @@
+{
+  "sequence": "00900106",
+  "fit": [
+    0,
+    6,
+    12,
+    15,
+    18,
+    24,
+    25
+  ],
+  "check": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21
+  ],
+  "test": [
+    3,
+    11,
+    19
+  ],
+  "scale": 1.098441481590271,
+  "counts": {
+    "triangulated": 1290,
+    "stable": 964,
+    "supported": 279
+  },
+  "pooled_counts": {
+    "triangulated": 1377,
+    "stable": 1123,
+    "supported": 341
+  },
+  "audit": {
+    "helpful": {
+      "proposed": 6568,
+      "accepted": 1740
+    },
+    "harmful": {
+      "proposed": 15621,
+      "accepted": 1022
+    },
+    "neutral": {
+      "proposed": 2962,
+      "accepted": 0
+    }
+  },
+  "surface": {
+    "valid": 245760,
+    "shared": 244835,
+    "coverage": 0.9962361653645834,
+    "mae": {
+      "prior_track": 15.929156967933707,
+      "prior_ego": 15.86542643459553,
+      "prior_zero": 15.885902402432473,
+      "rigid_track": 19.192845242166666,
+      "bounded_track": 16.34823948026232,
+      "checked_track": 15.898012708035688,
+      "checked_ego": 15.833230413029105,
+      "checked_zero": 15.858040152379584,
+      "pooled_track": 16.370056971264606,
+      "endo3r_track": 42.22459153561307
+    },
+    "correct2_coverage": {
+      "prior_track": 0.05834147135416667,
+      "prior_ego": 0.06224365234375,
+      "prior_zero": 0.05819498697916667,
+      "rigid_track": 0.140478515625,
+      "bounded_track": 0.0514404296875,
+      "checked_track": 0.058797200520833336,
+      "checked_ego": 0.06219889322916667,
+      "checked_zero": 0.05847574869791667,
+      "pooled_track": 0.05215657552083333,
+      "endo3r_track": 0.013818359375
+    },
+    "individual_coverage": {
+      "prior_track": 1.0,
+      "prior_ego": 0.999951171875,
+      "prior_zero": 0.9999959309895833,
+      "rigid_track": 0.9998697916666667,
+      "bounded_track": 1.0,
+      "checked_track": 1.0,
+      "checked_ego": 0.9999593098958334,
+      "checked_zero": 0.9999959309895833,
+      "pooled_track": 1.0,
+      "endo3r_track": 0.99639892578125
+    }
+  },
+  "epe": {
+    "track": 0.5462578455671881,
+    "ego": 1.18015305250664,
+    "zero": 0.48963708295994396
+  },
+  "steps": 36,
+  "first_mm": {
+    "prior": 15.831132888793945,
+    "rigid": 19.310720443725586,
+    "bounded": 16.251707077026367,
+    "checked": 15.776229858398438,
+    "pooled": 16.226917266845703,
+    "endo3r": 43.19428634643555
+  }
+}

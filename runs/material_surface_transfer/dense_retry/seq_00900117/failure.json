@@ -1,0 +1,20 @@
+{
+  "sequence": "00900117",
+  "reason": "Empty shared support in a test frame",
+  "grid": 3,
+  "tests": [
+    3,
+    11,
+    19
+  ],
+  "labeled_rays": [
+    6168,
+    31,
+    601
+  ],
+  "shared_rays": [
+    4070,
+    31,
+    0
+  ]
+}

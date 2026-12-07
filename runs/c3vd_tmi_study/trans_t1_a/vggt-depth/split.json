@@ -1,0 +1,96 @@
+{
+  "sequence": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/c3vd_study/trans_t1_a",
+  "train_ids": [
+    0,
+    4,
+    11,
+    15,
+    22,
+    26,
+    34,
+    38,
+    45,
+    49,
+    56,
+    60
+  ],
+  "test_ids": [
+    8,
+    19,
+    30,
+    41,
+    52
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-depth",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "fixed_camera_fit": {
+      "observations": 12164,
+      "nfev": 29,
+      "initial_median_error_px": 3.2975114898509434,
+      "final_median_error_px": 2.614338734194844
+    },
+    "relative_depth_scale": 1.1305379232943842,
+    "frame_depth_support": [
+      {
+        "tracks": 11,
+        "influenced_pixels": 6119
+      },
+      {
+        "tracks": 60,
+        "influenced_pixels": 20156
+      },
+      {
+        "tracks": 167,
+        "influenced_pixels": 35907
+      },
+      {
+        "tracks": 204,
+        "influenced_pixels": 39685
+      },
+      {
+        "tracks": 226,
+        "influenced_pixels": 45394
+      },
+      {
+        "tracks": 433,
+        "influenced_pixels": 50596
+      },
+      {
+        "tracks": 268,
+        "influenced_pixels": 28984
+      },
+      {
+        "tracks": 616,
+        "influenced_pixels": 51035
+      },
+      {
+        "tracks": 828,
+        "influenced_pixels": 52126
+      },
+      {
+        "tracks": 750,
+        "influenced_pixels": 49208
+      },
+      {
+        "tracks": 537,
+        "influenced_pixels": 48702
+      },
+      {
+        "tracks": 484,
+        "influenced_pixels": 45037
+      }
+    ]
+  }
+}

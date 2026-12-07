@@ -1,0 +1,252 @@
+{
+  "first_gate": {
+    "proposed": 609,
+    "checkable": 191,
+    "accepted": 3,
+    "max_parallax_deg": 1.4584434806474207,
+    "median_score": 0.0015436306558225116
+  },
+  "choices": {
+    "direct": [],
+    "trial": [],
+    "zero": [],
+    "original": [
+      376,
+      677,
+      688
+    ]
+  },
+  "rows": [
+    {
+      "node": 376,
+      "direct": {
+        "inside": [
+          null,
+          null,
+          null
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_pixels": [
+          0,
+          0,
+          0
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          8632,
+          22649,
+          22523
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": false,
+        "inside_pass": false,
+        "edge_pass": true
+      },
+      "trial": {
+        "inside": [
+          null,
+          null,
+          null
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_pixels": [
+          0,
+          0,
+          0
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          8509,
+          22718,
+          22610
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": false,
+        "inside_pass": false,
+        "edge_pass": true
+      }
+    },
+    {
+      "node": 677,
+      "direct": {
+        "inside": [
+          null,
+          null,
+          null
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_pixels": [
+          0,
+          0,
+          0
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          8632,
+          22649,
+          22523
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": false,
+        "inside_pass": false,
+        "edge_pass": true
+      },
+      "trial": {
+        "inside": [
+          null,
+          null,
+          null
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_pixels": [
+          0,
+          0,
+          0
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          8509,
+          22718,
+          22610
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": false,
+        "inside_pass": false,
+        "edge_pass": true
+      }
+    },
+    {
+      "node": 688,
+      "direct": {
+        "inside": [
+          null,
+          0.006679354368938337,
+          -0.006312392800575054
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          0.0,
+          6.630517361402472e-06,
+          -6.443863577768473e-06
+        ],
+        "inside_pixels": [
+          0,
+          26,
+          26
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          8632,
+          22649,
+          22523
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": false,
+        "inside_pass": false,
+        "edge_pass": true
+      },
+      "trial": {
+        "inside": [
+          null,
+          0.0031273252661373715,
+          -0.00310680687665948
+        ],
+        "edge": [
+          null,
+          null,
+          null
+        ],
+        "whole": [
+          0.0,
+          4.979843552002817e-06,
+          -4.829583733917535e-06
+        ],
+        "inside_pixels": [
+          0,
+          33,
+          33
+        ],
+        "edge_pixels": [
+          0,
+          0,
+          0
+        ],
+        "whole_pixels": [
+          8509,
+          22718,
+          22610
+        ],
+        "edge_present": false,
+        "lost": 0,
+        "accepted": false,
+        "inside_pass": false,
+        "edge_pass": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "sequence": "seq_00900346",
+  "fit": [
+    0,
+    6,
+    9,
+    12,
+    15,
+    18,
+    24,
+    25
+  ],
+  "verification": [
+    5,
+    13,
+    21
+  ],
+  "test": [
+    3,
+    11,
+    19
+  ],
+  "reference": "/mnt/d/ego_motiion_Camera/sim_data_abs/test/seq_00900346",
+  "checkpoint": "/mnt/d/ego_motiion_Camera/results/egolite/r_v2/best.pth",
+  "protocol": {
+    "steps_per_stage": 36,
+    "rounds": 2,
+    "matcher": "dlnr"
+  },
+  "nodes": 1374,
+  "anchor_nodes": 505,
+  "records": {
+    "rigid": {
+      "loss": 0.09086802995039357
+    },
+    "deformation": {
+      "loss": 0.0924060061160061
+    },
+    "unchecked": {
+      "loss": 0.07219971944060591,
+      "target_surfels": 266
+    },
+    "verified_1": {
+      "proposed": 269,
+      "checkable": 42,
+      "accepted": 1,
+      "max_parallax_deg": 6.696455061024491,
+      "median_score": -0.0007302913536069369,
+      "target_surfels": 1,
+      "loss": 0.07068829352243079
+    },
+    "verified_2": {
+      "proposed": 264,
+      "checkable": 43,
+      "accepted": 2,
+      "max_parallax_deg": 6.863478895953626,
+      "median_score": 0.001431944649869753,
+      "target_surfels": 2,
+      "loss": 0.059627184023459755
+    }
+  },
+  "view_time_rgb_change": [
+    0.06342621892690659,
+    0.04690546542406082
+  ],
+  "evaluation_scale_mm_per_unit": 0.9800258874893188,
+  "shared_rays": 215917,
+  "shared_coverage": 0.9795485992968129,
+  "metrics": {
+    "rigid": {
+      "common": {
+        "coverage": 1.0,
+        "pixels": 215917,
+        "mae_mm": 4.471611976623535,
+        "rmse_mm": 8.136504173278809,
+        "absrel": 0.10763835906982422
+      },
+      "own": {
+        "coverage": 0.9878416695020982,
+        "pixels": 217745,
+        "mae_mm": 4.46335506439209,
+        "rmse_mm": 8.124344825744629,
+        "absrel": 0.10789691656827927
+      },
+      "camera": {
+        "translation_rmse_mm": 1.4268439145849319,
+        "rotation_median_deg": 0.31297649862057636
+      }
+    },
+    "deformation": {
+      "common": {
+        "coverage": 1.0,
+        "pixels": 215917,
+        "mae_mm": 4.475398063659668,
+        "rmse_mm": 8.343586921691895,
+        "absrel": 0.10985767841339111
+      },
+      "own": {
+        "coverage": 0.989610978790972,
+        "pixels": 218135,
+        "mae_mm": 4.470870494842529,
+        "rmse_mm": 8.325023651123047,
+        "absrel": 0.11078674346208572
+      },
+      "camera": {
+        "translation_rmse_mm": 1.337900204268467,
+        "rotation_median_deg": 0.4523810933590072
+      }
+    },
+    "unchecked": {
+      "common": {
+        "coverage": 1.0,
+        "pixels": 215917,
+        "mae_mm": 4.5014848709106445,
+        "rmse_mm": 8.420649528503418,
+        "absrel": 0.11022230237722397
+      },
+      "own": {
+        "coverage": 0.995349892253601,
+        "pixels": 219400,
+        "mae_mm": 4.498680114746094,
+        "rmse_mm": 8.406959533691406,
+        "absrel": 0.1114734411239624
+      },
+      "camera": {
+        "translation_rmse_mm": 1.3297733707270223,
+        "rotation_median_deg": 0.48154928868553787
+      }
+    },
+    "verified_1": {
+      "common": {
+        "coverage": 1.0,
+        "pixels": 215917,
+        "mae_mm": 4.498346328735352,
+        "rmse_mm": 8.41696834564209,
+        "absrel": 0.11002926528453827
+      },
+      "own": {
+        "coverage": 0.9953135987297267,
+        "pixels": 219392,
+        "mae_mm": 4.495725154876709,
+        "rmse_mm": 8.403310775756836,
+        "absrel": 0.11128171533346176
+      },
+      "camera": {
+        "translation_rmse_mm": 1.3297733707270223,
+        "rotation_median_deg": 0.48154928868553787
+      }
+    },
+    "verified_2": {
+      "common": {
+        "coverage": 1.0,
+        "pixels": 215917,
+        "mae_mm": 4.53079891204834,
+        "rmse_mm": 8.462162971496582,
+        "absrel": 0.11084362864494324
+      },
+      "own": {
+        "coverage": 0.9955132131110355,
+        "pixels": 219436,
+        "mae_mm": 4.536882400512695,
+        "rmse_mm": 8.463200569152832,
+        "absrel": 0.1123107299208641
+      },
+      "camera": {
+        "translation_rmse_mm": 1.3847375098296737,
+        "rotation_median_deg": 0.5067728720265325
+      }
+    }
+  },
+  "scene_flow": {
+    "rigid": {
+      "samples": 3688,
+      "median_epe_mm": 0.09551818296313286
+    },
+    "deformation": {
+      "samples": 3688,
+      "median_epe_mm": 0.43271006643772125
+    },
+    "unchecked": {
+      "samples": 3688,
+      "median_epe_mm": 0.6091762781143188
+    },
+    "verified_1": {
+      "samples": 3688,
+      "median_epe_mm": 0.6099132299423218
+    },
+    "verified_2": {
+      "samples": 3688,
+      "median_epe_mm": 0.773573637008667
+    }
+  }
+}

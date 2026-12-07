@@ -1,0 +1,198 @@
+{
+  "sequence": "/mnt/e/World_Agent_Enoscopy/datasets/C3VD/cecum_t1_a/cecum_t1_a",
+  "train_ids": [
+    0,
+    17,
+    52,
+    69,
+    103,
+    120,
+    155,
+    172,
+    206,
+    223,
+    258,
+    275
+  ],
+  "test_ids": [
+    34,
+    86,
+    138,
+    189,
+    241
+  ],
+  "image_size": [
+    280,
+    224
+  ],
+  "focal_ratio": 0.72,
+  "calibration": "/mnt/c/Users/lry/Documents/ChatGPT/Image_Sequences2_Rendering Scene/.local/data/cfhq190l_omnidirectional_params/cfhq190l_omnidirectional_values.txt",
+  "steps": 450,
+  "max_points": 38000,
+  "coordinate_units": "relative reconstruction units",
+  "renderer_intrinsics": "rectified device calibration",
+  "initializer": "vggt-ba",
+  "initial_state": "initial.npz",
+  "initialization_diagnostics": {
+    "tracks": 1600,
+    "rgb_pnp_edges": 11,
+    "selected_ba_seed": "rgb-pnp",
+    "bundle_adjustment": {
+      "vggt": {
+        "initial_median_error_px": 12.795391092962246,
+        "final_median_error_px": 0.6007775987792062,
+        "clipped_mean_error_px": 0.8867091772630152,
+        "observations": 7929,
+        "nfev": 85
+      },
+      "rgb-pnp": {
+        "initial_median_error_px": 0.8137901930667111,
+        "final_median_error_px": 0.23997540628143893,
+        "clipped_mean_error_px": 0.3223774481598385,
+        "observations": 7929,
+        "nfev": 58
+      }
+    },
+    "relative_depth_scale": 0.7552666017149567,
+    "frame_depth_support": [
+      {
+        "tracks": 114,
+        "influenced_pixels": 52482
+      },
+      {
+        "tracks": 191,
+        "influenced_pixels": 58237
+      },
+      {
+        "tracks": 325,
+        "influenced_pixels": 60601
+      },
+      {
+        "tracks": 465,
+        "influenced_pixels": 61765
+      },
+      {
+        "tracks": 546,
+        "influenced_pixels": 60866
+      },
+      {
+        "tracks": 648,
+        "influenced_pixels": 60822
+      },
+      {
+        "tracks": 685,
+        "influenced_pixels": 60839
+      },
+      {
+        "tracks": 803,
+        "influenced_pixels": 61535
+      },
+      {
+        "tracks": 882,
+        "influenced_pixels": 62052
+      },
+      {
+        "tracks": 1000,
+        "influenced_pixels": 62486
+      },
+      {
+        "tracks": 892,
+        "influenced_pixels": 60799
+      },
+      {
+        "tracks": 880,
+        "influenced_pixels": 60870
+      }
+    ]
+  },
+  "alignment_scale_mm_per_unit": 68.73184585571289,
+  "alignment_training_ate_mm": 1.4718738929581894,
+  "alignment_uses_training_labels_only": true,
+  "alignment_protocol": "train-depth",
+  "alignment_camera_only_scale_mm_per_unit": 67.21221778328336,
+  "initial_geometry_diagnostics": {
+    "train_rotation_mean_deg": 0.9877872773415448,
+    "train_rotation_median_deg": 0.9841172670594476,
+    "train_depth_after_scaling": {
+      "coverage": 0.9994546564869211,
+      "pixels": 749577,
+      "mae_mm": 5.401446342468262,
+      "rmse_mm": 6.820140361785889,
+      "absrel": 0.12667536735534668
+    }
+  },
+  "heldout_reference_mesh_check": {
+    "coverage": 1.0,
+    "pixels": 313600,
+    "mae_mm": 0.1384228616952896,
+    "rmse_mm": 0.5079001188278198,
+    "absrel": 0.0028384742327034473
+  },
+  "candidate_audit": null,
+  "refinement": {
+    "voxel_ratio": 0.009
+  },
+  "methods": {
+    "baseline": {
+      "heldout_depth": {
+        "coverage": 0.9568845663265306,
+        "pixels": 300079,
+        "mae_mm": 4.4453606605529785,
+        "rmse_mm": 5.327136039733887,
+        "absrel": 0.09179069101810455
+      },
+      "reference_mesh": {
+        "accuracy_mean_mm": 2.7651922702789307,
+        "completeness_mean_mm": 3.209326982498169,
+        "precision_at_2mm": 0.45005996230940554,
+        "recall_at_2mm": 0.4150463856882415,
+        "predicted_samples_in_scope": 52533,
+        "reference_samples_in_scope": 222698
+      },
+      "per_frame": {
+        "34": {
+          "coverage": 0.9262117346938775,
+          "pixels": 58092,
+          "mae_mm": 5.68655252456665,
+          "rmse_mm": 6.651366233825684,
+          "absrel": 0.13828739523887634
+        },
+        "86": {
+          "coverage": 0.9575733418367347,
+          "pixels": 60059,
+          "mae_mm": 4.015569686889648,
+          "rmse_mm": 4.847622394561768,
+          "absrel": 0.0776386708021164
+        },
+        "138": {
+          "coverage": 0.9556281887755103,
+          "pixels": 59937,
+          "mae_mm": 3.923224449157715,
+          "rmse_mm": 4.792165279388428,
+          "absrel": 0.07254773378372192
+        },
+        "189": {
+          "coverage": 0.9677455357142857,
+          "pixels": 60697,
+          "mae_mm": 4.209039211273193,
+          "rmse_mm": 5.036297798156738,
+          "absrel": 0.08319391310214996
+        },
+        "241": {
+          "coverage": 0.9772640306122449,
+          "pixels": 61294,
+          "mae_mm": 4.434735298156738,
+          "rmse_mm": 5.138460159301758,
+          "absrel": 0.08891984075307846
+        }
+      },
+      "common_coverage_depth": {
+        "coverage": 1.0,
+        "pixels": 300079,
+        "mae_mm": 4.4453606605529785,
+        "rmse_mm": 5.327136039733887,
+        "absrel": 0.09179069101810455
+      }
+    }
+  }
+}
