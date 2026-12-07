@@ -1,0 +1,23 @@
+--- a/endosim/dataset/generator.py
++++ b/endosim/dataset/generator.py
+@@ -75,7 +75,7 @@
+                       split: str = "train",
+                       texture_size: int = 1024,
+                       meta_split: str | None = None,
+-                      use_gpu: bool = False) -> SequenceData:
++                      use_gpu: bool = False, *, tissue_replay=None) -> SequenceData:
+     """生成一条完整序列（确定性: 同 seed 同结果）。
+ 
+     split: 纹理池划分（防泄漏; train/val 共用 train 纹理池）。
+@@ -270,6 +270,11 @@
+         return disp_cache[i]
+ 
+     # ---------------- GPU 渲染资源（可选, nvdiffrast） ----------------
++    if tissue_replay is not None:
++        tissue_replay(cam, poses_wc, base_verts, base_faces, tissue_disp)
++        # Geometry replay completes before any sensor images are rendered.
++        return SequenceData(seq_id, n_frames, cam, poses_wc)
++
+     want_normals = bool(cfg.output.save_normals)
+     stereo_b = float(cfg.output.stereo_baseline_mm or 0.0)
+     T_lr = np.eye(4)

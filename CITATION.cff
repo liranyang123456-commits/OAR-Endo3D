@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use OAR-Endo3D in your research, please cite our paper."
+title: "Ego-Motion-Guided 2D-3D Surface Reconstruction Under Geometric Observability for Monocular Endoscopy"
+authors:
+  - family-names: Li
+    given-names: Ranyang
+    email: lry@haut.edu.cn
+  - family-names: Wei
+    given-names: Nan
+  - family-names: Lin
+    given-names: Zhipeng
+  - family-names: Guo
+    given-names: Xiaodong
+  - family-names: Liu
+    given-names: Wufeng
+  - family-names: Fan
+    given-names: Chao
+  - family-names: Pan
+    given-names: Junjun
+    email: pan_junjun@buaa.edu.cn
+url: "https://github.com/liranyang123456-commits/OAR-Endo3D"
+repository-code: "https://github.com/liranyang123456-commits/OAR-Endo3D"
+license: MIT

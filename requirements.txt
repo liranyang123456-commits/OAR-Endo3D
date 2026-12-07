@@ -1,0 +1,11 @@
+numpy>=1.26,<2.3
+scipy>=1.11
+scikit-image>=0.23
+opencv-python-headless>=4.9
+open3d==0.20.0
+gsplat==1.5.3
+ninja
+huggingface-hub>=0.23
+safetensors
+einops
+opt_einsum
