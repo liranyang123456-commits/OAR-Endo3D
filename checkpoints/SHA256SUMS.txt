@@ -1,0 +1,3 @@
+b48f8d9c9c0c7c826b6eb6d5c37261fa0f008fb9a7533efbb1cf2ec3b464ee55  static_anchor_resnet18_best.pth  (79.75 MB)
+01064c6dba73b0fc9fc8edf772248560a00a3acfd62ac6677e9eeebad9680e27  raft_small_C_T_V2-01064c6d.pth  (3.82 MB)
+57e46b8fed66b685f732b730ebffd71998dcabea49f8443ca77e015419f6ae18  DLNR_Middlebury.pth  (219.17 MB, attached in GitHub Release v1.0.0)

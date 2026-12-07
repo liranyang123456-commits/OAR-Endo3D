@@ -1,0 +1,381 @@
+{
+  "seq_id": "seq_00900187",
+  "seed": 900187,
+  "split": "test",
+  "n_frames": 59,
+  "motion_type": "insertion",
+  "motion_stats": {
+    "step_mm_mean": 0.888328137575562,
+    "step_mm_max": 1.4110659174003994,
+    "rot_deg_mean": 0.5864166572217103,
+    "rot_deg_max": 3.0722068572783434,
+    "path_length_mm": 51.523031979382594
+  },
+  "scene_kind": "organ",
+  "organ": "cecum_mold",
+  "tunnel": {
+    "kind": "organ_mesh",
+    "length": 71.11115231048593,
+    "radius_base": 27.807834512957616,
+    "n_faces": 40000,
+    "path_points": 200,
+    "path_source": "slice_centroid"
+  },
+  "deformation": {
+    "kind": "respiration",
+    "amp_mm": 3.5244087183461037,
+    "hz": 0.3056535763790705,
+    "static_frac": 0.2694195773484528,
+    "amp_scale_mm": 0.5018542644953011,
+    "base": {
+      "kind": "mesh_harmonic",
+      "strength": 1.060296576772714,
+      "fps": 10.0,
+      "n_modes": 6,
+      "t_freqs": [
+        0.8465758158041969,
+        1.3313107340609283,
+        1.281761373673815,
+        1.3151661961228605,
+        0.5128269853434457,
+        1.05273784649251
+      ]
+    }
+  },
+  "texture_source": "procedural",
+  "camera": {
+    "fx": 505.33034352633723,
+    "fy": 534.3348561268239,
+    "cx": 298.22119807166354,
+    "cy": 260.40012192098897,
+    "width": 640,
+    "height": 512,
+    "K": [
+      [
+        505.33034352633723,
+        0.0,
+        298.22119807166354
+      ],
+      [
+        0.0,
+        534.3348561268239,
+        260.40012192098897
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fov_hfov_deg": 64.6880000009244,
+    "fov_vfov_deg": 51.198191726329895
+  },
+  "fps": 10.0,
+  "n_objects": 0,
+  "has_marker": false,
+  "reference_fraction": [
+    0.004632568359375,
+    0.020703125,
+    0.321551513671875,
+    0.8901336669921875,
+    0.8076080322265625,
+    0.8037933349609375,
+    0.9255889892578125,
+    1.0,
+    0.9515411376953125,
+    0.932037353515625,
+    0.4035186767578125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.6324005126953125,
+    0.9045013427734375,
+    0.8774261474609375,
+    0.945599365234375,
+    0.9809722900390625,
+    0.9325714111328125,
+    0.887384033203125,
+    0.8905792236328125,
+    0.626873779296875,
+    0.337628173828125,
+    0.3052734375,
+    0.2284942626953125,
+    0.2005218505859375,
+    0.16842041015625,
+    0.0628692626953125,
+    0.1181854248046875,
+    0.1669769287109375,
+    0.3554595947265625,
+    0.683795166015625,
+    0.938275146484375,
+    0.9856781005859375,
+    0.9996673583984375,
+    1.0,
+    1.0,
+    1.0,
+    0.1439971923828125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0126434326171875,
+    0.9901214599609375,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.8923614501953125,
+    0.73291015625,
+    null
+  ],
+  "abs_reference_fraction": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    null
+  ],
+  "appearance": {
+    "color_transfer": false,
+    "color_transfer_strength": 0.0,
+    "vignette": 0.0,
+    "barrel_k1": 0.0
+  },
+  "motion_eps_mm": 0.2,
+  "gen_time_sec": 29.33,
+  "config": {
+    "camera": {
+      "width": 640,
+      "height": 512,
+      "intrinsics": "scared",
+      "fov_deg": 90.0,
+      "jitter": 0.02
+    },
+    "tissue": {
+      "kind": "mixed",
+      "organ_prob": 0.4,
+      "organ_decimate": 40000,
+      "organ_tex_scale_mm": [
+        35.0,
+        90.0
+      ],
+      "length_mm": [
+        350.0,
+        650.0
+      ],
+      "radius_base_mm": [
+        28.0,
+        48.0
+      ],
+      "fold_amplitude": [
+        0.1,
+        0.28
+      ],
+      "fold_count": [
+        4,
+        9
+      ],
+      "n_rings": 140,
+      "n_sector": 56,
+      "cap_end": true
+    },
+    "trajectory": {
+      "motion_types": [
+        "hover",
+        "hover",
+        "hover",
+        "insertion",
+        "orbital",
+        "free"
+      ],
+      "n_frames": [
+        50,
+        90
+      ],
+      "step_mm": [
+        0.8,
+        4.0
+      ],
+      "rot_deg": [
+        0.5,
+        3.0
+      ],
+      "tremor_prob": 0.35,
+      "tremor_mm": [
+        0.03,
+        0.2
+      ],
+      "tremor_deg": [
+        0.03,
+        0.2
+      ],
+      "keyframe_hop_mm": [
+        25.0,
+        160.0
+      ],
+      "warmup_frames": [
+        0,
+        0
+      ]
+    },
+    "objects": {
+      "n_objects_range": [
+        0,
+        2
+      ],
+      "use_bop_prob": 0.5,
+      "bop_scale": [
+        0.15,
+        0.55
+      ],
+      "motion_models": [
+        "insertion",
+        "manipulation",
+        "free",
+        "static"
+      ],
+      "marker_prob": 0.1
+    },
+    "deformation": {
+      "prob": 0.85,
+      "strength": [
+        0.15,
+        1.2
+      ],
+      "respiration_prob": 0.8,
+      "resp_amp_mm": [
+        2.0,
+        10.0
+      ],
+      "resp_hz": [
+        0.2,
+        0.4
+      ],
+      "resp_static_frac": [
+        0.0,
+        0.7
+      ]
+    },
+    "appearance": {
+      "texture_source": "real",
+      "real_texture_prob": 0.85,
+      "hsv_jitter": 0.06,
+      "tissue_material_jitter": 0.3,
+      "color_transfer_prob": 0.45,
+      "color_transfer_strength": [
+        0.25,
+        0.7
+      ],
+      "vignette_prob": 0.8,
+      "vignette_strength": [
+        0.15,
+        0.45
+      ],
+      "barrel_prob": 0.0,
+      "barrel_k1": [
+        -0.12,
+        -0.02
+      ]
+    },
+    "sensor": {
+      "shot_noise": [
+        0.2,
+        0.8
+      ],
+      "read_noise": [
+        0.002,
+        0.006
+      ],
+      "blur_px": [
+        0.0,
+        1.5
+      ],
+      "exposure_jitter": [
+        0.05,
+        0.2
+      ],
+      "wb_jitter": 0.04,
+      "haze_prob": 0.15,
+      "haze_strength": [
+        0.05,
+        0.25
+      ]
+    },
+    "output": {
+      "save_color": true,
+      "save_depth": true,
+      "save_mask": true,
+      "save_object_poses": true,
+      "save_motion_gt": true,
+      "save_flow": true,
+      "save_motion_mask": true,
+      "save_abs_motion": true,
+      "save_normals": false,
+      "stereo_baseline_mm": 0.0,
+      "depth_format": "png16"
+    },
+    "fps": 10.0,
+    "near_mm": 2.0,
+    "motion_eps_mm": 0.2
+  }
+}
