@@ -1,4 +1,4 @@
-"""Final main-text figures: overview (Fig. 1), rigid controls (Fig. 2), observability attribution (Fig. 3),
+﻿"""Final main-text figures: overview (Fig. 1), rigid controls (Fig. 2), observability attribution (Fig. 3),
 budget sweep vs. Endo-4DGS (Fig. 4), DRENDS ROIs & planar metric sizing cure (Fig. 5),
 and frozen OAR validation (Fig. 6). All figures are vector PDF/SVG with editable text."""
 import json
@@ -262,7 +262,7 @@ def overview():
     bg.add_patch(FancyBboxPatch((1.56, 1.99), 1.48, 0.81, boxstyle="round,pad=0,rounding_size=0.04",
                                 fc="white", ec=BLUE, lw=0.75, zorder=2))
     bg.text(2.30, 2.70, "Paired Warp Encoder", fontsize=6.05, color=BLUE, fontweight="bold", ha="center", zorder=5)
-    pyr = [(1.64, 0.36, "#DCE8F2", "1/8"), (1.92, 0.26, "#8EB4D0", "1/32"), (2.22, 0.36, "#2B5B84", "Warp")]
+    pyr = [(1.64, 0.36, "#DCE8F2", "1/8"), (1.92, 0.26, "#8EB4D0", "1/16+"), (2.22, 0.36, "#2B5B84", "Warp")]
     for px_, ph_, pfc_, plbl_ in pyr:
         bg.add_patch(Rectangle((px_, 2.43 - ph_ / 2), 0.24, ph_, fc=pfc_, ec=BLUE, lw=0.55, zorder=4))
         bg.text(px_ + 0.12, 2.43, plbl_, fontsize=5.3, color=INK if px_ < 2.1 else "white",
@@ -283,7 +283,7 @@ def overview():
     bg.text(3.60, 2.15, r"$Z_k$", fontsize=5.85, color=INK, fontweight="bold", ha="center", zorder=5)
     bg.text(4.20, 2.15, r"$w_s(u)$", fontsize=5.85, color=TEAL, fontweight="bold", ha="center", zorder=5)
     bg.text(4.69, 2.15, r"$(R_k,t_k)$", fontsize=5.65, color=BLUE, fontweight="bold", ha="center", zorder=5)
-    bg.text(4.09, 2.025, r"$w_s = (\sigma(\ell_0){+}0.05\sigma(\ell_1))e^{-\log\sigma_v^2}$", fontsize=5.35, color=INK, ha="center", zorder=5)
+    bg.text(4.09, 2.025, r"$w_s = (p_0{+}\alpha_d p_1)e^{-\log\sigma_v^2}$", fontsize=5.35, color=INK, ha="center", zorder=5)
     arrow(bg, (4.94, 2.52), (5.12, 2.52), color=TEAL, lw=1.05)
 
     # A4. 3D Surfel Cloud + True 3D Perspective Surface Mesh + Core Fit Equation
@@ -307,7 +307,7 @@ def overview():
                        azim_deg=-26.0, elev_deg=23.0, tint=(0.10, 0.47, 0.50), wire_stride=5, z_ord=4)
     bg.text(5.60, 2.15, r"Surfel $X{+}d_t(X)$", fontsize=5.5, color=INK, ha="center", zorder=5)
     bg.text(6.53, 2.15, "3D Surface Mesh", fontsize=5.5, color=TEAL, fontweight="bold", ha="center", zorder=5)
-    bg.text(6.09, 2.025, r"$\mathcal{L}_{\mathrm{fit}}=\|\hat{I}_t-I_t\|_1+\lambda_z\|\hat{Z}_t-Z_t\|_1$", fontsize=5.45, color=BLUE, fontweight="bold", ha="center", zorder=5)
+    bg.text(6.09, 2.025, r"$\mathcal{L}_{\mathrm{fit}}=\mathcal{L}_{\mathrm{rgb}}(\hat{I}_t,I_t)+\lambda_z\mathcal{L}_z(\hat{Z}_t,Z_t)$", fontsize=5.4, color=BLUE, fontweight="bold", ha="center", zorder=5)
 
     # ==================== TIER B: Online OAR Pipeline (b1 -> b2) + Standalone Offline Audit (b3) ====================
     cols_spec = [
@@ -354,7 +354,7 @@ def overview():
 
     bg.text(1.66, 0.99, "18/36-DoF Switch", fontsize=5.8, color=TEAL, fontweight="bold", ha="center", zorder=5)
     bg.text(1.66, 0.82, r"$e_{\mathrm{best}} < 0.82\,e_{\mathrm{rot}}$", fontsize=5.55, color=INK, ha="center", zorder=5)
-    bg.text(1.66, 0.63, r"Trans.: $\min_z\sum_k\rho_{\mathrm{H}}(r_k)$", fontsize=5.4, color=INK, ha="center", zorder=5)
+    bg.text(1.66, 0.63, r"Trans.: $\min_z\sum_k w_k\rho_{\mathrm{H}}(e_k)$", fontsize=5.4, color=INK, ha="center", zorder=5)
     bg.text(1.66, 0.45, r"Rot.: $\frac{1}{2}Z_{\mathrm{warp}}+\frac{1}{2}s_k Z_k$", fontsize=5.4, color=TEAL, ha="center", zorder=5)
     bg.text(1.185, 0.17, "Direct OAR Path (Bypasses Check Gate)", fontsize=5.4, color=TEAL, fontweight="bold", ha="center", zorder=5)
 
@@ -394,10 +394,10 @@ def overview():
 
     bg.text(3.09, 0.47, "3D Bilateral Graph", fontsize=5.35, color=TEAL, fontweight="bold", ha="center", zorder=5)
     bg.text(4.13, 0.47, "Stereo Sizing", fontsize=5.35, color=BLUE, fontweight="bold", ha="center", zorder=5)
-    bg.text(3.615, 0.315, r"$(L_{\mathrm{bilat}}{+}\lambda_a D_a)\Delta=\lambda_a D_a\delta,\;\;\tilde{\lambda}_z=\lambda_z(1{-}\gamma_m)$",
-            fontsize=5.35, color=INK, ha="center", zorder=5)
-    bg.text(3.615, 0.17, r"Cross-frame $s_0$ & $s(u,v)=a{+}b\tilde{u}{+}c\tilde{v}$",
-            fontsize=5.4, color=TEAL, fontweight="bold", ha="center", zorder=5)
+    bg.text(3.615, 0.315, r"$(L_{\mathrm{bilat}}{+}\lambda_a I{+}\lambda_c D_c)\Delta=\lambda_c D_c\delta,\;\tilde{\lambda}_z=\lambda_z(1{-}\gamma)$",
+            fontsize=5.15, color=INK, ha="center", zorder=5)
+    bg.text(3.615, 0.17, r"Cross-frame $\hat{s}_0$ & $m(u,v)=\exp(c_1\tilde{u}{+}c_2\tilde{v})$",
+            fontsize=5.3, color=TEAL, fontweight="bold", ha="center", zorder=5)
 
     # --- b3: Standalone Check-Frame Observability Diagnostic (Medical Crops + SNR + MDS Formula) ---
     for k, v in enumerate(ex["views"]):
@@ -416,7 +416,7 @@ def overview():
 
     bx = fig.add_axes([5.08 / W, 0.54 / H, 0.72 / W, 0.36 / H])
     bx.set_facecolor("none")
-    bx.bar([0, 1], [0.058, 1.42], color=[RUST, BLUE], width=0.50, zorder=3)
+    bx.bar([0, 1], [0.048, 1.42], color=[RUST, BLUE], width=0.50, zorder=3)
     bx.set_xticks([0, 1]); bx.set_xticklabels([r"$\Delta u$", r"$e_0$"], fontsize=5.6)
     bx.set_yticks([0, 1]); bx.set_yticklabels(["0", "1px"], fontsize=5.1)
     bx.tick_params(length=1.4, pad=1.4)
@@ -431,7 +431,7 @@ def overview():
     bg.add_patch(FancyBboxPatch((4.95, 0.11), 2.10, 0.31, boxstyle="round,pad=0,rounding_size=0.03",
                                 fc="white", ec=BLUE, lw=0.8, zorder=2))
     bg.text(6.00, 0.30, "Anchor-PnP + MDS Audit", fontsize=5.65, color=BLUE, fontweight="bold", ha="center", zorder=5)
-    bg.text(6.00, 0.16, r"$\Delta u_j \geq 0.35\;\mathrm{px},\;\;\Delta u_j/e_{0,j} \geq 0.25$", fontsize=5.4, color=INK, ha="center", zorder=5)
+    bg.text(6.00, 0.16, r"$\Delta u_j \geq 0.20\;\mathrm{px},\;\mathrm{SNR}_j \geq 0.12,\;\cos\theta_j \geq 0.45$", fontsize=5.15, color=INK, ha="center", zorder=5)
 
     save(fig, "01_overview")
 

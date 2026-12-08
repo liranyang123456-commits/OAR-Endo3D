@@ -119,7 +119,7 @@ def audit_example():
 
     bg.text(0.06, 2.86, "a   Check-frame tracks on DRENDS colon", fontsize=7.0, fontweight="bold", color=INK_C)
     frames_lbls = []
-    e0_vals, rnew_vals, du_vals, snr_vals = [], [], [], []
+    e0_vals, rnew_vals, du_vals, snr_vals, cos_vals = [], [], [], [], []
     for i, view in enumerate(views):
         x0 = 0.08 + 1.13 * i
         ox, oy = view["observed"]
@@ -128,7 +128,8 @@ def audit_example():
         e0 = float(np.linalg.norm(old - obs))
         rn = float(np.linalg.norm(new - obs))
         du = float(np.linalg.norm(new - old))
-        e0_vals.append(e0); rnew_vals.append(rn); du_vals.append(du); snr_vals.append(du / e0)
+        cs = float(np.dot(new - old, obs - old) / max(du * e0, 1e-6))
+        e0_vals.append(e0); rnew_vals.append(rn); du_vals.append(du); snr_vals.append(du / max(e0, 0.5)); cos_vals.append(cs)
         frames_lbls.append(f"F{view['frame']}")
 
         with Image.open(CASE / "input/color" / f"{view['frame']:06}.png") as im:
@@ -148,7 +149,7 @@ def audit_example():
         bg.text(x0 + 0.53, 1.95, rf"F{view['frame']} ($\Delta u={du:.2f}$ px)", fontsize=5.7, fontweight="bold", color=NAVY, ha="center")
 
     # Panel b left: Residual e0 vs shift magnitude (why signal is buried)
-    bg.text(0.06, 1.74, r"b   Residual $e_0$ vs. MDS floor ($\mathrm{SNR}=\Delta u/e_0 \geq 0.25$)", fontsize=6.75, fontweight="bold", color=INK_C)
+    bg.text(0.06, 1.74, r"b   Residual $e_0$ vs. MDS + cosine audit ($\mathrm{SNR}\geq 0.12,\;\cos\theta\geq 0.45$)", fontsize=6.55, fontweight="bold", color=INK_C)
     ax_l = fig.add_axes([0.36 / 3.48, 0.72 / 2.98, 1.46 / 3.48, 0.80 / 2.98])
     y = np.arange(3)
     for idx in range(3):
@@ -164,17 +165,22 @@ def audit_example():
     ax_l.tick_params(length=2, labelsize=5.5)
     ax_l.legend(fontsize=5.2, frameon=False, loc="lower left", bbox_to_anchor=(0.0, 1.03), ncol=2, handletextpad=0.2, columnspacing=0.6, borderpad=0)
 
-    # Panel b right: SNR = du / e0 vs 0.25 MDS observability threshold
+    # Panel b right: SNR = du / e0 vs 0.12 MDS + cos >= 0.45 directional corroboration
     ax_r = fig.add_axes([2.18 / 3.48, 0.72 / 2.98, 1.22 / 3.48, 0.80 / 2.98])
-    bar_cols = [NAVY if s >= 0.25 else CORAL for s in snr_vals]
+    pass_view = [(du_vals[i] >= 0.20) and (snr_vals[i] >= 0.12) and (cos_vals[i] >= 0.45) for i in range(3)]
+    bar_cols = [NAVY if ok else CORAL for ok in pass_view]
     ax_r.barh(y, snr_vals, height=0.52, color=bar_cols, zorder=3)
-    ax_r.axvline(0.25, color=TEAL_C, ls="--", lw=1.0, zorder=4)
-    ax_r.text(0.27, 1.58, "MDS\n0.25", fontsize=5.2, color=TEAL_C, fontweight="bold", va="center")
-    for idx, s in enumerate(snr_vals):
-        ax_r.text(s + 0.015, idx, f"{s:.2f}" if s >= 0.02 else f"{s:.3f}", va="center", fontsize=5.4,
+    ax_r.axvline(0.12, color=TEAL_C, ls="--", lw=1.0, zorder=4)
+    ax_r.text(0.28, 1.85, "MDS 0.12", fontsize=5.1, color=TEAL_C, fontweight="bold", va="center")
+    for idx, (s, cs) in enumerate(zip(snr_vals, cos_vals)):
+        tag = f"{s:.2f}" if s >= 0.02 else f"{s:.3f}"
+        if idx == 0:
+            tag += f" (cos {cs:.2f})"
+        x_txt = max(s + 0.015, 0.142) if idx == 2 else s + 0.014
+        ax_r.text(x_txt, idx, tag, va="center", fontsize=4.95,
                   color=bar_cols[idx], fontweight="bold")
     ax_r.set_yticks(y); ax_r.set_yticklabels(["", "", ""])
-    ax_r.invert_yaxis(); ax_r.set_xlim(0, 0.56)
+    ax_r.invert_yaxis(); ax_r.set_xlim(0, 0.76)
     ax_r.set_xlabel(r"SNR = $\Delta u / e_0$", fontsize=5.8, labelpad=2)
     ax_r.tick_params(length=2, labelsize=5.5)
 
@@ -187,7 +193,7 @@ def audit_example():
     bg.add_patch(FancyBboxPatch((1.78, 0.04), 1.63, 0.34, boxstyle="round,pad=0,rounding_size=0.04",
                                 fc="#F0FDFA", ec=TEAL_C, lw=0.8))
     bg.text(2.60, 0.255, "MDS Audit (Ours): Rejected", fontsize=5.45, fontweight="bold", color=TEAL_C, ha="center")
-    bg.text(2.60, 0.125, r"$\mathrm{SNR}_{\mathrm{F9,F17}} = 0.14,\,0.007 < 0.25$", fontsize=5.05, color=INK_C, ha="center")
+    bg.text(2.60, 0.125, r"F17 SNR $0.007{<}0.12$; F1 $\cos 0.39{<}0.45$", fontsize=4.95, color=INK_C, ha="center")
 
     out_pdf = DEST / "03_check.pdf"
     fig.savefig(out_pdf)
