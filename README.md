@@ -3,7 +3,7 @@
 Official PyTorch implementation, pretrained checkpoints, sample endoscopic windows, multi-cohort evaluation `.npz`/`.json` ledgers, foundation-model wrappers (`VGGT`, `Endo3R`, `Depth-Anything-V2`), and reproduction scripts for:
 
 > **Ego-Motion-Guided 2D–3D Surface Reconstruction Under Geometric Observability for Monocular Endoscopy**  
-> Ranyang Li, Nan Wei, Zhipeng Lin, Xiaodong Guo, Wufeng Liu, Chao Fan, and Junjun Pan*
+> Ranyang Li*, Nan Wei, Zhipeng Lin, Xiaodong Guo, Wufeng Liu, and Chao Fan
 
 <p align="center">
   <img src="figures/fig01_overview.png" width="96%" alt="OAR Architecture and Observability Overview"/>
